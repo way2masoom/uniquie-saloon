@@ -1,0 +1,38 @@
+# Dependencies and generated output
+node_modules/
+dist/
+coverage/
+.cache/
+
+# Browser test artifacts
+test-results/
+playwright-report/
+playwright/.cache/
+
+# Downloaded source cache; optimized website assets remain tracked
+.catalogue-cache/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+*.local
+*.pem
+*.key
+*.p12
+.aws/
+.wrangler/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor, agent, and operating-system files
+.vscode/
+.idea/
+.codex/
+.agents/
+.DS_Store
+Thumbs.db
