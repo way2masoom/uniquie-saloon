@@ -21,6 +21,17 @@ import {
 } from "lucide-react";
 import { QRCodeSVG } from "qrcode.react";
 import catalogueData from "./data/hairstyles.json";
+import womenData from "./data/womens-hairstyles.json";
+import beardData from "./data/beards.json";
+import {
+  collectionChoices,
+  collectionOf,
+  getCollection,
+  getCollectionPreference,
+  inCollection,
+} from "./collections";
+import type { CollectionId } from "./collections";
+import { Grid2X2 } from "lucide-react";
 import type { Hairstyle, HairstyleImage } from "./types";
 import "./style.css";
 import { useSearchHint } from "./useSearchHint";
@@ -36,17 +47,24 @@ import {
 import type { CatalogueFilters } from "./catalogue";
 
 type Style = Hairstyle;
-const catalogue: Style[] = catalogueData;
-const PAGE_SIZE = 24;
-const categories = [
-  "All styles",
-  "Fade",
-  "Taper",
-  "Short",
-  "Long",
-  "Curly",
-  "Braids",
+const catalogue: Style[] = [
+  ...catalogueData.map((style) => ({ ...style, collection: "men" as const })),
+  ...womenData.map((style) => ({ ...style, collection: "women" as const })),
+  ...beardData.map((style) => ({ ...style, collection: "beards" as const })),
 ];
+function collectionCover(id: CollectionId): string {
+  if (id === "men" || id === "all") return "/images/low-fade.webp";
+  const items = catalogue.filter((style) => inCollection(style, id));
+  return (
+    (id === "beards"
+      ? items.find((style) => style.name === "Short Boxed Beard")
+      : null
+    )?.images[0].src ||
+    items[0]?.images[0].src ||
+    "/images/low-fade.webp"
+  );
+}
+const PAGE_SIZE = 24;
 function initialSaved(): string[] {
   try {
     const data: unknown = JSON.parse(
@@ -130,12 +148,68 @@ function Brand({
   );
 }
 function App() {
+  const [collection, setCollection] = useState<CollectionId>(
+    () => getInitialStyle()?.collection || getCollectionPreference(),
+  );
+  const [savedScope, setSavedScope] = useState<CollectionId>("all");
+  const [welcomeOpen, setWelcomeOpen] = useState(() => {
+    if (getInitialStyle()) return false;
+    try {
+      return !localStorage.getItem("uniquie-collection");
+    } catch {
+      return true;
+    }
+  });
+  const collectionConfig = getCollection(collection);
+  const collectionItems = catalogue.filter((style) =>
+    inCollection(style, collection),
+  );
   const [category, setCategory] = useState("All styles");
   const [query, setQuery] = useState("");
   const [searchFocused, setSearchFocused] = useState(false);
-  const searchHint = useSearchHint(!query && !searchFocused);
   const [saved, setSaved] = useState<string[]>(initialSaved);
   const [savedOnly, setSavedOnly] = useState(false);
+  const scope = savedOnly ? savedScope : collection;
+  const config = getCollection(scope);
+  const searchHint = useSearchHint(
+    !query && !searchFocused && !welcomeOpen,
+    config.examples,
+  );
+  const categories = config.categories.filter(
+    (name) =>
+      name === "All styles" ||
+      catalogue.some(
+        (style) => inCollection(style, scope) && style.tags.includes(name),
+      ),
+  );
+  const filterGroupsForCollection =
+    scope === "beards"
+      ? [
+          { ...filterGroups[0], title: "Beard length" },
+          {
+            key: "texture" as const,
+            title: "Beard shape",
+            options: [
+              ["any", "Any shape"],
+              ["natural", "Natural"],
+              ["boxed", "Boxed"],
+              ["rounded", "Rounded"],
+              ["pointed", "Pointed"],
+              ["goatee", "Goatee"],
+            ] as const,
+          },
+        ]
+      : filterGroups;
+  const sortOptionsForCollection = sortOptions.map((option) =>
+    scope !== "men" && option.value === "popular"
+      ? {
+          ...option,
+          title: "Popular picks",
+          description: "Favourites from this collection",
+        }
+      : option,
+  );
+
   const [active, setActive] = useState<Style | null>(getInitialStyle);
   const [barberMode, setBarberMode] = useState(false);
   const [angle, setAngle] = useState(0);
@@ -156,6 +230,7 @@ function App() {
   ).length;
   const draftCount = catalogue.filter(
     (style) =>
+      inCollection(style, scope) &&
       (category === "All styles" || style.tags.includes(category)) &&
       (!savedOnly || saved.includes(style.id)) &&
       matchesFilters(style, filterDraft) &&
@@ -170,6 +245,7 @@ function App() {
     const ranked = catalogue
       .filter(
         (style) =>
+          inCollection(style, scope) &&
           (category === "All styles" || style.tags.includes(category)) &&
           (!savedOnly || saved.includes(style.id)) &&
           matchesFilters(style, filters),
@@ -182,23 +258,39 @@ function App() {
         (query.trim() ? b.score - a.score : 0),
     );
     return ranked.map((result) => result.style);
-  }, [category, query, savedOnly, saved, sort, filters]);
+  }, [category, query, savedOnly, saved, sort, filters, scope]);
   const visibleResults = results.slice(0, visibleCount);
   const related = useMemo(
     () => (active ? relatedStyles(active, catalogue) : []),
     [active],
   );
-  const popular = [
-    catalogue[0],
-    catalogue[2],
-    catalogue[1],
-    catalogue.find((s) => /crew/i.test(s.name))!,
-    catalogue.find((s) => /side part/i.test(s.name))!,
-    catalogue[4],
-  ].filter(Boolean);
+  const popular =
+    scope === "men"
+      ? [
+          catalogue[0],
+          catalogue[2],
+          catalogue[1],
+          catalogue.find(
+            (style) => style.collection === "men" && /crew/i.test(style.name),
+          )!,
+          catalogue.find(
+            (style) =>
+              style.collection === "men" && /side part/i.test(style.name),
+          )!,
+          catalogue[4],
+        ].filter(Boolean)
+      : catalogue
+          .filter((style) => inCollection(style, scope))
+          .sort((a, b) => compareStyles(a, b, "popular"))
+          .filter(
+            (style, index, array) =>
+              array.findIndex((item) => item.category === style.category) ===
+              index,
+          )
+          .slice(0, 6);
   useEffect(() => {
     setVisibleCount(PAGE_SIZE);
-  }, [category, query, savedOnly, sort, filters]);
+  }, [category, query, savedOnly, sort, filters, scope]);
   const changeAngle = (step: number) => {
     if (active)
       setAngle(
@@ -260,6 +352,12 @@ function App() {
     setActive(null);
     setQr(false);
     setSortOpen(false);
+    if (welcomeOpen) {
+      try {
+        localStorage.setItem("uniquie-collection", collection);
+      } catch {}
+    }
+    setWelcomeOpen(false);
     setBarberMode(false);
     const url = new URL(location.href);
     url.searchParams.delete("style");
@@ -267,6 +365,7 @@ function App() {
   };
   const browse = (onlySaved = false) => {
     setSavedOnly(onlySaved);
+    if (onlySaved) setSavedScope("all");
     setCategory("All styles");
     setQuery("");
     setFilters({ ...defaultFilters });
@@ -274,6 +373,26 @@ function App() {
     document
       .getElementById("collection")
       ?.scrollIntoView({ behavior: "smooth" });
+  };
+  const chooseCollection = (next: CollectionId) => {
+    setCollection(next);
+    setSavedOnly(false);
+    setCategory("All styles");
+    setQuery("");
+    setFilters({ ...defaultFilters });
+    setSort("curated");
+    setWelcomeOpen(false);
+    setVisibleCount(PAGE_SIZE);
+    try {
+      localStorage.setItem("uniquie-collection", next);
+    } catch {}
+  };
+  const chooseSavedScope = (next: CollectionId) => {
+    setSavedScope(next);
+    setCategory("All styles");
+    setQuery("");
+    setFilters({ ...defaultFilters });
+    setSort("curated");
   };
   useEffect(() => {
     const onPop = () => {
@@ -285,7 +404,7 @@ function App() {
     return () => window.removeEventListener("popstate", onPop);
   }, []);
   useEffect(() => {
-    if (!active && !qr && !sortOpen) return;
+    if (!active && !qr && !sortOpen && !welcomeOpen) return;
     lastFocus.current = document.activeElement as HTMLElement;
     const previous = document.body.style.overflow;
     document.body.style.overflow = "hidden";
@@ -317,7 +436,7 @@ function App() {
       document.removeEventListener("keydown", onKey);
       lastFocus.current?.focus();
     };
-  }, [!!active, qr, sortOpen]);
+  }, [!!active, qr, sortOpen, welcomeOpen]);
   useEffect(
     () => () => {
       if (toastTimer.current) clearTimeout(toastTimer.current);
@@ -340,7 +459,7 @@ function App() {
   return (
     <MotionConfig reducedMotion="user">
       <a className="skip-link" href="#collection">
-        Skip to hairstyle collection
+        Skip to style collections
       </a>
       <header className="site-header">
         <div className="header-inner">
@@ -357,6 +476,13 @@ function App() {
           />
           <div className="header-actions">
             <button
+              className="explore-collections"
+              onClick={() => setWelcomeOpen(true)}
+            >
+              <Grid2X2 size={15} />
+              <span>Explore</span>
+            </button>
+            <button
               className="saved-header"
               onClick={() => browse(true)}
               aria-label={`View ${saved.length} saved styles`}
@@ -371,31 +497,55 @@ function App() {
         </div>
       </header>
       <main>
-        <section className="hero section-shell" aria-labelledby="hero-title">
+        <section
+          className={`hero section-shell hero-${collection}`}
+          aria-labelledby="hero-title"
+        >
           <motion.div
             className="hero-image"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.6 }}
           >
-            <img
-              src="/images/signature-hero.webp"
-              alt="Sculpted pompadour haircut with a sharp fade and cinematic red lighting"
-              fetchPriority="high"
-            />
+            {collection === "all" ? (
+              <div className="all-hero-images">
+                {(["men", "women", "beards"] as const).map((id) => (
+                  <img
+                    key={id}
+                    src={collectionCover(id)}
+                    alt={getCollection(id).label}
+                    fetchPriority="high"
+                  />
+                ))}
+              </div>
+            ) : (
+              <img
+                src={
+                  collection === "men"
+                    ? "/images/signature-hero.webp"
+                    : collectionCover(collection)
+                }
+                alt={
+                  collection === "men"
+                    ? "Sculpted pompadour haircut with a clean fade"
+                    : `${collectionConfig.label} — signature collection`
+                }
+                fetchPriority="high"
+              />
+            )}
             <div className="hero-image-overlay" />
             <span className="hero-edition">
-              THE SIGNATURE COLLECTION — 200+ LOOKS
+              {collectionItems.length} LOOKS ·{" "}
+              {collectionConfig.label.toUpperCase()}
             </span>
           </motion.div>
           <div className="hero-copy">
-            <div className="eyebrow gold-text">
-              DISCOVER YOUR SIGNATURE LOOK
-            </div>
+            <div className="eyebrow gold-text">{collectionConfig.eyebrow}</div>
             <h1 id="hero-title">
-              YOUR HAIR. <span>YOUR RULES.</span>
+              {collectionConfig.headline[0]}{" "}
+              <span>{collectionConfig.headline[1]}</span>
             </h1>
-            <p>200+ ways to make it yours. Find your next signature cut.</p>
+            <p>{collectionConfig.subtitle}</p>
             <a className="hero-explore" href="#collection">
               Explore the collection <ArrowDown size={17} />
             </a>
@@ -407,13 +557,71 @@ function App() {
           aria-labelledby="collection-title"
         >
           {" "}
+          <div
+            className="collection-switcher"
+            role="group"
+            aria-label={savedOnly ? "Saved collections" : "Style collections"}
+          >
+            {collectionChoices
+              .filter((choice) => choice.id !== "all")
+              .map((choice) => (
+                <button
+                  key={choice.id}
+                  aria-pressed={scope === choice.id}
+                  className={scope === choice.id ? "active" : ""}
+                  onClick={() =>
+                    savedOnly
+                      ? chooseSavedScope(choice.id)
+                      : chooseCollection(choice.id)
+                  }
+                >
+                  <span>
+                    {savedOnly
+                      ? choice.short
+                      : choice.id === "beards"
+                        ? "Beards"
+                        : choice.label}
+                  </span>
+                  <small>
+                    {
+                      catalogue.filter(
+                        (style) =>
+                          inCollection(style, choice.id) &&
+                          (!savedOnly || saved.includes(style.id)),
+                      ).length
+                    }
+                  </small>
+                </button>
+              ))}
+            <button
+              className={`all-collections ${scope === "all" ? "active" : ""}`}
+              onClick={() =>
+                savedOnly ? chooseSavedScope("all") : chooseCollection("all")
+              }
+              aria-pressed={scope === "all"}
+              aria-label={
+                savedOnly ? "All saved collections" : "All style collections"
+              }
+            >
+              <Grid2X2 size={16} />
+              <span>All</span>
+            </button>
+          </div>
           <div className="catalogue-toolbar">
             <div className="search-field">
               <Search size={17} />
               <input
-                aria-label="Search hairstyles"
+                aria-label={
+                  scope === "beards"
+                    ? "Search beard styles"
+                    : "Search hairstyles"
+                }
                 placeholder={
-                  searchFocused ? "Search hairstyles…" : `Try “${searchHint}”`
+                  searchFocused
+                    ? scope === "beards"
+                      ? "Search beard styles…"
+                      : "Search hairstyles…"
+                    : `Try “${searchHint}”`
                 }
                 onFocus={() => setSearchFocused(true)}
                 onBlur={() => setSearchFocused(false)}
@@ -442,7 +650,7 @@ function App() {
             </button>
           </div>
           <div className="filter-row">
-            <div className="categories" aria-label="Filter hairstyles">
+            <div className="categories" aria-label="Filter styles">
               {categories.map((name, i) => (
                 <button
                   key={name}
@@ -462,10 +670,14 @@ function App() {
             >
               <div className="popular-heading">
                 <div>
-                  <span className="eyebrow gold-text">LOCAL FAVOURITES</span>
-                  <h2 id="popular-title">Popular in Nepal</h2>
+                  <span className="eyebrow gold-text">
+                    {scope === "men"
+                      ? "LOCAL FAVOURITES"
+                      : "THE EDIT · SELECTED FOR YOU"}
+                  </span>
+                  <h2 id="popular-title">{config.popular}</h2>
                 </div>
-                <p>Fresh fades. Clean tapers. Everyday favourites.</p>
+                <p>{config.popularNote}</p>
               </div>
               <div className="popular-looks">
                 {popular.map((style) => (
@@ -500,7 +712,13 @@ function App() {
           )}
           <div className="collection-heading">
             <h2 id="collection-title">
-              {savedOnly ? "Your saved looks" : "Explore the collection"}{" "}
+              {savedOnly
+                ? "Your saved looks"
+                : scope === "beards"
+                  ? "Explore beard styles"
+                  : scope === "women"
+                    ? "Explore women’s hairstyles"
+                    : "Explore the collection"}{" "}
               <span aria-live="polite">
                 {results.length.toString().padStart(2, "0")}
               </span>
@@ -526,7 +744,7 @@ function App() {
           </div>
           {activeFilterCount > 0 && (
             <div className="active-filters" aria-label="Applied filters">
-              {filterGroups.map(
+              {filterGroupsForCollection.map(
                 (group) =>
                   filters[group.key] !== "any" && (
                     <button
@@ -556,95 +774,77 @@ function App() {
               </button>
             </div>
           )}
-          <motion.div layout className="style-grid">
-            <AnimatePresence mode="popLayout">
-              {visibleResults.map((style, index) => (
-                <motion.article
-                  layout
-                  key={style.id}
-                  className="style-card"
-                  initial={{ opacity: 0, y: 15 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={{ opacity: 0, scale: 0.96 }}
-                  transition={{
-                    duration: 0.25,
-                    delay: (index % PAGE_SIZE) * 0.015,
-                  }}
-                >
-                  <div className="style-photo">
-                    <button
-                      className="photo-open"
-                      onClick={() => openStyle(style)}
-                      aria-label={`View ${style.name}, ${style.id}`}
-                    >
-                      <AnglePhoto
-                        image={style.images[0]}
-                        name={style.name}
-                        thumbnail
-                      />
-                      <span className="image-overlay" />
-                      <span className="view-style">
-                        Explore this look <ArrowUpRight size={17} />
-                      </span>
-                    </button>
-                    {style.images.length > 1 && (
-                      <span className="angle-count">
-                        <Expand size={11} />
-                        {style.images.length} views
-                      </span>
-                    )}
-                    {style.badge && (
-                      <span
-                        className={`style-badge ${index === 0 ? "gold-badge" : ""}`}
-                      >
-                        {index === 0 && <Sparkles size={10} />} {style.badge}
-                      </span>
-                    )}
-                    <button
-                      className={`bookmark-button ${saved.includes(style.id) ? "is-saved" : ""}`}
-                      onClick={() => toggleSave(style)}
-                      aria-label={`${saved.includes(style.id) ? "Unsave" : "Save"} ${style.name}`}
-                      aria-pressed={saved.includes(style.id)}
-                    >
-                      <Bookmark
-                        size={16}
-                        fill={
-                          saved.includes(style.id) ? "currentColor" : "none"
-                        }
-                      />
-                    </button>
-                    <span className="photo-id">
-                      {style.id.replace("-", " — ")}
-                    </span>
-                    <span className="photo-category">{style.category}</span>
-                  </div>
+          <div className="style-grid">
+            {visibleResults.map((style, index) => (
+              <article key={style.id} className="style-card">
+                <div className="style-photo">
                   <button
-                    className="style-info"
+                    className="photo-open"
                     onClick={() => openStyle(style)}
+                    aria-label={`View ${style.name}, ${style.id}`}
                   >
-                    <div>
-                      <h3>{style.name}</h3>
-                      <span>
-                        {style.id.replace("-", " — ")}
-                        {style.source.kind === "ai" && (
-                          <small className="ai-label">AI reference</small>
-                        )}
-                      </span>
-                    </div>
-                    <span className="style-arrow">
-                      <ArrowUpRight size={20} />
+                    <AnglePhoto
+                      image={style.images[0]}
+                      name={style.name}
+                      thumbnail
+                    />
+                    <span className="image-overlay" />
+                    <span className="view-style">
+                      Explore this look <ArrowUpRight size={17} />
                     </span>
                   </button>
-                </motion.article>
-              ))}
-            </AnimatePresence>
-          </motion.div>
+                  {style.images.length > 1 && (
+                    <span className="angle-count">
+                      <Expand size={11} />
+                      {style.images.length} views
+                    </span>
+                  )}
+                  {style.badge && (
+                    <span
+                      className={`style-badge ${index === 0 ? "gold-badge" : ""}`}
+                    >
+                      {index === 0 && <Sparkles size={10} />} {style.badge}
+                    </span>
+                  )}
+                  <button
+                    className={`bookmark-button ${saved.includes(style.id) ? "is-saved" : ""}`}
+                    onClick={() => toggleSave(style)}
+                    aria-label={`${saved.includes(style.id) ? "Unsave" : "Save"} ${style.name}`}
+                    aria-pressed={saved.includes(style.id)}
+                  >
+                    <Bookmark
+                      size={16}
+                      fill={saved.includes(style.id) ? "currentColor" : "none"}
+                    />
+                  </button>
+                  <span className="photo-id">
+                    {style.id.replace("-", " — ")}
+                  </span>
+                  <span className="photo-category">{style.category}</span>
+                </div>
+                <button className="style-info" onClick={() => openStyle(style)}>
+                  <div>
+                    <h3>{style.name}</h3>
+                    <span>
+                      {style.id.replace("-", " — ")}
+                      {style.source.kind === "ai" && (
+                        <small className="ai-label">AI reference</small>
+                      )}
+                    </span>
+                  </div>
+                  <span className="style-arrow">
+                    <ArrowUpRight size={20} />
+                  </span>
+                </button>
+              </article>
+            ))}
+          </div>
           {results.length > 0 && (
             <div className="load-more">
               <div
                 className="catalogue-progress"
                 role="progressbar"
-                aria-label="Hairstyles shown"
+                aria-label="Styles shown"
                 aria-valuenow={Math.min(visibleCount, results.length)}
                 aria-valuemin={0}
                 aria-valuemax={results.length}
@@ -666,7 +866,7 @@ function App() {
                 >
                   <span>
                     Show {Math.min(PAGE_SIZE, results.length - visibleCount)}{" "}
-                    more haircuts
+                    more styles
                   </span>
                   <span className="show-more-icon">
                     <ArrowDown size={19} />
@@ -676,7 +876,7 @@ function App() {
               <span>
                 {visibleCount >= results.length
                   ? "You’ve explored the whole collection."
-                  : `${results.length - visibleCount} more haircuts to explore`}
+                  : `${results.length - visibleCount} more styles to explore`}
               </span>
             </div>
           )}
@@ -729,9 +929,9 @@ function App() {
         </div>
       </footer>
       <AnimatePresence>
-        {(active || qr || sortOpen) && (
+        {(active || qr || sortOpen || welcomeOpen) && (
           <motion.div
-            className={`modal-backdrop ${barberMode ? "barber-backdrop" : ""} ${sortOpen ? "sort-backdrop" : ""}`}
+            className={`modal-backdrop ${barberMode ? "barber-backdrop" : ""} ${sortOpen ? "sort-backdrop" : ""} ${welcomeOpen ? "welcome-backdrop" : ""}`}
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
@@ -743,26 +943,104 @@ function App() {
               ref={modalRef}
               role="dialog"
               aria-modal="true"
-              aria-labelledby={sortOpen ? "sort-title" : "dialog-title"}
+              aria-labelledby={
+                welcomeOpen
+                  ? "welcome-title"
+                  : sortOpen
+                    ? "sort-title"
+                    : "dialog-title"
+              }
               className={
-                sortOpen
-                  ? "sort-dialog"
-                  : qr
-                    ? "qr-dialog"
-                    : `style-dialog ${barberMode ? "barber-mode" : ""}`
+                welcomeOpen
+                  ? "welcome-dialog"
+                  : sortOpen
+                    ? "sort-dialog"
+                    : qr
+                      ? "qr-dialog"
+                      : `style-dialog ${barberMode ? "barber-mode" : ""}`
               }
               initial={{ opacity: 0, y: 25 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: 20 }}
               transition={{ duration: 0.2 }}
             >
-              {sortOpen ? (
+              {welcomeOpen ? (
+                <>
+                  <div className="welcome-top">
+                    <span className="eyebrow gold-text">
+                      UNIQUIE · THE LOOKBOOK
+                    </span>
+                    <button
+                      className="icon-button"
+                      aria-label="Close collection chooser"
+                      onClick={closeModal}
+                    >
+                      <X size={22} />
+                    </button>
+                  </div>
+                  <div className="welcome-heading">
+                    <h2 id="welcome-title">
+                      A LOOK THAT
+                      <br />
+                      <span>FEELS LIKE YOU.</span>
+                    </h2>
+                    <p>
+                      What would you like to explore?
+                      <br />
+                      Start anywhere. Switch whenever you like.
+                    </p>
+                  </div>
+                  <div className="welcome-choices">
+                    {collectionChoices
+                      .filter((choice) => choice.id !== "all")
+                      .map((choice, index) => {
+                        const items = catalogue.filter((style) =>
+                          inCollection(style, choice.id),
+                        );
+                        const cover = collectionCover(choice.id);
+                        return (
+                          <button
+                            key={choice.id}
+                            onClick={() => chooseCollection(choice.id)}
+                            className={`welcome-choice welcome-${choice.id}`}
+                          >
+                            <span className="welcome-choice-image">
+                              <img src={cover} alt="" />
+                              <span />
+                            </span>
+                            <span className="welcome-choice-copy">
+                              <small>
+                                0{index + 1} / {items.length} LOOKS
+                              </small>
+                              <strong>{choice.label}</strong>
+                              <span>{choice.description}</span>
+                            </span>
+                            <ArrowUpRight size={22} />
+                          </button>
+                        );
+                      })}
+                  </div>
+                  <button
+                    className="welcome-all"
+                    onClick={() => chooseCollection("all")}
+                  >
+                    Explore every style <ArrowRight size={17} />
+                  </button>
+                  <p className="welcome-footnote">
+                    No sign-up. Just inspiration.
+                  </p>
+                </>
+              ) : sortOpen ? (
                 <>
                   <span className="sheet-handle" />
                   <div className="sort-sheet-top">
                     <div>
                       <h2 id="sort-title">Filter</h2>
-                      <p>Find a cut that fits your hair and routine.</p>
+                      <p>
+                        {scope === "beards"
+                          ? "Find a shape that fits your beard."
+                          : "Find a cut that fits your hair and routine."}
+                      </p>
                     </div>
                     <button
                       className="icon-button"
@@ -779,7 +1057,7 @@ function App() {
                       role="group"
                       aria-label="Sort order"
                     >
-                      {sortOptions.map((option) => (
+                      {sortOptionsForCollection.map((option) => (
                         <button
                           key={option.value}
                           className={
@@ -798,7 +1076,7 @@ function App() {
                         </button>
                       ))}
                     </div>
-                    {filterGroups.map((group) => (
+                    {filterGroupsForCollection.map((group) => (
                       <section className="filter-group" key={group.key}>
                         <h3 id={`filter-${group.key}`}>{group.title}</h3>
                         <div
@@ -833,8 +1111,8 @@ function App() {
                     ))}
                     <p className="filter-match-count" aria-live="polite">
                       {draftCount > 0
-                        ? `${draftCount} haircuts match your choices`
-                        : "No matches. Try another length or texture."}
+                        ? `${draftCount} styles match your choices`
+                        : "No matches. Try another length or style."}
                     </p>
                   </div>
                   <div className="filter-sheet-footer">
@@ -859,7 +1137,7 @@ function App() {
                         closeModal();
                       }}
                     >
-                      Show {draftCount} haircuts <Check size={18} />
+                      Show {draftCount} styles <Check size={18} />
                     </button>
                   </div>
                 </>
@@ -1035,8 +1313,11 @@ function App() {
                         </h2>
                         {barberMode ? (
                           <div className="barber-confirmation">
-                            <Check size={17} /> Just show this screen to your
-                            barber.
+                            <Check size={17} /> Just show this screen to your{" "}
+                            {active.collection === "women"
+                              ? "stylist"
+                              : "barber"}
+                            .
                           </div>
                         ) : (
                           <>
@@ -1044,7 +1325,10 @@ function App() {
                               className="primary-button"
                               onClick={() => setBarberMode(true)}
                             >
-                              Show my barber <Expand size={17} />
+                              {active.collection === "women"
+                                ? "Show my stylist"
+                                : "Show my barber"}{" "}
+                              <Expand size={17} />
                             </button>
                             <div className="dialog-actions">
                               <button onClick={() => toggleSave(active)}>

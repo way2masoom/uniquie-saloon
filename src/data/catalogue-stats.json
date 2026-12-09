@@ -1,7 +1,12 @@
 {
-  "total": 245,
-  "realPhotos": 175,
+  "total": 302,
+  "collections": {
+    "men": 245,
+    "women": 40,
+    "beards": 17
+  },
+  "realPhotos": 232,
   "aiReferences": 64,
-  "multipleAngles": 123,
+  "multipleAngles": 162,
   "backViews": 57
 }

@@ -1,0 +1,466 @@
+[
+  {
+    "id": "BS-001",
+    "name": "Light Stubble",
+    "category": "Stubble",
+    "tags": [
+      "Stubble",
+      "Short"
+    ],
+    "description": "A facial-hair reference to tailor with your barber.",
+    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
+    "length": "Very short",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-001-0.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "Beardbrand",
+      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
+      "credit": "© Beardbrand / credited photographer",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "BS-002",
+    "name": "Heavy Stubble",
+    "category": "Stubble",
+    "tags": [
+      "Stubble",
+      "Short"
+    ],
+    "description": "A facial-hair reference to tailor with your barber.",
+    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-002-0.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "Beardbrand",
+      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
+      "credit": "© Beardbrand / credited photographer",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "BS-003",
+    "name": "Corporate Beard",
+    "category": "Short",
+    "tags": [
+      "Short"
+    ],
+    "description": "A facial-hair reference to tailor with your barber.",
+    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "Boxed",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-003-0.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "Beardbrand",
+      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
+      "credit": "© Beardbrand / credited photographer",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "BS-004",
+    "name": "Short Rounded Beard",
+    "category": "Short",
+    "tags": [
+      "Short"
+    ],
+    "description": "A facial-hair reference to tailor with your barber.",
+    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "Rounded",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-004-0.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "Beardbrand",
+      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
+      "credit": "© Beardbrand / credited photographer",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "BS-005",
+    "name": "Short Boxed Beard",
+    "category": "Boxed",
+    "tags": [
+      "Boxed"
+    ],
+    "description": "A facial-hair reference to tailor with your barber.",
+    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "Boxed",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-005-0.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "Beardbrand",
+      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
+      "credit": "© Beardbrand / credited photographer",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "BS-006",
+    "name": "Faded Beard",
+    "category": "Short",
+    "tags": [
+      "Short"
+    ],
+    "description": "A facial-hair reference to tailor with your barber.",
+    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "Boxed",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-006-0.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "Beardbrand",
+      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
+      "credit": "© Beardbrand / credited photographer",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "BS-007",
+    "name": "Hollywoodian",
+    "category": "Short",
+    "tags": [
+      "Short"
+    ],
+    "description": "A facial-hair reference to tailor with your barber.",
+    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-007-0.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "Beardbrand",
+      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
+      "credit": "© Beardbrand / credited photographer",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "BS-008",
+    "name": "Verdi Beard",
+    "category": "Full",
+    "tags": [
+      "Full"
+    ],
+    "description": "A facial-hair reference to tailor with your barber.",
+    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
+    "length": "Medium",
+    "texture": "All textures",
+    "shape": "Rounded",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-008-0.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "Beardbrand",
+      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
+      "credit": "© Beardbrand / credited photographer",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "BS-009",
+    "name": "Power Beard",
+    "category": "Full",
+    "tags": [
+      "Full"
+    ],
+    "description": "A facial-hair reference to tailor with your barber.",
+    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
+    "length": "Long",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-009-0.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "Beardbrand",
+      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
+      "credit": "© Beardbrand / credited photographer",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "BS-010",
+    "name": "Beard with Walrus Moustache",
+    "category": "Full",
+    "tags": [
+      "Full"
+    ],
+    "description": "A facial-hair reference to tailor with your barber.",
+    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
+    "length": "Long",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-010-0.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "Beardbrand",
+      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
+      "credit": "© Beardbrand / credited photographer",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "BS-011",
+    "name": "Spade Beard",
+    "category": "Long",
+    "tags": [
+      "Long",
+      "Full"
+    ],
+    "description": "A facial-hair reference to tailor with your barber.",
+    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
+    "length": "Long",
+    "texture": "All textures",
+    "shape": "Pointed",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-011-0.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "Beardbrand",
+      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
+      "credit": "© Beardbrand / credited photographer",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "BS-012",
+    "name": "Bandholz Beard",
+    "category": "Long",
+    "tags": [
+      "Long",
+      "Full"
+    ],
+    "description": "A facial-hair reference to tailor with your barber.",
+    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
+    "length": "Long",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-012-0.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "Beardbrand",
+      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
+      "credit": "© Beardbrand / credited photographer",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "BS-013",
+    "name": "Chevron Moustache",
+    "category": "Moustache",
+    "tags": [
+      "Moustache"
+    ],
+    "description": "A facial-hair reference to tailor with your barber.",
+    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-013-0.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "Beardbrand",
+      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
+      "credit": "© Beardbrand / credited photographer",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "BS-014",
+    "name": "Beardstache",
+    "category": "Short",
+    "tags": [
+      "Short"
+    ],
+    "description": "A facial-hair reference to tailor with your barber.",
+    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-014-0.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "Beardbrand",
+      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
+      "credit": "© Beardbrand / credited photographer",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "BS-015",
+    "name": "Pencil Moustache",
+    "category": "Moustache",
+    "tags": [
+      "Moustache"
+    ],
+    "description": "A facial-hair reference to tailor with your barber.",
+    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
+    "length": "Very short",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-015-0.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "Beardbrand",
+      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
+      "credit": "© Beardbrand / credited photographer",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "BS-016",
+    "name": "Natural Light Beard",
+    "category": "Short",
+    "tags": [
+      "Short"
+    ],
+    "description": "A facial-hair reference to tailor with your barber.",
+    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-016-0.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "Beardbrand",
+      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
+      "credit": "© Beardbrand / credited photographer",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "BS-017",
+    "name": "Classic Goatee",
+    "category": "Goatee",
+    "tags": [
+      "Goatee",
+      "Short"
+    ],
+    "description": "A defined goatee reference with a connected moustache.",
+    "barberNotes": "Discuss the width of the chin shape, moustache connection and cheek lines with your barber.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "Goatee",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-017-0.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "Man of Many",
+      "url": "https://manofmany.com/style/best-beard-styles-men",
+      "credit": "Alberto E. Rodriguez / file photo via Man of Many",
+      "kind": "photo"
+    }
+  }
+]

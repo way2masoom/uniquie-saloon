@@ -1,0 +1,1367 @@
+[
+  {
+    "id": "WH-001",
+    "name": "Classic Blunt Lob With Sleek Finish",
+    "category": "Bob",
+    "tags": [
+      "Bob"
+    ],
+    "description": "A bob reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Medium",
+    "texture": "Straight",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-001-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-001-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-001-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/formal/medium/straight/shoulder-length-uniform-bob-hair-cut",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-002",
+    "name": "Sophisticated Shoulder-Length Lob",
+    "category": "Bob",
+    "tags": [
+      "Bob"
+    ],
+    "description": "A bob reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Medium",
+    "texture": "Straight",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-002-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-002-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-002-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/formal/medium/straight/shoulder-length-bob-haircut-blow-dried-straight",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-003",
+    "name": "Medium-Length Bob With Polished Finish",
+    "category": "Bob",
+    "tags": [
+      "Bob"
+    ],
+    "description": "A bob reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Medium",
+    "texture": "Straight",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-003-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-003-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-003-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/formal/medium/straight/medium-length-sleek-bob-cut",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-004",
+    "name": "Medium-Length Bob Cut With Curls",
+    "category": "Bob",
+    "tags": [
+      "Bob",
+      "Curly"
+    ],
+    "description": "A bob reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Medium",
+    "texture": "Curly",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-004-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-004-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-004-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/casual/medium/curly/medium-length-bob-cut-with-curls",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-005",
+    "name": "Classic Chin-Length Blunt Bob Cut With Polished Finish",
+    "category": "Bob",
+    "tags": [
+      "Bob"
+    ],
+    "description": "A bob reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Short",
+    "texture": "Straight",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-005-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-005-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-005-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/formal/short/straight/chin-length-bob-cut",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-006",
+    "name": "Pastel Pink Lob Cut With Face-Framing Fringe",
+    "category": "Bob",
+    "tags": [
+      "Bob",
+      "Fringe"
+    ],
+    "description": "A bob reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Medium",
+    "texture": "Straight",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-006-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-006-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-006-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/casual/medium/straight/blonde-lob-cut",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-007",
+    "name": "Short Blunt Angled Bob Cut",
+    "category": "Bob",
+    "tags": [
+      "Bob"
+    ],
+    "description": "A bob reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Short",
+    "texture": "Straight",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-007-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-007-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-007-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/casual/short/straight/sleek-blonde-bob-cut",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-008",
+    "name": "Sleek Inverted A-Line Lob With Round Shape",
+    "category": "Bob",
+    "tags": [
+      "Bob"
+    ],
+    "description": "A bob reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Medium",
+    "texture": "Straight",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-008-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-008-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-008-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/formal/medium/straight/sleek-inverted-a-line-lob",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-009",
+    "name": "Classic Chin-Length Bob With Soft Inward-Curving Ends",
+    "category": "Bob",
+    "tags": [
+      "Bob"
+    ],
+    "description": "A bob reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Short",
+    "texture": "Straight",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-009-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-009-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-009-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/formal/short/straight/sleek-chin-length-bob-haircut",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-010",
+    "name": "Chin-Length Pageboy Bob Cut",
+    "category": "Bob",
+    "tags": [
+      "Bob"
+    ],
+    "description": "A bob reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Short",
+    "texture": "Straight",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-010-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-010-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-010-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/formal/short/straight/black-bob-haircut",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-011",
+    "name": "Sleek Sophisticated Blunt-Cut Bob",
+    "category": "Bob",
+    "tags": [
+      "Bob"
+    ],
+    "description": "A bob reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Medium",
+    "texture": "Straight",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-011-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-011-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-011-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/formal/medium/straight/sleek-medium-length-bob-haircut",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-012",
+    "name": "Sophisticated And Youthful Micro Bob Haircut",
+    "category": "Bob",
+    "tags": [
+      "Bob"
+    ],
+    "description": "A bob reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Short",
+    "texture": "Straight",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-012-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-012-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-012-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/casual/short/straight/blonde-bob-hairstyle",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-013",
+    "name": "Classic Pixie Cut With Modern Twist",
+    "category": "Pixie",
+    "tags": [
+      "Pixie"
+    ],
+    "description": "A pixie reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Short",
+    "texture": "Wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-013-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-013-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-013-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/casual/short/wavy/textured-pixie-cut-with-waves",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-014",
+    "name": "Undercut Pixie Cut With Piece-Y Fringe",
+    "category": "Pixie",
+    "tags": [
+      "Pixie",
+      "Fringe"
+    ],
+    "description": "A pixie reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Short",
+    "texture": "Straight",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-014-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-014-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-014-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/formal/short/straight/undercut-pixie-hair-cut-with-piece-y-fringe",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-015",
+    "name": "Textured Pixie Cut With Choppy Bangs",
+    "category": "Pixie",
+    "tags": [
+      "Pixie",
+      "Fringe"
+    ],
+    "description": "A pixie reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Short",
+    "texture": "Straight",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-015-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-015-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-015-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/casual/short/straight/everyday-pixie-cut",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-016",
+    "name": "Pixie Cut With Soft Side-Swept Fringe",
+    "category": "Pixie",
+    "tags": [
+      "Pixie",
+      "Fringe"
+    ],
+    "description": "A pixie reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Short",
+    "texture": "Straight",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-016-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-016-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-016-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/casual/short/straight/blonde-pixie-cut-with-side-swept-bangs",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-017",
+    "name": "Side-Swept Pixie Cut",
+    "category": "Pixie",
+    "tags": [
+      "Pixie"
+    ],
+    "description": "A pixie reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Short",
+    "texture": "Straight",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-017-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-017-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-017-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/casual/short/straight/pixie-cut-with-short-sides",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-018",
+    "name": "Classic Pixie Cut With Smooth Finish",
+    "category": "Pixie",
+    "tags": [
+      "Pixie"
+    ],
+    "description": "A pixie reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Short",
+    "texture": "Straight",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-018-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-018-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-018-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/formal/short/straight/classic-pixie-hair-cut-with-smooth-finish",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-019",
+    "name": "Textured Shaggy Pixie Cut With Choppy Micro Bangs",
+    "category": "Pixie",
+    "tags": [
+      "Pixie",
+      "Fringe"
+    ],
+    "description": "A pixie reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Short",
+    "texture": "Wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-019-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-019-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-019-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/casual/short/wavy/textured-shaggy-pixie-cut-with-choppy-micro-bangs",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-020",
+    "name": "Classic Side-Parted Pixie Cut",
+    "category": "Pixie",
+    "tags": [
+      "Pixie"
+    ],
+    "description": "A pixie reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Short",
+    "texture": "Straight",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-020-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-020-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-020-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/casual/short/straight/pixie-cut-with-side-swept-bangs",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-021",
+    "name": "Modern Pixie Cut With Voluminous Top",
+    "category": "Pixie",
+    "tags": [
+      "Pixie"
+    ],
+    "description": "A pixie reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Short",
+    "texture": "Wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-021-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-021-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-021-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/casual/short/wavy/pixie-hair-cut-with-waves",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-022",
+    "name": "Long Easy-Going Hairstyle With Voluminous Soft Curls",
+    "category": "Layers",
+    "tags": [
+      "Layers",
+      "Curly"
+    ],
+    "description": "A layers reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Long",
+    "texture": "Curly",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-022-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-022-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-022-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/formal/long/curly/blonde-hairstyle-with-large-end-curls",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-023",
+    "name": "Long Elegant Hairstyle With Sleek Finish",
+    "category": "Layers",
+    "tags": [
+      "Layers"
+    ],
+    "description": "A layers reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Long",
+    "texture": "Straight",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-023-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-023-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-023-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/formal/long/straight/sleek-hairstyle-with-polished-finish",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-024",
+    "name": "Long Hairstyle With Casual Mid-To-End Curls",
+    "category": "Layers",
+    "tags": [
+      "Layers",
+      "Curly"
+    ],
+    "description": "A layers reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Long",
+    "texture": "Curly",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-024-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-024-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-024-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/casual/long/curly/light-brown-hairstyle-with-casual-mid-to-end-curls%20",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-025",
+    "name": "Long Voluminous Blowout With Large Bouncy Curls",
+    "category": "Layers",
+    "tags": [
+      "Layers",
+      "Curly"
+    ],
+    "description": "A layers reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Long",
+    "texture": "Curly",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-025-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-025-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-025-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/casual/long/curly/hairstyle-with-large-bouncy-curls",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-026",
+    "name": "Long Glamorous Hairstyle With Loose Cascading Waves",
+    "category": "Layers",
+    "tags": [
+      "Layers",
+      "Curly"
+    ],
+    "description": "A layers reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Long",
+    "texture": "Curly",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-026-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-026-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-026-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/formal/long/curly/wedding-hairstyle-with-curls",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-027",
+    "name": "Long Blonde Hairstyle With Polished Finish",
+    "category": "Layers",
+    "tags": [
+      "Layers"
+    ],
+    "description": "A layers reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Long",
+    "texture": "Straight",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-027-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-027-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-027-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/formal/long/straight/blonde-sleek-hairstyle",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-028",
+    "name": "Retro Vintage Pin-Up Hairstyle With Hollywood Blowout Waves",
+    "category": "Layers",
+    "tags": [
+      "Layers"
+    ],
+    "description": "A layers reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Long",
+    "texture": "Wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-028-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-028-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-028-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/formal/long/wavy/retro-vintage-pin-up-hairstyle-with-hollywood-blowout-waves",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-029",
+    "name": "Long Loose Hairstyle With Flowing Curls",
+    "category": "Layers",
+    "tags": [
+      "Layers",
+      "Curly"
+    ],
+    "description": "A layers reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Long",
+    "texture": "Curly",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-029-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-029-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-029-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/casual/long/curly/loose-hairstyle-with-flowing-curls",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-030",
+    "name": "Long Hairstyle With Cascading Curls",
+    "category": "Layers",
+    "tags": [
+      "Layers",
+      "Curly"
+    ],
+    "description": "A layers reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Long",
+    "texture": "Curly",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-030-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-030-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-030-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/casual/long/curly/brown-hairstyle-with-cascading-curls",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-031",
+    "name": "Long Voluminous Hairstyle With Bouncy Curls",
+    "category": "Layers",
+    "tags": [
+      "Layers",
+      "Curly"
+    ],
+    "description": "A layers reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Long",
+    "texture": "Curly",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-031-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-031-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-031-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/casual/long/curly/medium-length-hairstyle-with-mid-end-curls",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-032",
+    "name": "Long Hairstyle With Natural Curls",
+    "category": "Layers",
+    "tags": [
+      "Layers",
+      "Curly"
+    ],
+    "description": "A layers reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Long",
+    "texture": "Curly",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-032-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-032-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-032-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/casual/long/curly/long-hairstyle-with-natural-curls",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-033",
+    "name": "Long And Loose Black Hairstyle With Sleek Finish",
+    "category": "Layers",
+    "tags": [
+      "Layers"
+    ],
+    "description": "A layers reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Long",
+    "texture": "Straight",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-033-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-033-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-033-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/formal/long/straight/long-sleek-black-hairstyle",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-034",
+    "name": "Elegant Updo With Braided Headband",
+    "category": "Braids",
+    "tags": [
+      "Braids"
+    ],
+    "description": "A braids reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Long",
+    "texture": "Wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-034-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-034-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-034-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/formal/long/wavy/elegant-updo-hairstyle",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-035",
+    "name": "Youthful Braided Hairstyle",
+    "category": "Braids",
+    "tags": [
+      "Braids"
+    ],
+    "description": "A braids reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Medium",
+    "texture": "Straight",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-035-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-035-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-035-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/casual/medium/straight/hairstyle-with-braids",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-036",
+    "name": "Long And Smooth With Top Braids",
+    "category": "Braids",
+    "tags": [
+      "Braids"
+    ],
+    "description": "A braids reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Long",
+    "texture": "Straight",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-036-0.webp",
+        "angle": "Front"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/casual/long/straight/Long-Straight-Braided-Hairstyle",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-037",
+    "name": "Short Braided Light Blonde and Pink Two-Tone Hairstyle",
+    "category": "Braids",
+    "tags": [
+      "Braids"
+    ],
+    "description": "A braids reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Short",
+    "texture": "Wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-037-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-037-1.webp",
+        "angle": "Right side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/casual/short/wavy/braided-hairstyle",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-038",
+    "name": "Braided Updo With Corkscrew Curls And Side Swept Bangs",
+    "category": "Braids",
+    "tags": [
+      "Braids",
+      "Fringe"
+    ],
+    "description": "A braids reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Medium",
+    "texture": "Wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-038-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-038-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-038-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/casual/medium/wavy/medium-braided-updo",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-039",
+    "name": "Long Two-Tone Braided Hairstyle with Side Swept Bangs",
+    "category": "Braids",
+    "tags": [
+      "Braids",
+      "Curly",
+      "Fringe"
+    ],
+    "description": "A braids reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Short",
+    "texture": "Curly",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-039-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-039-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-039-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/casual/half-up-long/curly/braided-two-tone-hairstyle",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "WH-040",
+    "name": "Voluminous Golden Blonde Braided Hairstyle With Light Blonde Highlights",
+    "category": "Braids",
+    "tags": [
+      "Braids"
+    ],
+    "description": "A braids reference to explore with your stylist.",
+    "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
+    "length": "Short",
+    "texture": "Straight",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-040-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-040-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-040-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/casual/half-up-long/straight/Casual-blonde-braided-hairstyle",
+      "credit": "© TheHairStyler.com",
+      "kind": "photo"
+    }
+  }
+]

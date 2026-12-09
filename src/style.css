@@ -2619,3 +2619,534 @@ footer {
     font-size: 8px;
   }
 }
+/* Cards stay in normal grid flow, including during rapid filtering. */
+.style-grid {
+  display: grid;
+  position: relative;
+  align-items: stretch;
+  grid-auto-flow: row;
+  isolation: isolate;
+}
+.style-card {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  height: 100%;
+  min-width: 0;
+  transform: none;
+  overflow: hidden;
+}
+.style-photo {
+  flex-shrink: 0;
+  width: 100%;
+  height: auto;
+  position: relative;
+}
+.style-info {
+  flex: 1;
+  min-width: 0;
+  align-items: flex-start;
+}
+.style-arrow {
+  margin-top: 10px;
+}
+.style-info h3 {
+  overflow-wrap: anywhere;
+}
+.collection-switcher {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) 65px;
+  gap: 7px;
+  padding: 5px;
+  background: #171717;
+  border: 1px solid #2c2923;
+  border-radius: 11px;
+  margin: 0 0 17px;
+}
+.collection-switcher > button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 48px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  background: transparent;
+  color: #999;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 9px 12px;
+  min-width: 0;
+  transition:
+    color 0.2s,
+    background 0.2s;
+}
+.collection-switcher > button.active {
+  color: #fff;
+  background: linear-gradient(135deg, #a11919, #741313);
+  border-color: #bd3030;
+  box-shadow: 0 2px 10px #0003;
+}
+.collection-switcher > button:not(.active):hover {
+  color: #e8d399;
+  background: #28231c;
+}
+.collection-switcher small {
+  font-size: 9px;
+  font-weight: 400;
+  opacity: 0.6;
+}
+.collection-switcher .all-collections {
+  flex-direction: column;
+  gap: 3px;
+  font-size: 8px;
+}
+.explore-collections {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  background: none;
+  border: 1px solid #403622;
+  color: #d5b669;
+  border-radius: 6px;
+  padding: 10px 13px;
+  font-size: 11px;
+}
+.explore-collections:hover {
+  background: #282319;
+}
+.header-actions {
+  gap: 12px;
+}
+.hero-women .hero-image > img {
+  object-position: center 27%;
+}
+.hero-beards .hero-image > img {
+  object-position: center 57%;
+}
+.hero-all .hero-copy {
+  background: linear-gradient(100deg, #681b14, #8a1010);
+}
+.hero-women .hero-copy {
+  background: linear-gradient(110deg, #5a1925, #7b1724);
+}
+.hero-beards .hero-copy {
+  background: linear-gradient(110deg, #662016, #8b2117);
+}
+.welcome-dialog {
+  width: 790px;
+  max-width: 100%;
+  max-height: 92dvh;
+  overflow-y: auto;
+  background: #151515;
+  border: 1px solid #4b3b23;
+  border-radius: 18px;
+  padding: 25px 30px 20px;
+  box-shadow: 0 25px 100px #0009;
+  overscroll-behavior: contain;
+}
+.welcome-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+.welcome-top .eyebrow {
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+.welcome-heading {
+  margin: 6px 0 25px;
+}
+.welcome-heading h2 {
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: 61px;
+  line-height: 0.98;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+}
+.welcome-heading h2 > span {
+  color: #d8b664;
+}
+.welcome-heading p {
+  font-size: 11px;
+  color: #929292;
+  line-height: 1.9;
+  margin-top: 15px;
+}
+.welcome-choices {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 13px;
+}
+.welcome-choice {
+  position: relative;
+  text-align: left;
+  border-radius: 10px;
+  border: 1px solid #3f3729;
+  overflow: hidden;
+  background: #202020;
+  min-width: 0;
+  height: 300px;
+  transition: border-color 0.2s;
+}
+.welcome-choice:hover {
+  border-color: #d4af37;
+}
+.welcome-choice-image {
+  position: absolute;
+  inset: 0;
+}
+.welcome-choice-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%;
+  filter: saturate(0.7);
+  transition: transform 0.5s;
+}
+.welcome-choice-image > span {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, #0001 25%, #000b 68%, #080808 100%);
+}
+.welcome-choice:hover img {
+  transform: scale(1.04);
+}
+.welcome-choice-copy {
+  position: absolute;
+  bottom: 17px;
+  left: 16px;
+  right: 14px;
+  display: flex;
+  flex-direction: column;
+}
+.welcome-choice-copy small {
+  font-size: 7px;
+  letter-spacing: 1.4px;
+  color: #d5b469;
+  margin-bottom: 9px;
+}
+.welcome-choice-copy strong {
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 1.1;
+}
+.welcome-choice-copy > span {
+  font-size: 9px;
+  color: #bbb;
+  line-height: 1.7;
+  margin-top: 8px;
+}
+.welcome-choice > svg {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  color: #f1ddad;
+  background: #1118;
+  border: 1px solid #ffffff30;
+  border-radius: 50%;
+  padding: 7px;
+  width: 34px;
+  height: 34px;
+  box-sizing: content-box;
+}
+.welcome-all {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  min-height: 48px;
+  width: 100%;
+  background: transparent;
+  border: 1px solid #5e5030;
+  color: #e8d59c;
+  border-radius: 7px;
+  font-size: 12px;
+  margin-top: 19px;
+}
+.welcome-all:hover {
+  background: #2a2417;
+}
+.welcome-footnote {
+  text-align: center;
+  font-size: 8px;
+  color: #666;
+  margin-top: 13px;
+}
+.welcome-backdrop {
+  background: #080808d9;
+}
+@media (max-width: 900px) {
+  .hero-women h1,
+  .hero-beards h1 {
+    font-size: 34px;
+  }
+  .welcome-dialog {
+    width: 710px;
+  }
+  .welcome-choice {
+    height: 280px;
+  }
+  .welcome-choice-copy {
+    left: 12px;
+  }
+  .welcome-choice-copy strong {
+    font-size: 25px;
+  }
+  .collection-switcher > button {
+    font-size: 11px;
+    padding-inline: 7px;
+  }
+}
+@media (max-width: 600px) {
+  .header-inner {
+    gap: 10px;
+  }
+  .header-actions {
+    gap: 7px;
+  }
+  .brand-name {
+    font-size: 12px;
+  }
+  .brand {
+    gap: 7px;
+  }
+  .brand-name > span {
+    font-size: 6px;
+  }
+  .brand-icon > svg {
+    width: 20px;
+  }
+  .explore-collections {
+    padding: 8px 10px;
+    gap: 5px;
+    font-size: 9px;
+  }
+  .explore-collections > svg {
+    width: 13px;
+  }
+  .saved-header {
+    padding-inline: 4px;
+    gap: 3px;
+  }
+  .collection-switcher {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) 40px;
+    gap: 3px;
+    padding: 4px;
+    border-radius: 9px;
+    margin-bottom: 14px;
+  }
+  .collection-switcher > button {
+    min-height: 48px;
+    font-size: 10px;
+    padding: 7px 3px;
+    gap: 3px;
+    flex-direction: column;
+  }
+  .collection-switcher small {
+    font-size: 7px;
+  }
+  .collection-switcher .all-collections {
+    font-size: 7px;
+    gap: 4px;
+  }
+  .hero-women h1,
+  .hero-beards h1 {
+    font-family: "Manrope", sans-serif;
+    font-size: 20px;
+    line-height: 1.25;
+    letter-spacing: -0.7px;
+  }
+  .hero-copy p {
+    line-height: 1.8;
+  }
+  .hero-beards .hero-image > img {
+    object-position: center 62%;
+  }
+  .welcome-backdrop {
+    align-items: flex-end;
+  }
+  .welcome-dialog {
+    border-radius: 20px 20px 0 0;
+    width: 100%;
+    padding: 16px 19px calc(18px + env(safe-area-inset-bottom));
+    max-height: 94dvh;
+  }
+  .welcome-top .eyebrow {
+    font-size: 7px;
+    letter-spacing: 1.6px;
+  }
+  .welcome-top {
+    position: sticky;
+    top: -16px;
+    background: #151515f5;
+    z-index: 3;
+    padding: 3px 0;
+  }
+  .welcome-heading {
+    margin: 10px 0 19px;
+    display: flex;
+    justify-content: space-between;
+    gap: 14px;
+    align-items: flex-end;
+  }
+  .welcome-heading h2 {
+    font-size: 36px;
+    line-height: 1.02;
+    letter-spacing: 0;
+  }
+  .welcome-heading p {
+    font-size: 9px;
+    line-height: 1.8;
+    margin: 0 0 2px;
+    max-width: 130px;
+  }
+  .welcome-choices {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .welcome-choice {
+    height: 106px;
+    min-height: 106px;
+    display: flex;
+    align-items: center;
+  }
+  .welcome-choice-image {
+    position: relative;
+    display: block;
+    width: 83px;
+    height: 100%;
+    flex-shrink: 0;
+  }
+  .welcome-choice-image > span {
+    background: linear-gradient(90deg, transparent, #20202022);
+  }
+  .welcome-choice-image img {
+    object-position: center 25%;
+    filter: saturate(0.8);
+  }
+  .welcome-choice-copy {
+    position: static;
+    margin: 0 35px 0 14px;
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .welcome-choice-copy small {
+    font-size: 6px;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+  }
+  .welcome-choice-copy strong {
+    font-family: "Manrope", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+  }
+  .welcome-choice-copy > span {
+    font-size: 8px;
+    line-height: 1.7;
+    margin-top: 5px;
+  }
+  .welcome-choice > svg {
+    box-sizing: border-box;
+    width: 28px;
+    height: 28px;
+    padding: 5px;
+    top: 38px;
+    right: 9px;
+    background: transparent;
+    color: #bca263;
+    border-color: #6c5b3240;
+  }
+  .welcome-all {
+    margin-top: 16px;
+    min-height: 48px;
+    font-size: 11px;
+  }
+  .welcome-footnote {
+    font-size: 7px;
+    margin-top: 11px;
+  }
+  .style-grid {
+    gap: 10px 8px;
+  }
+  .style-card {
+    align-self: stretch;
+  }
+  .style-info {
+    padding: 10px 9px;
+  }
+  .style-info h3 {
+    min-height: 33px;
+  }
+}
+@media (max-width: 360px) {
+  .welcome-heading {
+    display: block;
+  }
+  .welcome-heading p {
+    max-width: none;
+    margin-top: 10px;
+  }
+  .welcome-heading p br {
+    display: none;
+  }
+  .welcome-heading h2 {
+    font-size: 33px;
+  }
+  .welcome-choice {
+    height: 98px;
+    min-height: 98px;
+  }
+  .welcome-choice-image {
+    width: 73px;
+  }
+  .welcome-choice-copy strong {
+    font-size: 14px;
+  }
+  .welcome-choice-copy > span {
+    font-size: 7px;
+  }
+  .welcome-choice > svg {
+    top: 34px;
+  }
+  .collection-switcher > button {
+    font-size: 9px;
+  }
+  .explore-collections {
+    padding-inline: 7px;
+  }
+  .brand-name {
+    font-size: 11px;
+  }
+}
+.all-hero-images {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  gap: 3px;
+  background: #0d0d0d;
+}
+.all-hero-images img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: 50% 30%;
+}
+.all-hero-images img:last-child {
+  object-position: 50% 58%;
+}
+
+@media (max-width: 600px) {
+  .welcome-top {
+    top: 0;
+  }
+}

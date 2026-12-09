@@ -25,7 +25,7 @@ export function normalizeSearch(text: string): string {
   return text
     .toLowerCase()
     .normalize("NFKC")
-    .replace(/[^\p{L}\p{N}\s]/gu, " ")
+    .replace(/[^\p{L}\p{M}\p{N}\s]/gu, " ")
     .split(/\s+/)
     .map((word) => aliases[word] || word)
     .join(" ")
@@ -109,7 +109,10 @@ export function relatedStyles(
     );
   return styles
     .filter(
-      (s) => s.id !== active.id && s.images[0].src !== active.images[0].src,
+      (s) =>
+        s.id !== active.id &&
+        s.images[0].src !== active.images[0].src &&
+        (s.collection || "men") === (active.collection || "men"),
     )
     .map((style) => ({
       style,
@@ -190,11 +193,25 @@ export function matchesFilters(
     (filters.length === "any" ||
       style.length.toLowerCase().includes(filters.length)) &&
     (filters.texture === "any" ||
-      style.texture.toLowerCase().includes(filters.texture))
+      (style.collection === "beards" ? style.shape || "Natural" : style.texture)
+        .toLowerCase()
+        .includes(filters.texture))
   );
 }
 export function popularScore(style: Hairstyle): number {
   const name = normalizeSearch(style.name);
+  if (style.collection === "women")
+    return /layer|bob|fringe|curtain/.test(name)
+      ? 50
+      : /pixie|braid|curl/.test(name)
+        ? 35
+        : 10;
+  if (style.collection === "beards")
+    return /short boxed|stubble|faded|corporate/.test(name)
+      ? 50
+      : /rounded|full|verdi/.test(name)
+        ? 35
+        : 10;
   return /low fade|low taper/.test(name)
     ? 60
     : /mid taper|mid fade/.test(name)

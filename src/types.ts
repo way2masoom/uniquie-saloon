@@ -6,6 +6,8 @@ export interface HairstyleImage {
 }
 export interface Hairstyle {
   id: string;
+  collection?: "men" | "women" | "beards";
+  shape?: string;
   name: string;
   category: string;
   tags: string[];

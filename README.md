@@ -1,6 +1,6 @@
 # Uniquie Saloon
 
-A mobile-first hairstyle lookbook matching the supplied black, red, and gold reference. Built with React, Vite, TypeScript, Tailwind CSS, Motion, and Lucide. No backend, accounts, or payments.
+A mobile-first hair and beard lookbook matching the supplied black, red, and gold reference. Built with React, Vite, TypeScript, Tailwind CSS, Motion, and Lucide. No backend, accounts, or payments.
 
 ## Run
 
@@ -18,7 +18,7 @@ npm run preview
 npm run test
 ```
 
-The 23 browser checks cover search, filters, saved looks, direct links, barber mode, keyboard dismissal, QR downloads, progressive loading, swipes, angle thumbnails, AI disclosure, and responsive layouts from 320px to 1440px. Tests start the development server automatically, reusing an existing local server. On this Mac they can use installed Google Chrome. On another machine install the Playwright browser first:
+The 29 browser checks cover search, filters, saved looks, direct links, barber mode, keyboard dismissal, QR downloads, progressive loading, swipes, angle thumbnails, AI disclosure, and responsive layouts from 320px to 1440px. Tests start the development server automatically, reusing an existing local server. On this Mac they can use installed Google Chrome. On another machine install the Playwright browser first:
 
 ```sh
 npx playwright install chromium
@@ -33,7 +33,7 @@ Scan QR → explore or search → choose a hairstyle → tap **Show my barber**.
 
 ## Update the collection
 
-The catalogue contains **245 entries**: 175 online photo references, 64 explicitly labelled AI references, and the original six supplied references. **123 entries offer multiple views; 57 include a back reference.** Source credits and links appear in imported style previews. AI references are labelled on cards and in previews.
+The men’s catalogue contains **245 entries**: 175 online photo references, 64 explicitly labelled AI references, and the original six supplied references. **123 entries offer multiple views; 57 include a back reference.** Source credits and links appear in imported style previews. AI references are labelled on cards and in previews.
 
 Search covers all styles. Initially 24 cards render; **Show 24 more haircuts** adds another 24. Category chips work with typo-tolerant, order-independent search. Common spelling variants such as “low feed” and compact style IDs are supported. A touch-friendly sort sheet offers Recommended and A–Z ordering. The 357 locally served WebP image files total approximately 19 MB and load as needed.
 
@@ -75,3 +75,17 @@ The search placeholder cycles through Low fade, Mid taper, Curly hair, Textured 
 Saved style IDs are stored in localStorage under `uniquie-saved`, scoped to the browser and website origin. The app sets no expiry. Saved looks survive refresh and later visits, including another tab in the same browser. They are lost if a user unsaves them or the browser clears the site data; private browsing normally removes them when its session ends. There is no account or cross-device sync.
 
 The logo resets browsing state to the home collection. Saved always includes **Back to all styles**, whether empty or populated. Returning home does not remove saved IDs. Opening Saved resets category, search, and filters so all stored looks can be seen.
+
+## Hair and beard collections — local design preview
+
+The lookbook now contains 302 styles: the existing 245 men’s hairstyles, 40 women’s hairstyles, and 17 beard/moustache references. Women’s data is in `src/data/womens-hairstyles.json`; facial-hair references are in `src/data/beards.json`. Their IDs use WH and BS so existing US saves and links remain compatible.
+
+First-time visitors see an optional “What would you like to explore?” chooser for Men’s hair, Women’s hair, Beards, or every style. This selects a collection rather than asking for personal gender information. The preference is saved locally and can be changed using the collection tabs or Explore button. Saved looks can be viewed together or by collection.
+
+Categories, animated search examples, popular picks, and filters follow the collection. Beard filters use length and shape; hair filters use length and texture. Women’s previews use “Show my stylist.” Related looks stay within the selected style’s collection. Only available source angles are shown.
+
+The style-card grid uses normal CSS layout without animated movement or absolute-position exits. Filtering and loading more styles therefore do not move cards over neighbouring cards.
+
+`node scripts/review-collections.mjs` runs responsive layout and interaction checks **against an already-running server**, defaulting to `http://127.0.0.1:5173`. It never starts a server. Set `BASE_URL` for your VS Code server address and `PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH` for a different Chrome executable. Screenshots are written to ignored `test-results/collections-review/`.
+
+The women’s references are attributed to TheHairStyler.com; beard references to Beardbrand and Man of Many, with links inside each style’s collapsed image credits. `scripts/import-new-collections.mjs` records the source import process. The first 245 style IDs remain intact.

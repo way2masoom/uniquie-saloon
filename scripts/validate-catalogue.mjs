@@ -1,12 +1,28 @@
 import fs from "node:fs/promises";
 import sharp from "sharp";
 import assert from "node:assert/strict";
-const styles = JSON.parse(
-  await fs.readFile(
-    new URL("../src/data/hairstyles.json", import.meta.url),
-    "utf8",
-  ),
+const readCatalogue = async (name) =>
+  JSON.parse(
+    await fs.readFile(
+      new URL(`../src/data/${name}.json`, import.meta.url),
+      "utf8",
+    ),
+  );
+const men = await readCatalogue("hairstyles"),
+  women = await readCatalogue("womens-hairstyles"),
+  beards = await readCatalogue("beards");
+assert(men.length >= 201, "Existing men’s collection must be preserved");
+assert(women.length >= 25, "Women’s collection needs complete references");
+assert(beards.length >= 10, "Beard collection needs complete references");
+assert(
+  women.every((style) => style.id.startsWith("WH-")),
+  "Women’s style IDs must use WH",
 );
+assert(
+  beards.every((style) => style.id.startsWith("BS-")),
+  "Beard style IDs must use BS",
+);
+const styles = [...men, ...women, ...beards];
 assert(styles.length >= 201, "At least 201 styles required");
 assert.equal(
   new Set(styles.map((s) => s.id)).size,

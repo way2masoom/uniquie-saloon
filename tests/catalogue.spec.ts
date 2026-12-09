@@ -1,6 +1,12 @@
 import { test, expect } from "@playwright/test";
 import catalogue from "../src/data/hairstyles.json" with { type: "json" };
 const total = catalogue.length;
+// Existing catalogue checks target the men's collection; onboarding has separate checks.
+test.beforeEach(async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem("uniquie-collection", "men");
+  });
+});
 
 test("search and categories work together and reset an empty result", async ({
   page,
@@ -128,7 +134,7 @@ test("200+ styles are searchable beyond the initial page and load progressively"
   expect(total).toBeGreaterThanOrEqual(201);
   await page.goto("/");
   await expect(page.locator(".style-card")).toHaveCount(24);
-  await page.getByRole("button", { name: /Show \d+ more haircuts/ }).click();
+  await page.getByRole("button", { name: /Show \d+ more styles/ }).click();
   await expect(page.locator(".style-card")).toHaveCount(48);
   const last = catalogue[catalogue.length - 1];
   await page
@@ -359,7 +365,7 @@ test.describe("Mobile touch controls", () => {
       await page.getByRole("button", { name: /Name: A – Z/ }).tap();
       if (width === 390)
         await page.screenshot({ path: "test-results/mobile-sorting.png" });
-      await page.getByRole("button", { name: /^Show \d+ haircuts$/ }).tap();
+      await page.getByRole("button", { name: /^Show \d+ styles$/ }).tap();
       await expect(page.getByRole("dialog")).toHaveCount(0);
       await expect(page.locator(".mobile-sort-button")).toHaveClass(
         /sort-selected/,
@@ -372,12 +378,12 @@ test.describe("Mobile touch controls", () => {
       );
       await expect(
         page.getByRole("button", {
-          name: "Show 24 more haircuts",
+          name: "Show 24 more styles",
           exact: true,
         }),
       ).toBeVisible();
       await page
-        .getByRole("button", { name: "Show 24 more haircuts", exact: true })
+        .getByRole("button", { name: "Show 24 more styles", exact: true })
         .tap();
       await expect(page.locator(".style-card")).toHaveCount(48);
       expect(
@@ -457,11 +463,11 @@ test.describe("Useful mobile filters", () => {
       (s) => /short/i.test(s.length) && /straight/i.test(s.texture),
     );
     await expect(dialog.locator(".filter-match-count")).toHaveText(
-      `${expected.length} haircuts match your choices`,
+      `${expected.length} styles match your choices`,
     );
     await dialog
       .getByRole("button", {
-        name: `Show ${expected.length} haircuts`,
+        name: `Show ${expected.length} styles`,
         exact: true,
       })
       .tap();
@@ -502,7 +508,7 @@ test.describe("Useful mobile filters", () => {
       page.getByRole("button", { name: "Any length", exact: true }),
     ).toHaveAttribute("aria-pressed", "true");
     await expect(
-      page.getByRole("button", { name: `Show ${total} haircuts`, exact: true }),
+      page.getByRole("button", { name: `Show ${total} styles`, exact: true }),
     ).toBeEnabled();
     await page.screenshot({ path: "test-results/mobile-filter-options.png" });
   });
@@ -520,7 +526,7 @@ test.describe("Useful mobile filters", () => {
       await page.getByRole("button", { name: new RegExp(option) }).tap();
       await page
         .getByRole("dialog")
-        .getByRole("button", { name: `Show ${total} haircuts`, exact: true })
+        .getByRole("button", { name: `Show ${total} styles`, exact: true })
         .tap();
       await expect
         .poll(async () => {
