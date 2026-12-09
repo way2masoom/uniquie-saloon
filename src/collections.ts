@@ -1,6 +1,33 @@
 import type { Hairstyle } from "./types";
-export type CollectionId = "men" | "women" | "beards" | "all";
+import { womenFamilies, beardFamilies } from "./taxonomy";
+export type CollectionId = "men" | "women" | "beards" | "colours" | "all";
 export const collectionChoices = [
+  {
+    id: "colours",
+    label: "Women’s hair colour",
+    short: "Colour",
+    eyebrow: "COLOUR YOUR WAY",
+    description: "Find your signature shade.",
+    categories: [
+      "All styles",
+      "Natural",
+      "Red",
+      "Blonde",
+      "Highlights",
+      "Balayage",
+      "Creative",
+    ],
+    examples: [
+      "Chocolate brown",
+      "Caramel balayage",
+      "Burgundy",
+      "Face-framing highlights",
+    ],
+    headline: ["YOUR COLOUR.", "YOUR EXPRESSION."],
+    subtitle: "Find a shade that feels like you.",
+    popular: "Colour favourites",
+    popularNote: "Rich tones. Beautiful dimension.",
+  },
   {
     id: "men",
     label: "Men’s hair",
@@ -34,15 +61,7 @@ export const collectionChoices = [
     short: "Women",
     eyebrow: "MOVEMENT & EXPRESSION",
     description: "Beautiful bobs, soft layers, and a little reinvention.",
-    categories: [
-      "All styles",
-      "Bob",
-      "Pixie",
-      "Layers",
-      "Fringe",
-      "Curly",
-      "Braids",
-    ],
+    categories: ["All styles", ...womenFamilies.map((pair) => pair[1])],
     examples: [
       "Layered bob",
       "Pixie cut",
@@ -59,18 +78,9 @@ export const collectionChoices = [
     id: "beards",
     label: "Beard styles",
     short: "Beards",
-    eyebrow: "SHAPE & DEFINITION",
+    eyebrow: "BEARD STYLES",
     description: "From subtle stubble to a statement beard.",
-    categories: [
-      "All styles",
-      "Stubble",
-      "Short",
-      "Boxed",
-      "Goatee",
-      "Full",
-      "Long",
-      "Moustache",
-    ],
+    categories: ["All styles", ...beardFamilies.map((pair) => pair[1])],
     examples: [
       "Short boxed beard",
       "Light stubble",
@@ -78,8 +88,8 @@ export const collectionChoices = [
       "Full beard",
       "Moustache",
     ],
-    headline: ["SHARP DETAILS.", "STRONG CHARACTER."],
-    subtitle: "Find your shape. Make every detail count.",
+    headline: ["SHARP.", "DEFINED."],
+    subtitle: "Find your signature shape.",
     popular: "Beard favourites",
     popularNote: "Clean edges. Individual character.",
   },
@@ -112,7 +122,7 @@ export const collectionChoices = [
   },
 ] as const;
 export function isCollection(value: string | null): value is CollectionId {
-  return ["men", "women", "beards", "all"].includes(value || "");
+  return ["men", "women", "beards", "colours", "all"].includes(value || "");
 }
 export function collectionOf(style: Hairstyle): Exclude<CollectionId, "all"> {
   return style.collection || "men";
@@ -130,4 +140,30 @@ export function getCollectionPreference(): CollectionId {
   } catch {
     return "men";
   }
+}
+
+export type Audience = "boys" | "girls";
+export function getAudiencePreference(): Audience {
+  try {
+    const saved = localStorage.getItem("uniquie-audience");
+    if (saved === "boys" || saved === "girls") return saved;
+  } catch {}
+  return "boys";
+}
+export function inAudience(style: Hairstyle, audience: Audience) {
+  return audience === "girls"
+    ? ["women", "colours"].includes(collectionOf(style))
+    : !["women", "colours"].includes(collectionOf(style));
+}
+export function normalizeCollectionForAudience(
+  collection: CollectionId,
+  audience: Audience,
+): CollectionId {
+  return audience === "girls"
+    ? collection === "colours"
+      ? "colours"
+      : "women"
+    : collection === "men" || collection === "beards"
+      ? collection
+      : "men";
 }

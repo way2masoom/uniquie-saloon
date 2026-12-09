@@ -1,9 +1,1847 @@
 [
   {
+    "id": "WH-041",
+    "name": "U-Cut",
+    "category": "Basic & shape",
+    "family": "Basic & shape",
+    "tags": [
+      "Basic & shape"
+    ],
+    "description": "U-Cut reference from the basic & shape haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this u-cut reference with your stylist.",
+    "length": "Long",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-041-ref.webp",
+        "angle": "Back",
+        "fit": "contain"
+      }
+    ],
+    "source": {
+      "name": "luzo.app",
+      "url": "https://www.luzo.app/blogs/u-cut-vs-v-cut-hairstyle",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 1
+  },
+  {
+    "id": "WH-042",
+    "name": "V-Cut",
+    "category": "Basic & shape",
+    "family": "Basic & shape",
+    "tags": [
+      "Basic & shape"
+    ],
+    "description": "V-Cut reference from the basic & shape haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this v-cut reference with your stylist.",
+    "length": "Long",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-042-ref.webp",
+        "angle": "Back",
+        "fit": "contain"
+      }
+    ],
+    "source": {
+      "name": "storage.googleapis.com",
+      "url": "https://storage.googleapis.com/donoljuhujcxpe/v-shaped-haircut-vs-straight.html",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 2
+  },
+  {
+    "id": "WH-043",
+    "name": "Deep U-Cut",
+    "category": "Basic & shape",
+    "family": "Basic & shape",
+    "tags": [
+      "Basic & shape"
+    ],
+    "description": "Deep U-Cut reference from the basic & shape haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this deep u-cut reference with your stylist.",
+    "length": "Long",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-043-ref.webp",
+        "angle": "Back",
+        "fit": "contain"
+      }
+    ],
+    "source": {
+      "name": "dev.onallcylinders.com",
+      "url": "https://dev.onallcylinders.com/hairstyles/deep-u-cut-hairstyle.html",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 3
+  },
+  {
+    "id": "WH-044",
+    "name": "Deep V-Cut",
+    "category": "Basic & shape",
+    "family": "Basic & shape",
+    "tags": [
+      "Basic & shape"
+    ],
+    "description": "Deep V-Cut reference from the basic & shape haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this deep v-cut reference with your stylist.",
+    "length": "Long",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-044-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "in.pinterest.com",
+      "url": "https://in.pinterest.com/pin/deep-v-cut--3377768456322630/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 4
+  },
+  {
+    "id": "WH-045",
+    "name": "Straight Cut",
+    "category": "Basic & shape",
+    "family": "Basic & shape",
+    "tags": [
+      "Basic & shape"
+    ],
+    "description": "Straight Cut reference from the basic & shape haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this straight cut reference with your stylist.",
+    "length": "Long",
+    "texture": "Straight",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-045-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "kapsels.net",
+      "url": "https://www.kapsels.net/haarvragen2/knipvorm-lang-haar.htm",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 5
+  },
+  {
+    "id": "WH-046",
+    "name": "Round Cut",
+    "category": "Basic & shape",
+    "family": "Basic & shape",
+    "tags": [
+      "Basic & shape"
+    ],
+    "description": "Round Cut reference from the basic & shape haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this round cut reference with your stylist.",
+    "length": "Long",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-046-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "trilltrill.jp",
+      "url": "https://trilltrill.jp/articles/4116594",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 6
+  },
+  {
+    "id": "WH-047",
+    "name": "Blunt Cut",
+    "category": "Basic & shape",
+    "family": "Basic & shape",
+    "tags": [
+      "Basic & shape"
+    ],
+    "description": "Blunt Cut reference from the basic & shape haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this blunt cut reference with your stylist.",
+    "length": "Medium",
+    "texture": "Straight",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-047-ref.webp",
+        "angle": "Back",
+        "fit": "contain"
+      }
+    ],
+    "source": {
+      "name": "book.weibook.co",
+      "url": "https://book.weibook.co/el-otro-sebastian-la-peluqueria",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 7
+  },
+  {
+    "id": "WH-048",
+    "name": "Oval Cut",
+    "category": "Basic & shape",
+    "family": "Basic & shape",
+    "tags": [
+      "Basic & shape"
+    ],
+    "description": "Oval Cut reference from the basic & shape haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this oval cut reference with your stylist.",
+    "length": "Long",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-048-ref.webp",
+        "angle": "Back",
+        "fit": "contain"
+      }
+    ],
+    "source": {
+      "name": "tr.pinterest.com",
+      "url": "https://tr.pinterest.com/pin/oval-sa-kesimi-modelleri-tarz-kadn--589127195031234934/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 8
+  },
+  {
+    "id": "WH-049",
+    "name": "Step Cut",
+    "category": "Step & layers",
+    "family": "Step & layers",
+    "tags": [
+      "Step & layers"
+    ],
+    "description": "Step Cut reference from the step, layer & feather haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this step cut reference with your stylist.",
+    "length": "Long",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-049-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "in.pinterest.com",
+      "url": "https://in.pinterest.com/smushini/step-cut-hairstyle/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 9
+  },
+  {
+    "id": "WH-050",
+    "name": "Two-Step Cut",
+    "category": "Step & layers",
+    "family": "Step & layers",
+    "tags": [
+      "Step & layers"
+    ],
+    "description": "Two-Step Cut reference from the step, layer & feather haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this two-step cut reference with your stylist.",
+    "length": "Long",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-050-ref.webp",
+        "angle": "Back",
+        "fit": "contain"
+      }
+    ],
+    "source": {
+      "name": "tnhelearning.edu.vn",
+      "url": "https://tnhelearning.edu.vn/top-999-step-cut-for-long-hair-images-amazing-collection-step-cut-for-long-hair-images-full-4k/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 10
+  },
+  {
+    "id": "WH-051",
+    "name": "Three-Step Cut",
+    "category": "Step & layers",
+    "family": "Step & layers",
+    "tags": [
+      "Step & layers"
+    ],
+    "description": "Three-Step Cut reference from the step, layer & feather haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this three-step cut reference with your stylist.",
+    "length": "Long",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-051-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "pinterest.com",
+      "url": "https://www.pinterest.com/pin/how-to-do-step-hair-cut-in-just-3-stepsadvanced-step-hair-cuttutorialeasy-waystep-by-step-cut--729794314624025165/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 11
+  },
+  {
+    "id": "WH-052",
+    "name": "Multi-Step Cut",
+    "category": "Step & layers",
+    "family": "Step & layers",
+    "tags": [
+      "Step & layers"
+    ],
+    "description": "Multi-Step Cut reference from the step, layer & feather haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this multi-step cut reference with your stylist.",
+    "length": "Long",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-052-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "in.pinterest.com",
+      "url": "https://in.pinterest.com/pin/hairstyles--774124929771586/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 12
+  },
+  {
+    "id": "WH-053",
+    "name": "Layer Cut",
+    "category": "Step & layers",
+    "family": "Step & layers",
+    "tags": [
+      "Step & layers"
+    ],
+    "description": "Layer Cut reference from the step, layer & feather haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this layer cut reference with your stylist.",
+    "length": "Long",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-053-ref.webp",
+        "angle": "Back",
+        "fit": "contain"
+      }
+    ],
+    "source": {
+      "name": "salonreserve.com",
+      "url": "https://salonreserve.com/listing/dees-hair-beauty-and-bridal-salon-piliyandala",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 13
+  },
+  {
+    "id": "WH-054",
+    "name": "Long Layer Cut",
+    "category": "Step & layers",
+    "family": "Step & layers",
+    "tags": [
+      "Step & layers"
+    ],
+    "description": "Long Layer Cut reference from the step, layer & feather haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this long layer cut reference with your stylist.",
+    "length": "Long",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-054-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "purplepines.dialndial.com",
+      "url": "https://purplepines.dialndial.com/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 14
+  },
+  {
+    "id": "WH-055",
+    "name": "Short Layer Cut",
+    "category": "Step & layers",
+    "family": "Step & layers",
+    "tags": [
+      "Step & layers"
+    ],
+    "description": "Short Layer Cut reference from the step, layer & feather haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this short layer cut reference with your stylist.",
+    "length": "Short",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-055-ref.webp",
+        "angle": "Back",
+        "fit": "contain"
+      }
+    ],
+    "source": {
+      "name": "locohair.jp",
+      "url": "https://www.locohair.jp/gallery/short/230322/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 15
+  },
+  {
+    "id": "WH-056",
+    "name": "Step Layer Cut",
+    "category": "Step & layers",
+    "family": "Step & layers",
+    "tags": [
+      "Step & layers"
+    ],
+    "description": "Step Layer Cut reference from the step, layer & feather haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this step layer cut reference with your stylist.",
+    "length": "Long",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-056-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "in.pinterest.com",
+      "url": "https://in.pinterest.com/pin/928726754400355717/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 16
+  },
+  {
+    "id": "WH-057",
+    "name": "Feather Cut",
+    "category": "Step & layers",
+    "family": "Step & layers",
+    "tags": [
+      "Step & layers"
+    ],
+    "description": "Feather Cut reference from the step, layer & feather haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this feather cut reference with your stylist.",
+    "length": "Long",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-057-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "boldsky.com",
+      "url": "https://www.boldsky.com/beauty/women-fashion/haircuts-for-long-hair-132366.html",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 17
+  },
+  {
+    "id": "WH-058",
+    "name": "Feather Layer Cut",
+    "category": "Step & layers",
+    "family": "Step & layers",
+    "tags": [
+      "Step & layers"
+    ],
+    "description": "Feather Layer Cut reference from the step, layer & feather haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this feather layer cut reference with your stylist.",
+    "length": "Long",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-058-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "in.pinterest.com",
+      "url": "https://in.pinterest.com/pin/haircut-in-2025--763782418096374613/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 18
+  },
+  {
+    "id": "WH-059",
+    "name": "Face-Framing Cut",
+    "category": "Step & layers",
+    "family": "Step & layers",
+    "tags": [
+      "Step & layers"
+    ],
+    "description": "Face-Framing Cut reference from the step, layer & feather haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this face-framing cut reference with your stylist.",
+    "length": "Medium",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-059-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "haircelona.com",
+      "url": "https://haircelona.com/25-hairstyles-for-round-face-shapes/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 19
+  },
+  {
+    "id": "WH-060",
+    "name": "Choppy Layer Cut",
+    "category": "Step & layers",
+    "family": "Step & layers",
+    "tags": [
+      "Step & layers"
+    ],
+    "description": "Choppy Layer Cut reference from the step, layer & feather haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this choppy layer cut reference with your stylist.",
+    "length": "Long",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-060-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "hairtical.com",
+      "url": "https://www.hairtical.com/20-layered-styles-that-instantly-elevate-your-look/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 20
+  },
+  {
+    "id": "WH-061",
+    "name": "Classic Bob Cut",
+    "category": "Bob cuts",
+    "family": "Bob cuts",
+    "tags": [
+      "Bob cuts"
+    ],
+    "description": "Classic Bob Cut reference from the bob haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this classic bob cut reference with your stylist.",
+    "length": "Medium",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-061-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "pinterest.com",
+      "url": "https://www.pinterest.com/pin/213006257362925623/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 21
+  },
+  {
+    "id": "WH-062",
+    "name": "Short Bob Cut",
+    "category": "Bob cuts",
+    "family": "Bob cuts",
+    "tags": [
+      "Bob cuts"
+    ],
+    "description": "Short Bob Cut reference from the bob haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this short bob cut reference with your stylist.",
+    "length": "Short",
+    "texture": "Straight",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-012-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-012-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-012-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/casual/short/straight/blonde-bob-hairstyle",
+      "credit": "\u00a9 TheHairStyler.com",
+      "kind": "photo"
+    },
+    "requestedNumber": 22
+  },
+  {
+    "id": "WH-063",
+    "name": "Long Bob Cut (Lob)",
+    "category": "Bob cuts",
+    "family": "Bob cuts",
+    "tags": [
+      "Bob cuts"
+    ],
+    "description": "Long Bob Cut (Lob) reference from the bob haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this long bob cut (lob) reference with your stylist.",
+    "length": "Medium",
+    "texture": "Straight",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-001-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-001-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-001-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/formal/medium/straight/shoulder-length-uniform-bob-hair-cut",
+      "credit": "\u00a9 TheHairStyler.com",
+      "kind": "photo"
+    },
+    "requestedNumber": 23
+  },
+  {
+    "id": "WH-064",
+    "name": "A-Line Bob",
+    "category": "Bob cuts",
+    "family": "Bob cuts",
+    "tags": [
+      "Bob cuts"
+    ],
+    "description": "A-Line Bob reference from the bob haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this a-line bob reference with your stylist.",
+    "length": "Short",
+    "texture": "Straight",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-007-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-007-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-007-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/casual/short/straight/sleek-blonde-bob-cut",
+      "credit": "\u00a9 TheHairStyler.com",
+      "kind": "photo"
+    },
+    "requestedNumber": 24
+  },
+  {
+    "id": "WH-065",
+    "name": "Inverted Bob",
+    "category": "Bob cuts",
+    "family": "Bob cuts",
+    "tags": [
+      "Bob cuts"
+    ],
+    "description": "Inverted Bob reference from the bob haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this inverted bob reference with your stylist.",
+    "length": "Medium",
+    "texture": "Straight",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-008-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-008-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-008-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/formal/medium/straight/sleek-inverted-a-line-lob",
+      "credit": "\u00a9 TheHairStyler.com",
+      "kind": "photo"
+    },
+    "requestedNumber": 25
+  },
+  {
+    "id": "WH-066",
+    "name": "Layered Bob",
+    "category": "Bob cuts",
+    "family": "Bob cuts",
+    "tags": [
+      "Bob cuts"
+    ],
+    "description": "Layered Bob reference from the bob haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this layered bob reference with your stylist.",
+    "length": "Medium",
+    "texture": "Straight",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-003-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-003-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-003-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/formal/medium/straight/medium-length-sleek-bob-cut",
+      "credit": "\u00a9 TheHairStyler.com",
+      "kind": "photo"
+    },
+    "requestedNumber": 26
+  },
+  {
+    "id": "WH-067",
+    "name": "French Bob",
+    "category": "Bob cuts",
+    "family": "Bob cuts",
+    "tags": [
+      "Bob cuts"
+    ],
+    "description": "French Bob reference from the bob haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this french bob reference with your stylist.",
+    "length": "Short",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-067-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "uk.pinterest.com",
+      "url": "https://uk.pinterest.com/pin/20-chic-parisian-french-bobs-easy-french-bob--631278072797256422/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 27
+  },
+  {
+    "id": "WH-068",
+    "name": "Asymmetrical Bob",
+    "category": "Bob cuts",
+    "family": "Bob cuts",
+    "tags": [
+      "Bob cuts"
+    ],
+    "description": "Asymmetrical Bob reference from the bob haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this asymmetrical bob reference with your stylist.",
+    "length": "Medium",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-068-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "therighthairstyles.com",
+      "url": "https://therighthairstyles.com/asymmetrical-bobs/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 28
+  },
+  {
+    "id": "WH-069",
+    "name": "Stacked Bob",
+    "category": "Bob cuts",
+    "family": "Bob cuts",
+    "tags": [
+      "Bob cuts"
+    ],
+    "description": "Stacked Bob reference from the bob haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this stacked bob reference with your stylist.",
+    "length": "Medium",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-069-ref.webp",
+        "angle": "Side profile"
+      }
+    ],
+    "source": {
+      "name": "pophaircuts.com",
+      "url": "https://pophaircuts.com/superb-short-hairstyles-for-women",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 29
+  },
+  {
+    "id": "WH-070",
+    "name": "Blunt Bob",
+    "category": "Bob cuts",
+    "family": "Bob cuts",
+    "tags": [
+      "Bob cuts"
+    ],
+    "description": "Blunt Bob reference from the bob haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this blunt bob reference with your stylist.",
+    "length": "Medium",
+    "texture": "Straight",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-011-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-011-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-011-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/formal/medium/straight/sleek-medium-length-bob-haircut",
+      "credit": "\u00a9 TheHairStyler.com",
+      "kind": "photo"
+    },
+    "requestedNumber": 30
+  },
+  {
+    "id": "WH-071",
+    "name": "Straight Front Cut",
+    "category": "Bangs & fringe",
+    "family": "Bangs & fringe",
+    "tags": [
+      "Bangs & fringe"
+    ],
+    "description": "Straight Front Cut reference from the front haircuts & bangs collection.",
+    "barberNotes": "Discuss the outline, length and finish in this straight front cut reference with your stylist.",
+    "length": "Medium",
+    "texture": "Straight",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-071-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "hairtical.com",
+      "url": "https://www.hairtical.com/25-effortless-long-hair-hairstyles-every-woman-needs/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 31
+  },
+  {
+    "id": "WH-072",
+    "name": "Curtain Bangs",
+    "category": "Bangs & fringe",
+    "family": "Bangs & fringe",
+    "tags": [
+      "Bangs & fringe"
+    ],
+    "description": "Curtain Bangs reference from the front haircuts & bangs collection.",
+    "barberNotes": "Discuss the outline, length and finish in this curtain bangs reference with your stylist.",
+    "length": "Medium",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-072-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "pinterest.com",
+      "url": "https://www.pinterest.com/pin/28-really-hot-ideas-to-style-shoulder-length-hair-with-bangs--900086675508245319/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 32
+  },
+  {
+    "id": "WH-073",
+    "name": "Side Bangs",
+    "category": "Bangs & fringe",
+    "family": "Bangs & fringe",
+    "tags": [
+      "Bangs & fringe"
+    ],
+    "description": "Side Bangs reference from the front haircuts & bangs collection.",
+    "barberNotes": "Discuss the outline, length and finish in this side bangs reference with your stylist.",
+    "length": "Medium",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-073-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "latest-hairstyles.com",
+      "url": "https://www.latest-hairstyles.com/medium/layered-haircuts-with-side-bangs.html",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 33
+  },
+  {
+    "id": "WH-074",
+    "name": "Wispy Bangs",
+    "category": "Bangs & fringe",
+    "family": "Bangs & fringe",
+    "tags": [
+      "Bangs & fringe"
+    ],
+    "description": "Wispy Bangs reference from the front haircuts & bangs collection.",
+    "barberNotes": "Discuss the outline, length and finish in this wispy bangs reference with your stylist.",
+    "length": "Medium",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-074-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "pinterest.com",
+      "url": "https://www.pinterest.com/pin/wispy-bangs-sierra-cannon--68744776705/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 34
+  },
+  {
+    "id": "WH-075",
+    "name": "Korean Bangs",
+    "category": "Bangs & fringe",
+    "family": "Bangs & fringe",
+    "tags": [
+      "Bangs & fringe"
+    ],
+    "description": "Korean Bangs reference from the front haircuts & bangs collection.",
+    "barberNotes": "Discuss the outline, length and finish in this korean bangs reference with your stylist.",
+    "length": "Medium",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-075-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "pinterest.com",
+      "url": "https://www.pinterest.com/pin/korean-bangs--347551296256896393/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 35
+  },
+  {
+    "id": "WH-076",
+    "name": "Baby Bangs",
+    "category": "Bangs & fringe",
+    "family": "Bangs & fringe",
+    "tags": [
+      "Bangs & fringe"
+    ],
+    "description": "Baby Bangs reference from the front haircuts & bangs collection.",
+    "barberNotes": "Discuss the outline, length and finish in this baby bangs reference with your stylist.",
+    "length": "Medium",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-076-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "styleoholic.com",
+      "url": "https://www.styleoholic.com/fringe-women-haircuts/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 36
+  },
+  {
+    "id": "WH-077",
+    "name": "Feathered Fringe",
+    "category": "Bangs & fringe",
+    "family": "Bangs & fringe",
+    "tags": [
+      "Bangs & fringe"
+    ],
+    "description": "Feathered Fringe reference from the front haircuts & bangs collection.",
+    "barberNotes": "Discuss the outline, length and finish in this feathered fringe reference with your stylist.",
+    "length": "Long",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-077-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "therighthairstyles.com",
+      "url": "https://therighthairstyles.com/fringe-hairstyles/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 37
+  },
+  {
+    "id": "WH-078",
+    "name": "Bottleneck Bangs",
+    "category": "Bangs & fringe",
+    "family": "Bangs & fringe",
+    "tags": [
+      "Bangs & fringe"
+    ],
+    "description": "Bottleneck Bangs reference from the front haircuts & bangs collection.",
+    "barberNotes": "Discuss the outline, length and finish in this bottleneck bangs reference with your stylist.",
+    "length": "Medium",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-078-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "glamour.com",
+      "url": "https://www.glamour.com/story/bottleneck-bangs-are-the-curtain-bangs-cool-younger-sister",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 38
+  },
+  {
+    "id": "WH-079",
+    "name": "Butterfly Cut",
+    "category": "Modern & trendy",
+    "family": "Modern & trendy",
+    "tags": [
+      "Modern & trendy"
+    ],
+    "description": "Butterfly Cut reference from the modern & trendy haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this butterfly cut reference with your stylist.",
+    "length": "Long",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-079-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "alanhoward.co.uk",
+      "url": "https://www.alanhoward.co.uk/Blog/The-Haircut-Trends-Of-2024/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 39
+  },
+  {
+    "id": "WH-080",
+    "name": "Wolf Cut",
+    "category": "Modern & trendy",
+    "family": "Modern & trendy",
+    "tags": [
+      "Modern & trendy"
+    ],
+    "description": "Wolf Cut reference from the modern & trendy haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this wolf cut reference with your stylist.",
+    "length": "Medium",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-080-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "pinterest.com",
+      "url": "https://www.pinterest.com/pin/hair-that-makes-me-care--8796161763658935/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 40
+  },
+  {
+    "id": "WH-081",
+    "name": "Hush Cut",
+    "category": "Modern & trendy",
+    "family": "Modern & trendy",
+    "tags": [
+      "Modern & trendy"
+    ],
+    "description": "Hush Cut reference from the modern & trendy haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this hush cut reference with your stylist.",
+    "length": "Long",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-081-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "pinterest.com",
+      "url": "https://www.pinterest.com/huamo52/hush-cut/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 41
+  },
+  {
+    "id": "WH-082",
+    "name": "Shag Cut",
+    "category": "Modern & trendy",
+    "family": "Modern & trendy",
+    "tags": [
+      "Modern & trendy"
+    ],
+    "description": "Shag Cut reference from the modern & trendy haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this shag cut reference with your stylist.",
+    "length": "Medium",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-082-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "pinterest.com",
+      "url": "https://www.pinterest.com/pin/11-stylish-short-shag-haircuts-for-2025-fresh-and-edgy-looks-hair-style-in-2025--124060164729592789/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 42
+  },
+  {
+    "id": "WH-083",
+    "name": "Jellyfish Cut",
+    "category": "Modern & trendy",
+    "family": "Modern & trendy",
+    "tags": [
+      "Modern & trendy"
+    ],
+    "description": "Jellyfish Cut reference from the modern & trendy haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this jellyfish cut reference with your stylist.",
+    "length": "Medium",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-083-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "latest-hairstyles.com",
+      "url": "https://www.latest-hairstyles.com/trends/jellyfish-haircut.html",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 43
+  },
+  {
+    "id": "WH-084",
+    "name": "Hime Cut",
+    "category": "Modern & trendy",
+    "family": "Modern & trendy",
+    "tags": [
+      "Modern & trendy"
+    ],
+    "description": "Hime Cut reference from the modern & trendy haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this hime cut reference with your stylist.",
+    "length": "Medium",
+    "texture": "Straight",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-084-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "pinterest.com",
+      "url": "https://www.pinterest.com/pin/349380883607709593/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 44
+  },
+  {
+    "id": "WH-085",
+    "name": "Octopus Cut",
+    "category": "Modern & trendy",
+    "family": "Modern & trendy",
+    "tags": [
+      "Modern & trendy"
+    ],
+    "description": "Octopus Cut reference from the modern & trendy haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this octopus cut reference with your stylist.",
+    "length": "Medium",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-085-ref.webp",
+        "angle": "Back",
+        "fit": "contain"
+      }
+    ],
+    "source": {
+      "name": "therighthairstyles.com",
+      "url": "https://therighthairstyles.com/octopus-haircut/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 45
+  },
+  {
+    "id": "WH-086",
+    "name": "Kitty Cut",
+    "category": "Modern & trendy",
+    "family": "Modern & trendy",
+    "tags": [
+      "Modern & trendy"
+    ],
+    "description": "Kitty Cut reference from the modern & trendy haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this kitty cut reference with your stylist.",
+    "length": "Medium",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-086-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "therighthairstyles.com",
+      "url": "https://therighthairstyles.com/kitty-cut-hair-trend-2024/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 46
+  },
+  {
+    "id": "WH-087",
+    "name": "Rachel Cut",
+    "category": "Modern & trendy",
+    "family": "Modern & trendy",
+    "tags": [
+      "Modern & trendy"
+    ],
+    "description": "Rachel Cut reference from the modern & trendy haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this rachel cut reference with your stylist.",
+    "length": "Medium",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-087-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "wigihair.com",
+      "url": "https://wigihair.com/blogs/news/hairvolution-2024-top-10-trending-hairstyles-of-the-future",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 47
+  },
+  {
+    "id": "WH-088",
+    "name": "Mullet Cut",
+    "category": "Modern & trendy",
+    "family": "Modern & trendy",
+    "tags": [
+      "Modern & trendy"
+    ],
+    "description": "Mullet Cut reference from the modern & trendy haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this mullet cut reference with your stylist.",
+    "length": "Medium",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-088-ref.webp",
+        "angle": "Side profile"
+      }
+    ],
+    "source": {
+      "name": "pinterest.com",
+      "url": "https://www.pinterest.com/ideas/womens-short-mullet-hairstyles/901359802319/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 48
+  },
+  {
+    "id": "WH-089",
+    "name": "Boy Cut",
+    "category": "Short cuts",
+    "family": "Short cuts",
+    "tags": [
+      "Short cuts"
+    ],
+    "description": "Boy Cut reference from the short haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this boy cut reference with your stylist.",
+    "length": "Short",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-089-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "laifentech.com",
+      "url": "https://www.laifentech.com/blogs/women-s-hairstyle/tomboy-haircuts",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 49
+  },
+  {
+    "id": "WH-090",
+    "name": "Pixie Cut",
+    "category": "Short cuts",
+    "family": "Short cuts",
+    "tags": [
+      "Short cuts"
+    ],
+    "description": "Pixie Cut reference from the short haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this pixie cut reference with your stylist.",
+    "length": "Short",
+    "texture": "Wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-013-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-013-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-013-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/casual/short/wavy/textured-pixie-cut-with-waves",
+      "credit": "\u00a9 TheHairStyler.com",
+      "kind": "photo"
+    },
+    "requestedNumber": 50
+  },
+  {
+    "id": "WH-091",
+    "name": "Long Pixie Cut",
+    "category": "Short cuts",
+    "family": "Short cuts",
+    "tags": [
+      "Short cuts"
+    ],
+    "description": "Long Pixie Cut reference from the short haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this long pixie cut reference with your stylist.",
+    "length": "Short",
+    "texture": "Straight",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-016-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-016-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-016-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/casual/short/straight/blonde-pixie-cut-with-side-swept-bangs",
+      "credit": "\u00a9 TheHairStyler.com",
+      "kind": "photo"
+    },
+    "requestedNumber": 51
+  },
+  {
+    "id": "WH-092",
+    "name": "Bixie Cut",
+    "category": "Short cuts",
+    "family": "Short cuts",
+    "tags": [
+      "Short cuts"
+    ],
+    "description": "Bixie Cut reference from the short haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this bixie cut reference with your stylist.",
+    "length": "Short",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-092-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "hairstylesweekly.com",
+      "url": "https://hairstylesweekly.com/bixie-cuts/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 52
+  },
+  {
+    "id": "WH-093",
+    "name": "Mushroom Cut",
+    "category": "Short cuts",
+    "family": "Short cuts",
+    "tags": [
+      "Short cuts"
+    ],
+    "description": "Mushroom Cut reference from the short haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this mushroom cut reference with your stylist.",
+    "length": "Short",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-093-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "tsn.ua",
+      "url": "https://tsn.ua/other/modni-strizhki-ciyeyi-zimi-scho-bude-v-trendi-2025-roku-2728278.html",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 53
+  },
+  {
+    "id": "WH-094",
+    "name": "Undercut",
+    "category": "Short cuts",
+    "family": "Short cuts",
+    "tags": [
+      "Short cuts"
+    ],
+    "description": "Undercut reference from the short haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this undercut reference with your stylist.",
+    "length": "Short",
+    "texture": "Straight",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-014-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-014-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-014-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/formal/short/straight/undercut-pixie-hair-cut-with-piece-y-fringe",
+      "credit": "\u00a9 TheHairStyler.com",
+      "kind": "photo"
+    },
+    "requestedNumber": 54
+  },
+  {
+    "id": "WH-095",
+    "name": "Buzz Cut",
+    "category": "Short cuts",
+    "family": "Short cuts",
+    "tags": [
+      "Short cuts"
+    ],
+    "description": "Buzz Cut reference from the short haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this buzz cut reference with your stylist.",
+    "length": "Short",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-095-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "pinterest.com",
+      "url": "https://www.pinterest.com/pin/653022014805782704/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 55
+  },
+  {
+    "id": "WH-096",
+    "name": "Short Shag Cut",
+    "category": "Short cuts",
+    "family": "Short cuts",
+    "tags": [
+      "Short cuts"
+    ],
+    "description": "Short Shag Cut reference from the short haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this short shag cut reference with your stylist.",
+    "length": "Short",
+    "texture": "Straight / wavy",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-096-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "in.pinterest.com",
+      "url": "https://in.pinterest.com/pin/choppy-brown-short-shag-cut-with-fringe-bangs-trendy-textured-look-in-2025--2322237302417483/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 56
+  },
+  {
+    "id": "WH-097",
+    "name": "Curly Layer Cut",
+    "category": "Curly cuts",
+    "family": "Curly cuts",
+    "tags": [
+      "Curly cuts",
+      "Curly cuts",
+      "Curly"
+    ],
+    "description": "Curly Layer Cut reference from the curly haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this curly layer cut reference with your stylist.",
+    "length": "Long",
+    "texture": "Curly",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-097-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "hairtical.com",
+      "url": "https://www.hairtical.com/20-shoulder-length-haircuts-for-every-hair-type-2/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 57
+  },
+  {
+    "id": "WH-098",
+    "name": "Curly Bob",
+    "category": "Curly cuts",
+    "family": "Curly cuts",
+    "tags": [
+      "Curly cuts",
+      "Curly cuts",
+      "Curly"
+    ],
+    "description": "Curly Bob reference from the curly haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this curly bob reference with your stylist.",
+    "length": "Medium",
+    "texture": "Curly",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-004-0.webp",
+        "angle": "Front"
+      },
+      {
+        "src": "/images/women/wh-004-1.webp",
+        "angle": "Right side"
+      },
+      {
+        "src": "/images/women/wh-004-2.webp",
+        "angle": "Left side"
+      }
+    ],
+    "source": {
+      "name": "TheHairStyler.com",
+      "url": "https://www.thehairstyler.com/hairstyles/casual/medium/curly/medium-length-bob-cut-with-curls",
+      "credit": "\u00a9 TheHairStyler.com",
+      "kind": "photo"
+    },
+    "requestedNumber": 58
+  },
+  {
+    "id": "WH-099",
+    "name": "Curly Wolf Cut",
+    "category": "Curly cuts",
+    "family": "Curly cuts",
+    "tags": [
+      "Curly cuts",
+      "Curly cuts",
+      "Curly"
+    ],
+    "description": "Curly Wolf Cut reference from the curly haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this curly wolf cut reference with your stylist.",
+    "length": "Medium",
+    "texture": "Curly",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-099-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "therighthairstyles.com",
+      "url": "https://therighthairstyles.com/wolf-cut-curly-hair/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 59
+  },
+  {
+    "id": "WH-100",
+    "name": "Curly Shag Cut",
+    "category": "Curly cuts",
+    "family": "Curly cuts",
+    "tags": [
+      "Curly cuts",
+      "Curly cuts",
+      "Curly"
+    ],
+    "description": "Curly Shag Cut reference from the curly haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this curly shag cut reference with your stylist.",
+    "length": "Medium",
+    "texture": "Curly",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-100-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "therighthairstyles.com",
+      "url": "https://therighthairstyles.com/curly-shag-haircut/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 60
+  },
+  {
+    "id": "WH-101",
+    "name": "Curly Pixie Cut",
+    "category": "Curly cuts",
+    "family": "Curly cuts",
+    "tags": [
+      "Curly cuts",
+      "Curly cuts",
+      "Curly"
+    ],
+    "description": "Curly Pixie Cut reference from the curly haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this curly pixie cut reference with your stylist.",
+    "length": "Short",
+    "texture": "Curly",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-101-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "pinterest.com",
+      "url": "https://www.pinterest.com/pin/29062360089258905/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 61
+  },
+  {
+    "id": "WH-102",
+    "name": "Curly U-Cut",
+    "category": "Curly cuts",
+    "family": "Curly cuts",
+    "tags": [
+      "Curly cuts",
+      "Curly cuts",
+      "Curly"
+    ],
+    "description": "Curly U-Cut reference from the curly haircuts collection.",
+    "barberNotes": "Discuss the outline, length and finish in this curly u-cut reference with your stylist.",
+    "length": "Long",
+    "texture": "Curly",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/women/wh-102-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "pinterest.com",
+      "url": "https://www.pinterest.com/pin/curly-girl-haircut--608197124665254915/",
+      "credit": "Online style reference \u00b7 original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 62
+  },
+  {
     "id": "WH-001",
     "name": "Classic Blunt Lob With Sleek Finish",
-    "category": "Bob",
+    "category": "Bob cuts",
     "tags": [
+      "Bob cuts",
       "Bob"
     ],
     "description": "A bob reference to explore with your stylist.",
@@ -29,15 +1867,17 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/formal/medium/straight/shoulder-length-uniform-bob-hair-cut",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Bob cuts"
   },
   {
     "id": "WH-002",
     "name": "Sophisticated Shoulder-Length Lob",
-    "category": "Bob",
+    "category": "Bob cuts",
     "tags": [
+      "Bob cuts",
       "Bob"
     ],
     "description": "A bob reference to explore with your stylist.",
@@ -63,15 +1903,17 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/formal/medium/straight/shoulder-length-bob-haircut-blow-dried-straight",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Bob cuts"
   },
   {
     "id": "WH-003",
     "name": "Medium-Length Bob With Polished Finish",
-    "category": "Bob",
+    "category": "Bob cuts",
     "tags": [
+      "Bob cuts",
       "Bob"
     ],
     "description": "A bob reference to explore with your stylist.",
@@ -97,17 +1939,20 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/formal/medium/straight/medium-length-sleek-bob-cut",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Bob cuts"
   },
   {
     "id": "WH-004",
     "name": "Medium-Length Bob Cut With Curls",
-    "category": "Bob",
+    "category": "Bob cuts",
     "tags": [
+      "Bob cuts",
       "Bob",
-      "Curly"
+      "Curly",
+      "Curly cuts"
     ],
     "description": "A bob reference to explore with your stylist.",
     "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
@@ -132,15 +1977,17 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/casual/medium/curly/medium-length-bob-cut-with-curls",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Bob cuts"
   },
   {
     "id": "WH-005",
     "name": "Classic Chin-Length Blunt Bob Cut With Polished Finish",
-    "category": "Bob",
+    "category": "Bob cuts",
     "tags": [
+      "Bob cuts",
       "Bob"
     ],
     "description": "A bob reference to explore with your stylist.",
@@ -166,17 +2013,20 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/formal/short/straight/chin-length-bob-cut",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Bob cuts"
   },
   {
     "id": "WH-006",
     "name": "Pastel Pink Lob Cut With Face-Framing Fringe",
-    "category": "Bob",
+    "category": "Bob cuts",
     "tags": [
+      "Bob cuts",
       "Bob",
-      "Fringe"
+      "Fringe",
+      "Bangs & fringe"
     ],
     "description": "A bob reference to explore with your stylist.",
     "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
@@ -201,15 +2051,17 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/casual/medium/straight/blonde-lob-cut",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Bob cuts"
   },
   {
     "id": "WH-007",
     "name": "Short Blunt Angled Bob Cut",
-    "category": "Bob",
+    "category": "Bob cuts",
     "tags": [
+      "Bob cuts",
       "Bob"
     ],
     "description": "A bob reference to explore with your stylist.",
@@ -235,15 +2087,17 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/casual/short/straight/sleek-blonde-bob-cut",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Bob cuts"
   },
   {
     "id": "WH-008",
     "name": "Sleek Inverted A-Line Lob With Round Shape",
-    "category": "Bob",
+    "category": "Bob cuts",
     "tags": [
+      "Bob cuts",
       "Bob"
     ],
     "description": "A bob reference to explore with your stylist.",
@@ -269,15 +2123,17 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/formal/medium/straight/sleek-inverted-a-line-lob",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Bob cuts"
   },
   {
     "id": "WH-009",
     "name": "Classic Chin-Length Bob With Soft Inward-Curving Ends",
-    "category": "Bob",
+    "category": "Bob cuts",
     "tags": [
+      "Bob cuts",
       "Bob"
     ],
     "description": "A bob reference to explore with your stylist.",
@@ -303,15 +2159,17 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/formal/short/straight/sleek-chin-length-bob-haircut",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Bob cuts"
   },
   {
     "id": "WH-010",
     "name": "Chin-Length Pageboy Bob Cut",
-    "category": "Bob",
+    "category": "Bob cuts",
     "tags": [
+      "Bob cuts",
       "Bob"
     ],
     "description": "A bob reference to explore with your stylist.",
@@ -337,15 +2195,17 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/formal/short/straight/black-bob-haircut",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Bob cuts"
   },
   {
     "id": "WH-011",
     "name": "Sleek Sophisticated Blunt-Cut Bob",
-    "category": "Bob",
+    "category": "Bob cuts",
     "tags": [
+      "Bob cuts",
       "Bob"
     ],
     "description": "A bob reference to explore with your stylist.",
@@ -371,15 +2231,17 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/formal/medium/straight/sleek-medium-length-bob-haircut",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Bob cuts"
   },
   {
     "id": "WH-012",
     "name": "Sophisticated And Youthful Micro Bob Haircut",
-    "category": "Bob",
+    "category": "Bob cuts",
     "tags": [
+      "Bob cuts",
       "Bob"
     ],
     "description": "A bob reference to explore with your stylist.",
@@ -405,15 +2267,17 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/casual/short/straight/blonde-bob-hairstyle",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Bob cuts"
   },
   {
     "id": "WH-013",
     "name": "Classic Pixie Cut With Modern Twist",
-    "category": "Pixie",
+    "category": "Short cuts",
     "tags": [
+      "Short cuts",
       "Pixie"
     ],
     "description": "A pixie reference to explore with your stylist.",
@@ -439,17 +2303,20 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/casual/short/wavy/textured-pixie-cut-with-waves",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Short cuts"
   },
   {
     "id": "WH-014",
     "name": "Undercut Pixie Cut With Piece-Y Fringe",
-    "category": "Pixie",
+    "category": "Short cuts",
     "tags": [
+      "Short cuts",
       "Pixie",
-      "Fringe"
+      "Fringe",
+      "Bangs & fringe"
     ],
     "description": "A pixie reference to explore with your stylist.",
     "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
@@ -474,17 +2341,20 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/formal/short/straight/undercut-pixie-hair-cut-with-piece-y-fringe",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Short cuts"
   },
   {
     "id": "WH-015",
     "name": "Textured Pixie Cut With Choppy Bangs",
-    "category": "Pixie",
+    "category": "Short cuts",
     "tags": [
+      "Short cuts",
       "Pixie",
-      "Fringe"
+      "Fringe",
+      "Bangs & fringe"
     ],
     "description": "A pixie reference to explore with your stylist.",
     "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
@@ -509,17 +2379,20 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/casual/short/straight/everyday-pixie-cut",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Short cuts"
   },
   {
     "id": "WH-016",
     "name": "Pixie Cut With Soft Side-Swept Fringe",
-    "category": "Pixie",
+    "category": "Short cuts",
     "tags": [
+      "Short cuts",
       "Pixie",
-      "Fringe"
+      "Fringe",
+      "Bangs & fringe"
     ],
     "description": "A pixie reference to explore with your stylist.",
     "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
@@ -544,15 +2417,17 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/casual/short/straight/blonde-pixie-cut-with-side-swept-bangs",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Short cuts"
   },
   {
     "id": "WH-017",
     "name": "Side-Swept Pixie Cut",
-    "category": "Pixie",
+    "category": "Short cuts",
     "tags": [
+      "Short cuts",
       "Pixie"
     ],
     "description": "A pixie reference to explore with your stylist.",
@@ -578,15 +2453,17 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/casual/short/straight/pixie-cut-with-short-sides",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Short cuts"
   },
   {
     "id": "WH-018",
     "name": "Classic Pixie Cut With Smooth Finish",
-    "category": "Pixie",
+    "category": "Short cuts",
     "tags": [
+      "Short cuts",
       "Pixie"
     ],
     "description": "A pixie reference to explore with your stylist.",
@@ -612,17 +2489,20 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/formal/short/straight/classic-pixie-hair-cut-with-smooth-finish",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Short cuts"
   },
   {
     "id": "WH-019",
     "name": "Textured Shaggy Pixie Cut With Choppy Micro Bangs",
-    "category": "Pixie",
+    "category": "Short cuts",
     "tags": [
+      "Short cuts",
       "Pixie",
-      "Fringe"
+      "Fringe",
+      "Bangs & fringe"
     ],
     "description": "A pixie reference to explore with your stylist.",
     "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
@@ -647,15 +2527,17 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/casual/short/wavy/textured-shaggy-pixie-cut-with-choppy-micro-bangs",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Short cuts"
   },
   {
     "id": "WH-020",
     "name": "Classic Side-Parted Pixie Cut",
-    "category": "Pixie",
+    "category": "Short cuts",
     "tags": [
+      "Short cuts",
       "Pixie"
     ],
     "description": "A pixie reference to explore with your stylist.",
@@ -681,15 +2563,17 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/casual/short/straight/pixie-cut-with-side-swept-bangs",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Short cuts"
   },
   {
     "id": "WH-021",
     "name": "Modern Pixie Cut With Voluminous Top",
-    "category": "Pixie",
+    "category": "Short cuts",
     "tags": [
+      "Short cuts",
       "Pixie"
     ],
     "description": "A pixie reference to explore with your stylist.",
@@ -715,17 +2599,20 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/casual/short/wavy/pixie-hair-cut-with-waves",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Short cuts"
   },
   {
     "id": "WH-022",
     "name": "Long Easy-Going Hairstyle With Voluminous Soft Curls",
-    "category": "Layers",
+    "category": "Step & layers",
     "tags": [
+      "Step & layers",
       "Layers",
-      "Curly"
+      "Curly",
+      "Curly cuts"
     ],
     "description": "A layers reference to explore with your stylist.",
     "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
@@ -750,15 +2637,17 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/formal/long/curly/blonde-hairstyle-with-large-end-curls",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Step & layers"
   },
   {
     "id": "WH-023",
     "name": "Long Elegant Hairstyle With Sleek Finish",
-    "category": "Layers",
+    "category": "Step & layers",
     "tags": [
+      "Step & layers",
       "Layers"
     ],
     "description": "A layers reference to explore with your stylist.",
@@ -784,17 +2673,20 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/formal/long/straight/sleek-hairstyle-with-polished-finish",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Step & layers"
   },
   {
     "id": "WH-024",
     "name": "Long Hairstyle With Casual Mid-To-End Curls",
-    "category": "Layers",
+    "category": "Step & layers",
     "tags": [
+      "Step & layers",
       "Layers",
-      "Curly"
+      "Curly",
+      "Curly cuts"
     ],
     "description": "A layers reference to explore with your stylist.",
     "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
@@ -819,17 +2711,20 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/casual/long/curly/light-brown-hairstyle-with-casual-mid-to-end-curls%20",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Step & layers"
   },
   {
     "id": "WH-025",
     "name": "Long Voluminous Blowout With Large Bouncy Curls",
-    "category": "Layers",
+    "category": "Step & layers",
     "tags": [
+      "Step & layers",
       "Layers",
-      "Curly"
+      "Curly",
+      "Curly cuts"
     ],
     "description": "A layers reference to explore with your stylist.",
     "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
@@ -854,17 +2749,20 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/casual/long/curly/hairstyle-with-large-bouncy-curls",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Step & layers"
   },
   {
     "id": "WH-026",
     "name": "Long Glamorous Hairstyle With Loose Cascading Waves",
-    "category": "Layers",
+    "category": "Step & layers",
     "tags": [
+      "Step & layers",
       "Layers",
-      "Curly"
+      "Curly",
+      "Curly cuts"
     ],
     "description": "A layers reference to explore with your stylist.",
     "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
@@ -889,15 +2787,17 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/formal/long/curly/wedding-hairstyle-with-curls",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Step & layers"
   },
   {
     "id": "WH-027",
     "name": "Long Blonde Hairstyle With Polished Finish",
-    "category": "Layers",
+    "category": "Step & layers",
     "tags": [
+      "Step & layers",
       "Layers"
     ],
     "description": "A layers reference to explore with your stylist.",
@@ -923,15 +2823,17 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/formal/long/straight/blonde-sleek-hairstyle",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Step & layers"
   },
   {
     "id": "WH-028",
     "name": "Retro Vintage Pin-Up Hairstyle With Hollywood Blowout Waves",
-    "category": "Layers",
+    "category": "Step & layers",
     "tags": [
+      "Step & layers",
       "Layers"
     ],
     "description": "A layers reference to explore with your stylist.",
@@ -957,17 +2859,20 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/formal/long/wavy/retro-vintage-pin-up-hairstyle-with-hollywood-blowout-waves",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Step & layers"
   },
   {
     "id": "WH-029",
     "name": "Long Loose Hairstyle With Flowing Curls",
-    "category": "Layers",
+    "category": "Step & layers",
     "tags": [
+      "Step & layers",
       "Layers",
-      "Curly"
+      "Curly",
+      "Curly cuts"
     ],
     "description": "A layers reference to explore with your stylist.",
     "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
@@ -992,17 +2897,20 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/casual/long/curly/loose-hairstyle-with-flowing-curls",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Step & layers"
   },
   {
     "id": "WH-030",
     "name": "Long Hairstyle With Cascading Curls",
-    "category": "Layers",
+    "category": "Step & layers",
     "tags": [
+      "Step & layers",
       "Layers",
-      "Curly"
+      "Curly",
+      "Curly cuts"
     ],
     "description": "A layers reference to explore with your stylist.",
     "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
@@ -1027,17 +2935,20 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/casual/long/curly/brown-hairstyle-with-cascading-curls",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Step & layers"
   },
   {
     "id": "WH-031",
     "name": "Long Voluminous Hairstyle With Bouncy Curls",
-    "category": "Layers",
+    "category": "Step & layers",
     "tags": [
+      "Step & layers",
       "Layers",
-      "Curly"
+      "Curly",
+      "Curly cuts"
     ],
     "description": "A layers reference to explore with your stylist.",
     "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
@@ -1062,17 +2973,20 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/casual/long/curly/medium-length-hairstyle-with-mid-end-curls",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Step & layers"
   },
   {
     "id": "WH-032",
     "name": "Long Hairstyle With Natural Curls",
-    "category": "Layers",
+    "category": "Step & layers",
     "tags": [
+      "Step & layers",
       "Layers",
-      "Curly"
+      "Curly",
+      "Curly cuts"
     ],
     "description": "A layers reference to explore with your stylist.",
     "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
@@ -1097,15 +3011,17 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/casual/long/curly/long-hairstyle-with-natural-curls",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Step & layers"
   },
   {
     "id": "WH-033",
     "name": "Long And Loose Black Hairstyle With Sleek Finish",
-    "category": "Layers",
+    "category": "Step & layers",
     "tags": [
+      "Step & layers",
       "Layers"
     ],
     "description": "A layers reference to explore with your stylist.",
@@ -1131,15 +3047,17 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/formal/long/straight/long-sleek-black-hairstyle",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Step & layers"
   },
   {
     "id": "WH-034",
     "name": "Elegant Updo With Braided Headband",
-    "category": "Braids",
+    "category": "Modern & trendy",
     "tags": [
+      "Modern & trendy",
       "Braids"
     ],
     "description": "A braids reference to explore with your stylist.",
@@ -1165,15 +3083,17 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/formal/long/wavy/elegant-updo-hairstyle",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Modern & trendy"
   },
   {
     "id": "WH-035",
     "name": "Youthful Braided Hairstyle",
-    "category": "Braids",
+    "category": "Modern & trendy",
     "tags": [
+      "Modern & trendy",
       "Braids"
     ],
     "description": "A braids reference to explore with your stylist.",
@@ -1199,15 +3119,17 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/casual/medium/straight/hairstyle-with-braids",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Modern & trendy"
   },
   {
     "id": "WH-036",
     "name": "Long And Smooth With Top Braids",
-    "category": "Braids",
+    "category": "Modern & trendy",
     "tags": [
+      "Modern & trendy",
       "Braids"
     ],
     "description": "A braids reference to explore with your stylist.",
@@ -1225,15 +3147,17 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/casual/long/straight/Long-Straight-Braided-Hairstyle",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Modern & trendy"
   },
   {
     "id": "WH-037",
     "name": "Short Braided Light Blonde and Pink Two-Tone Hairstyle",
-    "category": "Braids",
+    "category": "Modern & trendy",
     "tags": [
+      "Modern & trendy",
       "Braids"
     ],
     "description": "A braids reference to explore with your stylist.",
@@ -1255,15 +3179,17 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/casual/short/wavy/braided-hairstyle",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Modern & trendy"
   },
   {
     "id": "WH-038",
     "name": "Braided Updo With Corkscrew Curls And Side Swept Bangs",
-    "category": "Braids",
+    "category": "Bangs & fringe",
     "tags": [
+      "Bangs & fringe",
       "Braids",
       "Fringe"
     ],
@@ -1290,18 +3216,21 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/casual/medium/wavy/medium-braided-updo",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Bangs & fringe"
   },
   {
     "id": "WH-039",
     "name": "Long Two-Tone Braided Hairstyle with Side Swept Bangs",
-    "category": "Braids",
+    "category": "Bangs & fringe",
     "tags": [
+      "Bangs & fringe",
       "Braids",
       "Curly",
-      "Fringe"
+      "Fringe",
+      "Curly cuts"
     ],
     "description": "A braids reference to explore with your stylist.",
     "barberNotes": "Show your stylist the reference images and discuss length, shape and your natural texture.",
@@ -1326,15 +3255,17 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/casual/half-up-long/curly/braided-two-tone-hairstyle",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Bangs & fringe"
   },
   {
     "id": "WH-040",
     "name": "Voluminous Golden Blonde Braided Hairstyle With Light Blonde Highlights",
-    "category": "Braids",
+    "category": "Modern & trendy",
     "tags": [
+      "Modern & trendy",
       "Braids"
     ],
     "description": "A braids reference to explore with your stylist.",
@@ -1360,8 +3291,9 @@
     "source": {
       "name": "TheHairStyler.com",
       "url": "https://www.thehairstyler.com/hairstyles/casual/half-up-long/straight/Casual-blonde-braided-hairstyle",
-      "credit": "© TheHairStyler.com",
+      "credit": "\u00a9 TheHairStyler.com",
       "kind": "photo"
-    }
+    },
+    "family": "Modern & trendy"
   }
 ]

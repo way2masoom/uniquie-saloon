@@ -22,7 +22,19 @@ assert(
   beards.every((style) => style.id.startsWith("BS-")),
   "Beard style IDs must use BS",
 );
-const styles = [...men, ...women, ...beards];
+const colours = await readCatalogue("hair-colours");
+assert.equal(colours.length, 36);
+for (const [kind, data] of [
+  ["women", women],
+  ["beards", beards],
+]) {
+  for (const requested of await readCatalogue("requested-" + kind))
+    assert(
+      data.some((s) => s.name === requested.name),
+      "Missing " + requested.name,
+    );
+}
+const styles = [...men, ...women, ...beards, ...colours];
 assert(styles.length >= 201, "At least 201 styles required");
 assert.equal(
   new Set(styles.map((s) => s.id)).size,

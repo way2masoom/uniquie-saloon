@@ -1,12 +1,13 @@
 {
-  "total": 302,
+  "total": 432,
   "collections": {
     "men": 245,
-    "women": 40,
-    "beards": 17
+    "women": 102,
+    "beards": 49,
+    "colours": 36
   },
-  "realPhotos": 232,
+  "realPhotos": 362,
   "aiReferences": 64,
-  "multipleAngles": 162,
-  "backViews": 57
+  "multipleAngles": 172,
+  "backViews": 66
 }

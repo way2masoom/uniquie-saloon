@@ -1,9 +1,184 @@
 [
   {
+    "id": "BS-018",
+    "name": "L-Shape Beard",
+    "category": "Shaped beard",
+    "family": "Shaped beard",
+    "tags": [
+      "Shaped beard"
+    ],
+    "description": "L-Shape Beard reference from the shaped beard designs collection.",
+    "barberNotes": "Discuss the outline, length and finish in this l-shape beard reference with your barber.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "L-shape",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-018-detail.webp",
+        "angle": "Side profile"
+      }
+    ],
+    "source": {
+      "name": "Pinterest · beard reference",
+      "url": "https://www.pinterest.com/pin/76350156157947490/",
+      "credit": "Style reference · original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 1
+  },
+  {
+    "id": "BS-019",
+    "name": "V-Shape Beard",
+    "category": "Shaped beard",
+    "family": "Shaped beard",
+    "tags": [
+      "Shaped beard"
+    ],
+    "description": "V-Shape Beard reference from the shaped beard designs collection.",
+    "barberNotes": "Discuss the outline, length and finish in this v-shape beard reference with your barber.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "V-shape",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-019-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "beardstyle.net",
+      "url": "https://beardstyle.net/the-v-shape-beard/",
+      "credit": "Online style reference · original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 2
+  },
+  {
+    "id": "BS-020",
+    "name": "U-Shape Beard",
+    "category": "Shaped beard",
+    "family": "Shaped beard",
+    "tags": [
+      "Shaped beard"
+    ],
+    "description": "U-Shape Beard reference from the shaped beard designs collection.",
+    "barberNotes": "Discuss the outline, length and finish in this u-shape beard reference with your barber.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "U-shape",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-020-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "necktonuts.com",
+      "url": "https://www.necktonuts.com/blog/your-neckline-is-ruining-everything",
+      "credit": "Online style reference · original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 3
+  },
+  {
+    "id": "BS-021",
+    "name": "Square Beard",
+    "category": "Shaped beard",
+    "family": "Shaped beard",
+    "tags": [
+      "Shaped beard"
+    ],
+    "description": "Square Beard reference from the shaped beard designs collection.",
+    "barberNotes": "Discuss the outline, length and finish in this square beard reference with your barber.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "Square",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-021-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "beardstyle.net",
+      "url": "https://beardstyle.net/square-beard/",
+      "credit": "Online style reference · original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 4
+  },
+  {
+    "id": "BS-022",
+    "name": "Round Beard",
+    "category": "Shaped beard",
+    "family": "Shaped beard",
+    "tags": [
+      "Shaped beard"
+    ],
+    "description": "Round Beard reference from the shaped beard designs collection.",
+    "barberNotes": "Discuss the outline, length and finish in this round beard reference with your barber.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "Rounded",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-022-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "in.pinterest.com",
+      "url": "https://in.pinterest.com/pin/712483603521121166/",
+      "credit": "Online style reference · original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 5
+  },
+  {
+    "id": "BS-023",
+    "name": "Ducktail Beard",
+    "category": "Shaped beard",
+    "family": "Shaped beard",
+    "tags": [
+      "Shaped beard"
+    ],
+    "description": "Ducktail Beard reference from the shaped beard designs collection.",
+    "barberNotes": "Discuss the outline, length and finish in this ducktail beard reference with your barber.",
+    "length": "Long",
+    "texture": "All textures",
+    "shape": "Pointed",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-023-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "fr.pinterest.com",
+      "url": "https://fr.pinterest.com/burgjulien40130/barbe-longue/",
+      "credit": "Online style reference · original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 6
+  },
+  {
     "id": "BS-001",
     "name": "Light Stubble",
-    "category": "Stubble",
+    "category": "Short beard",
     "tags": [
+      "Short beard",
       "Stubble",
       "Short"
     ],
@@ -25,13 +200,45 @@
       "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
       "credit": "© Beardbrand / credited photographer",
       "kind": "photo"
-    }
+    },
+    "family": "Short beard",
+    "requestedNumber": 7
+  },
+  {
+    "id": "BS-024",
+    "name": "Medium Stubble",
+    "category": "Short beard",
+    "family": "Short beard",
+    "tags": [
+      "Short beard"
+    ],
+    "description": "Medium Stubble reference from the short beard styles collection.",
+    "barberNotes": "Discuss the outline, length and finish in this medium stubble reference with your barber.",
+    "length": "Very short",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-024-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "beardstylesnow.mystrikingly.com",
+      "url": "https://beardstylesnow.mystrikingly.com/blog/raise-the-fashion-bar-with-medium-stubble-beard",
+      "credit": "Online style reference · original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 8
   },
   {
     "id": "BS-002",
     "name": "Heavy Stubble",
-    "category": "Stubble",
+    "category": "Short beard",
     "tags": [
+      "Short beard",
       "Stubble",
       "Short"
     ],
@@ -53,67 +260,16 @@
       "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
       "credit": "© Beardbrand / credited photographer",
       "kind": "photo"
-    }
-  },
-  {
-    "id": "BS-003",
-    "name": "Corporate Beard",
-    "category": "Short",
-    "tags": [
-      "Short"
-    ],
-    "description": "A facial-hair reference to tailor with your barber.",
-    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
-    "length": "Short",
-    "texture": "All textures",
-    "shape": "Boxed",
-    "maintenance": "Medium",
-    "badge": "",
-    "images": [
-      {
-        "src": "/images/beards/bs-003-0.webp",
-        "angle": "Style reference"
-      }
-    ],
-    "source": {
-      "name": "Beardbrand",
-      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
-      "credit": "© Beardbrand / credited photographer",
-      "kind": "photo"
-    }
-  },
-  {
-    "id": "BS-004",
-    "name": "Short Rounded Beard",
-    "category": "Short",
-    "tags": [
-      "Short"
-    ],
-    "description": "A facial-hair reference to tailor with your barber.",
-    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
-    "length": "Short",
-    "texture": "All textures",
-    "shape": "Rounded",
-    "maintenance": "Medium",
-    "badge": "",
-    "images": [
-      {
-        "src": "/images/beards/bs-004-0.webp",
-        "angle": "Style reference"
-      }
-    ],
-    "source": {
-      "name": "Beardbrand",
-      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
-      "credit": "© Beardbrand / credited photographer",
-      "kind": "photo"
-    }
+    },
+    "family": "Short beard",
+    "requestedNumber": 9
   },
   {
     "id": "BS-005",
     "name": "Short Boxed Beard",
-    "category": "Boxed",
+    "category": "Short beard",
     "tags": [
+      "Short beard",
       "Boxed"
     ],
     "description": "A facial-hair reference to tailor with your barber.",
@@ -125,53 +281,29 @@
     "badge": "",
     "images": [
       {
-        "src": "/images/beards/bs-005-0.webp",
+        "src": "/images/beards/bs-005-detail.webp",
         "angle": "Style reference"
       }
     ],
     "source": {
-      "name": "Beardbrand",
-      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
-      "credit": "© Beardbrand / credited photographer",
+      "name": "Braun",
+      "url": "https://in.braun.com/en-in/male-grooming/the-world-of-styling-and-trimming/how-to-grow-trim-short-beard",
+      "credit": "Style reference · original photographer retains rights",
       "kind": "photo"
-    }
+    },
+    "family": "Short beard",
+    "requestedNumber": 10
   },
   {
-    "id": "BS-006",
-    "name": "Faded Beard",
-    "category": "Short",
+    "id": "BS-025",
+    "name": "Chin Strap Beard",
+    "category": "Short beard",
+    "family": "Short beard",
     "tags": [
-      "Short"
+      "Short beard"
     ],
-    "description": "A facial-hair reference to tailor with your barber.",
-    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
-    "length": "Short",
-    "texture": "All textures",
-    "shape": "Boxed",
-    "maintenance": "Medium",
-    "badge": "",
-    "images": [
-      {
-        "src": "/images/beards/bs-006-0.webp",
-        "angle": "Style reference"
-      }
-    ],
-    "source": {
-      "name": "Beardbrand",
-      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
-      "credit": "© Beardbrand / credited photographer",
-      "kind": "photo"
-    }
-  },
-  {
-    "id": "BS-007",
-    "name": "Hollywoodian",
-    "category": "Short",
-    "tags": [
-      "Short"
-    ],
-    "description": "A facial-hair reference to tailor with your barber.",
-    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
+    "description": "Chin Strap Beard reference from the short beard styles collection.",
+    "barberNotes": "Discuss the outline, length and finish in this chin strap beard reference with your barber.",
     "length": "Short",
     "texture": "All textures",
     "shape": "Natural",
@@ -179,163 +311,28 @@
     "badge": "",
     "images": [
       {
-        "src": "/images/beards/bs-007-0.webp",
+        "src": "/images/beards/bs-025-ref.webp",
         "angle": "Style reference"
       }
     ],
     "source": {
-      "name": "Beardbrand",
-      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
-      "credit": "© Beardbrand / credited photographer",
+      "name": "artofit.org",
+      "url": "https://www.artofit.org/image-gallery/947515209087145618/15-best-chin-strap-beard-styles-that-will-define-your-jawline/",
+      "credit": "Online style reference · original photographer retains rights",
       "kind": "photo"
-    }
+    },
+    "requestedNumber": 11
   },
   {
-    "id": "BS-008",
-    "name": "Verdi Beard",
-    "category": "Full",
+    "id": "BS-026",
+    "name": "Short Fade Beard",
+    "category": "Short beard",
+    "family": "Short beard",
     "tags": [
-      "Full"
+      "Short beard"
     ],
-    "description": "A facial-hair reference to tailor with your barber.",
-    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
-    "length": "Medium",
-    "texture": "All textures",
-    "shape": "Rounded",
-    "maintenance": "Medium",
-    "badge": "",
-    "images": [
-      {
-        "src": "/images/beards/bs-008-0.webp",
-        "angle": "Style reference"
-      }
-    ],
-    "source": {
-      "name": "Beardbrand",
-      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
-      "credit": "© Beardbrand / credited photographer",
-      "kind": "photo"
-    }
-  },
-  {
-    "id": "BS-009",
-    "name": "Power Beard",
-    "category": "Full",
-    "tags": [
-      "Full"
-    ],
-    "description": "A facial-hair reference to tailor with your barber.",
-    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
-    "length": "Long",
-    "texture": "All textures",
-    "shape": "Natural",
-    "maintenance": "Medium",
-    "badge": "",
-    "images": [
-      {
-        "src": "/images/beards/bs-009-0.webp",
-        "angle": "Style reference"
-      }
-    ],
-    "source": {
-      "name": "Beardbrand",
-      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
-      "credit": "© Beardbrand / credited photographer",
-      "kind": "photo"
-    }
-  },
-  {
-    "id": "BS-010",
-    "name": "Beard with Walrus Moustache",
-    "category": "Full",
-    "tags": [
-      "Full"
-    ],
-    "description": "A facial-hair reference to tailor with your barber.",
-    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
-    "length": "Long",
-    "texture": "All textures",
-    "shape": "Natural",
-    "maintenance": "Medium",
-    "badge": "",
-    "images": [
-      {
-        "src": "/images/beards/bs-010-0.webp",
-        "angle": "Style reference"
-      }
-    ],
-    "source": {
-      "name": "Beardbrand",
-      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
-      "credit": "© Beardbrand / credited photographer",
-      "kind": "photo"
-    }
-  },
-  {
-    "id": "BS-011",
-    "name": "Spade Beard",
-    "category": "Long",
-    "tags": [
-      "Long",
-      "Full"
-    ],
-    "description": "A facial-hair reference to tailor with your barber.",
-    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
-    "length": "Long",
-    "texture": "All textures",
-    "shape": "Pointed",
-    "maintenance": "Medium",
-    "badge": "",
-    "images": [
-      {
-        "src": "/images/beards/bs-011-0.webp",
-        "angle": "Style reference"
-      }
-    ],
-    "source": {
-      "name": "Beardbrand",
-      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
-      "credit": "© Beardbrand / credited photographer",
-      "kind": "photo"
-    }
-  },
-  {
-    "id": "BS-012",
-    "name": "Bandholz Beard",
-    "category": "Long",
-    "tags": [
-      "Long",
-      "Full"
-    ],
-    "description": "A facial-hair reference to tailor with your barber.",
-    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
-    "length": "Long",
-    "texture": "All textures",
-    "shape": "Natural",
-    "maintenance": "Medium",
-    "badge": "",
-    "images": [
-      {
-        "src": "/images/beards/bs-012-0.webp",
-        "angle": "Style reference"
-      }
-    ],
-    "source": {
-      "name": "Beardbrand",
-      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
-      "credit": "© Beardbrand / credited photographer",
-      "kind": "photo"
-    }
-  },
-  {
-    "id": "BS-013",
-    "name": "Chevron Moustache",
-    "category": "Moustache",
-    "tags": [
-      "Moustache"
-    ],
-    "description": "A facial-hair reference to tailor with your barber.",
-    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
+    "description": "Short Fade Beard reference from the short beard styles collection.",
+    "barberNotes": "Discuss the outline, length and finish in this short fade beard reference with your barber.",
     "length": "Short",
     "texture": "All textures",
     "shape": "Natural",
@@ -343,103 +340,53 @@
     "badge": "",
     "images": [
       {
-        "src": "/images/beards/bs-013-0.webp",
+        "src": "/images/beards/bs-026-ref.webp",
         "angle": "Style reference"
       }
     ],
     "source": {
-      "name": "Beardbrand",
-      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
-      "credit": "© Beardbrand / credited photographer",
+      "name": "pinterest.com",
+      "url": "https://www.pinterest.com/pin/1094515515688400514/",
+      "credit": "Online style reference · original photographer retains rights",
       "kind": "photo"
-    }
+    },
+    "requestedNumber": 12
   },
   {
-    "id": "BS-014",
-    "name": "Beardstache",
-    "category": "Short",
+    "id": "BS-027",
+    "name": "French Beard",
+    "category": "French & goatee",
+    "family": "French & goatee",
     "tags": [
-      "Short"
+      "French & goatee"
     ],
-    "description": "A facial-hair reference to tailor with your barber.",
-    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
+    "description": "French Beard reference from the french & goatee beard styles collection.",
+    "barberNotes": "Discuss the outline, length and finish in this french beard reference with your barber.",
     "length": "Short",
     "texture": "All textures",
-    "shape": "Natural",
+    "shape": "Goatee",
     "maintenance": "Medium",
     "badge": "",
     "images": [
       {
-        "src": "/images/beards/bs-014-0.webp",
+        "src": "/images/beards/bs-027-detail.webp",
         "angle": "Style reference"
       }
     ],
     "source": {
-      "name": "Beardbrand",
-      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
-      "credit": "© Beardbrand / credited photographer",
+      "name": "BeardStyle",
+      "url": "https://beardstyle.net/french-beards/",
+      "credit": "Style reference · original photographer retains rights",
       "kind": "photo"
-    }
-  },
-  {
-    "id": "BS-015",
-    "name": "Pencil Moustache",
-    "category": "Moustache",
-    "tags": [
-      "Moustache"
-    ],
-    "description": "A facial-hair reference to tailor with your barber.",
-    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
-    "length": "Very short",
-    "texture": "All textures",
-    "shape": "Natural",
-    "maintenance": "Medium",
-    "badge": "",
-    "images": [
-      {
-        "src": "/images/beards/bs-015-0.webp",
-        "angle": "Style reference"
-      }
-    ],
-    "source": {
-      "name": "Beardbrand",
-      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
-      "credit": "© Beardbrand / credited photographer",
-      "kind": "photo"
-    }
-  },
-  {
-    "id": "BS-016",
-    "name": "Natural Light Beard",
-    "category": "Short",
-    "tags": [
-      "Short"
-    ],
-    "description": "A facial-hair reference to tailor with your barber.",
-    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
-    "length": "Short",
-    "texture": "All textures",
-    "shape": "Natural",
-    "maintenance": "Medium",
-    "badge": "",
-    "images": [
-      {
-        "src": "/images/beards/bs-016-0.webp",
-        "angle": "Style reference"
-      }
-    ],
-    "source": {
-      "name": "Beardbrand",
-      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
-      "credit": "© Beardbrand / credited photographer",
-      "kind": "photo"
-    }
+    },
+    "requestedNumber": 13
   },
   {
     "id": "BS-017",
     "name": "Classic Goatee",
-    "category": "Goatee",
+    "category": "French & goatee",
     "tags": [
+      "French & goatee",
       "Goatee",
       "Short"
     ],
@@ -461,6 +408,1026 @@
       "url": "https://manofmany.com/style/best-beard-styles-men",
       "credit": "Alberto E. Rodriguez / file photo via Man of Many",
       "kind": "photo"
-    }
+    },
+    "family": "French & goatee",
+    "requestedNumber": 14
+  },
+  {
+    "id": "BS-028",
+    "name": "Extended Goatee",
+    "category": "French & goatee",
+    "family": "French & goatee",
+    "tags": [
+      "French & goatee"
+    ],
+    "description": "Extended Goatee reference from the french & goatee beard styles collection.",
+    "barberNotes": "Discuss the outline, length and finish in this extended goatee reference with your barber.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "Goatee",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-028-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "mendeserve.com",
+      "url": "https://mendeserve.com/blogs/beard/beard-style-for-diamond-face",
+      "credit": "Online style reference · original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 15
+  },
+  {
+    "id": "BS-029",
+    "name": "Van Dyke Beard",
+    "category": "French & goatee",
+    "family": "French & goatee",
+    "tags": [
+      "French & goatee"
+    ],
+    "description": "Van Dyke Beard reference from the french & goatee beard styles collection.",
+    "barberNotes": "Discuss the outline, length and finish in this van dyke beard reference with your barber.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "Pointed",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-029-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "br.pinterest.com",
+      "url": "https://br.pinterest.com/aberredoralmeida/van-dyke/",
+      "credit": "Online style reference · original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 16
+  },
+  {
+    "id": "BS-030",
+    "name": "Anchor Beard",
+    "category": "French & goatee",
+    "family": "French & goatee",
+    "tags": [
+      "French & goatee"
+    ],
+    "description": "Anchor Beard reference from the french & goatee beard styles collection.",
+    "barberNotes": "Discuss the outline, length and finish in this anchor beard reference with your barber.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "Pointed",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-030-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "pinterest.com",
+      "url": "https://www.pinterest.com/pin/anchor-beard-the-complicated-style-made-easy--346214290091481788/",
+      "credit": "Online style reference · original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 17
+  },
+  {
+    "id": "BS-031",
+    "name": "Balbo Beard",
+    "category": "French & goatee",
+    "family": "French & goatee",
+    "tags": [
+      "French & goatee"
+    ],
+    "description": "Balbo Beard reference from the french & goatee beard styles collection.",
+    "barberNotes": "Discuss the outline, length and finish in this balbo beard reference with your barber.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "Goatee",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-031-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "pinterest.com",
+      "url": "https://www.pinterest.com/beardstylehits/balbo-beard/",
+      "credit": "Online style reference · original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 18
+  },
+  {
+    "id": "BS-032",
+    "name": "Low Fade Beard",
+    "category": "Fade beard",
+    "family": "Fade beard",
+    "tags": [
+      "Fade beard"
+    ],
+    "description": "Low Fade Beard reference from the fade & stylish beard designs collection.",
+    "barberNotes": "Discuss the outline, length and finish in this low fade beard reference with your barber.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-032-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "pinterest.com",
+      "url": "https://www.pinterest.com/pin/15-sharp-and-clean-fade-haircuts-for-men-from-afro-to-waves-and-beards--993747474027330100/",
+      "credit": "Online style reference · original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 19
+  },
+  {
+    "id": "BS-033",
+    "name": "Mid Fade Beard",
+    "category": "Fade beard",
+    "family": "Fade beard",
+    "tags": [
+      "Fade beard"
+    ],
+    "description": "Mid Fade Beard reference from the fade & stylish beard designs collection.",
+    "barberNotes": "Discuss the outline, length and finish in this mid fade beard reference with your barber.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-033-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "co.pinterest.com",
+      "url": "https://co.pinterest.com/alejonature/mid-fade/",
+      "credit": "Online style reference · original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 20
+  },
+  {
+    "id": "BS-034",
+    "name": "High Fade Beard",
+    "category": "Fade beard",
+    "family": "Fade beard",
+    "tags": [
+      "Fade beard"
+    ],
+    "description": "High Fade Beard reference from the fade & stylish beard designs collection.",
+    "barberNotes": "Discuss the outline, length and finish in this high fade beard reference with your barber.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-034-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "pinterest.com",
+      "url": "https://www.pinterest.com/jancolon3/beard-fade/",
+      "credit": "Online style reference · original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 21
+  },
+  {
+    "id": "BS-035",
+    "name": "Sharp Line Beard",
+    "category": "Fade beard",
+    "family": "Fade beard",
+    "tags": [
+      "Fade beard"
+    ],
+    "description": "Sharp Line Beard reference from the fade & stylish beard designs collection.",
+    "barberNotes": "Discuss the outline, length and finish in this sharp line beard reference with your barber.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-035-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "co.pinterest.com",
+      "url": "https://co.pinterest.com/jonathancarona1/beards/",
+      "credit": "Online style reference · original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 22
+  },
+  {
+    "id": "BS-036",
+    "name": "Disconnected Beard",
+    "category": "Fade beard",
+    "family": "Fade beard",
+    "tags": [
+      "Fade beard"
+    ],
+    "description": "Disconnected Beard reference from the fade & stylish beard designs collection.",
+    "barberNotes": "Discuss the outline, length and finish in this disconnected beard reference with your barber.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-036-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "moderngentlemanmagazine.com",
+      "url": "https://www.moderngentlemanmagazine.com/42-coolest-men-beard-style-ideas/",
+      "credit": "Online style reference · original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 23
+  },
+  {
+    "id": "BS-037",
+    "name": "Creative Line Beard Design",
+    "category": "Fade beard",
+    "family": "Fade beard",
+    "tags": [
+      "Fade beard"
+    ],
+    "description": "Creative Line Beard Design reference from the fade & stylish beard designs collection.",
+    "barberNotes": "Discuss the outline, length and finish in this creative line beard design reference with your barber.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-037-ref.webp",
+        "angle": "Side profile"
+      }
+    ],
+    "source": {
+      "name": "mx.pinterest.com",
+      "url": "https://mx.pinterest.com/rubenprime76/lineas-en-barba/",
+      "credit": "Online style reference · original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 24
+  },
+  {
+    "id": "BS-038",
+    "name": "Classic Full Beard",
+    "category": "Long beard",
+    "family": "Long beard",
+    "tags": [
+      "Long beard"
+    ],
+    "description": "Classic Full Beard reference from the full & long beard styles collection.",
+    "barberNotes": "Discuss the outline, length and finish in this classic full beard reference with your barber.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-038-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "md-eksperiment.org",
+      "url": "https://md-eksperiment.org/ru/post/20170802-full-beard-ili-klassicheskaya-boroda",
+      "credit": "Online style reference · original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 25
+  },
+  {
+    "id": "BS-039",
+    "name": "Long Beard",
+    "category": "Long beard",
+    "family": "Long beard",
+    "tags": [
+      "Long beard"
+    ],
+    "description": "Long Beard reference from the full & long beard styles collection.",
+    "barberNotes": "Discuss the outline, length and finish in this long beard reference with your barber.",
+    "length": "Long",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-039-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "doctornicks.com",
+      "url": "https://www.doctornicks.com/blogs/news/2024-year-of-the-beard",
+      "credit": "Online style reference · original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 26
+  },
+  {
+    "id": "BS-040",
+    "name": "Natural Beard",
+    "category": "Long beard",
+    "family": "Long beard",
+    "tags": [
+      "Long beard"
+    ],
+    "description": "Natural Beard reference from the full & long beard styles collection.",
+    "barberNotes": "Discuss the outline, length and finish in this natural beard reference with your barber.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-040-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "beardstyle.net",
+      "url": "https://beardstyle.net/mustache-growth-stages/",
+      "credit": "Online style reference · original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 27
+  },
+  {
+    "id": "BS-003",
+    "name": "Corporate Beard",
+    "category": "Long beard",
+    "tags": [
+      "Long beard",
+      "Short"
+    ],
+    "description": "A facial-hair reference to tailor with your barber.",
+    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "Boxed",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-003-0.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "Beardbrand",
+      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
+      "credit": "© Beardbrand / credited photographer",
+      "kind": "photo"
+    },
+    "family": "Long beard",
+    "requestedNumber": 28
+  },
+  {
+    "id": "BS-041",
+    "name": "Garibaldi Beard",
+    "category": "Long beard",
+    "family": "Long beard",
+    "tags": [
+      "Long beard"
+    ],
+    "description": "Garibaldi Beard reference from the full & long beard styles collection.",
+    "barberNotes": "Discuss the outline, length and finish in this garibaldi beard reference with your barber.",
+    "length": "Long",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-041-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "theshavecave.com",
+      "url": "https://www.theshavecave.com/blog/mustaches-beards-and-the-in-between",
+      "credit": "Online style reference · original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 29
+  },
+  {
+    "id": "BS-042",
+    "name": "Viking Beard",
+    "category": "Long beard",
+    "family": "Long beard",
+    "tags": [
+      "Long beard"
+    ],
+    "description": "Viking Beard reference from the full & long beard styles collection.",
+    "barberNotes": "Discuss the outline, length and finish in this viking beard reference with your barber.",
+    "length": "Long",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-042-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "taperfadepro.com",
+      "url": "https://taperfadepro.com/beard-styles-for-men/",
+      "credit": "Online style reference · original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 30
+  },
+  {
+    "id": "BS-043",
+    "name": "Classic Moustache",
+    "category": "Moustache",
+    "family": "Moustache",
+    "tags": [
+      "Moustache"
+    ],
+    "description": "Classic Moustache reference from the moustache styles collection.",
+    "barberNotes": "Discuss the outline, length and finish in this classic moustache reference with your barber.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-043-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "pinterest.com",
+      "url": "https://www.pinterest.com/pin/25-different-types-of-moustache-styles-around-the-world--336644140907144011/",
+      "credit": "Online style reference · original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 31
+  },
+  {
+    "id": "BS-044",
+    "name": "Handlebar Moustache",
+    "category": "Moustache",
+    "family": "Moustache",
+    "tags": [
+      "Moustache"
+    ],
+    "description": "Handlebar Moustache reference from the moustache styles collection.",
+    "barberNotes": "Discuss the outline, length and finish in this handlebar moustache reference with your barber.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-044-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "beard.org.in",
+      "url": "https://www.beard.org.in/moustache/moustache-styles/",
+      "credit": "Online style reference · original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 32
+  },
+  {
+    "id": "BS-015",
+    "name": "Pencil Moustache",
+    "category": "Moustache",
+    "tags": [
+      "Moustache"
+    ],
+    "description": "A facial-hair reference to tailor with your barber.",
+    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
+    "length": "Very short",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-015-detail.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "BeardStyle",
+      "url": "https://beardstyle.net/pencil-thin-mustache/",
+      "credit": "Style reference · original photographer retains rights",
+      "kind": "photo"
+    },
+    "family": "Moustache",
+    "requestedNumber": 33
+  },
+  {
+    "id": "BS-013",
+    "name": "Chevron Moustache",
+    "category": "Moustache",
+    "tags": [
+      "Moustache"
+    ],
+    "description": "A facial-hair reference to tailor with your barber.",
+    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-013-detail.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "Pinterest · moustache reference",
+      "url": "https://www.pinterest.com/pin/mens-hair-5-stylish-mustaches-to-try-this-movember--376402481362596085/",
+      "credit": "Style reference · original photographer retains rights",
+      "kind": "photo"
+    },
+    "family": "Moustache",
+    "requestedNumber": 34
+  },
+  {
+    "id": "BS-045",
+    "name": "Horseshoe Moustache",
+    "category": "Moustache",
+    "family": "Moustache",
+    "tags": [
+      "Moustache"
+    ],
+    "description": "Horseshoe Moustache reference from the moustache styles collection.",
+    "barberNotes": "Discuss the outline, length and finish in this horseshoe moustache reference with your barber.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-045-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "milkmanaustralia.com",
+      "url": "https://www.milkmanaustralia.com/blogs/mens-style/what-moustache-suits-my-face",
+      "credit": "Online style reference · original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 35
+  },
+  {
+    "id": "BS-046",
+    "name": "Royal Moustache (Rajput Style)",
+    "category": "Moustache",
+    "family": "Moustache",
+    "tags": [
+      "Moustache"
+    ],
+    "description": "Royal Moustache (Rajput Style) reference from the moustache styles collection.",
+    "barberNotes": "Discuss the outline, length and finish in this royal moustache (rajput style) reference with your barber.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-046-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "telegraphindia.com",
+      "url": "https://www.telegraphindia.com/culture/style/a-brief-history-of-the-moustache/cid/1808478",
+      "credit": "Online style reference · original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 36
+  },
+  {
+    "id": "BS-047",
+    "name": "Clean Shave",
+    "category": "Clean shave",
+    "family": "Clean shave",
+    "tags": [
+      "Clean shave"
+    ],
+    "description": "Clean Shave reference from the clean shave & minimal beard styles collection.",
+    "barberNotes": "Discuss the outline, length and finish in this clean shave reference with your barber.",
+    "length": "Very short",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-047-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "pinterest.com",
+      "url": "https://www.pinterest.com/pin/clean-shave-is-clean-shaven-look-a-beard-style--346214290107628630/",
+      "credit": "Online style reference · original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 37
+  },
+  {
+    "id": "BS-048",
+    "name": "Soul Patch",
+    "category": "Clean shave",
+    "family": "Clean shave",
+    "tags": [
+      "Clean shave"
+    ],
+    "description": "Soul Patch reference from the clean shave & minimal beard styles collection.",
+    "barberNotes": "Discuss the outline, length and finish in this soul patch reference with your barber.",
+    "length": "Very short",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-048-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "beardstyle.net",
+      "url": "https://beardstyle.net/spectacular-soul-patch-styles",
+      "credit": "Online style reference · original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 38
+  },
+  {
+    "id": "BS-049",
+    "name": "Chin Puff",
+    "category": "Clean shave",
+    "family": "Clean shave",
+    "tags": [
+      "Clean shave"
+    ],
+    "description": "Chin Puff reference from the clean shave & minimal beard styles collection.",
+    "barberNotes": "Discuss the outline, length and finish in this chin puff reference with your barber.",
+    "length": "Very short",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-049-ref.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "thebeardstruggle.com",
+      "url": "https://www.thebeardstruggle.com/blog/15-best-beard-styles-without-moustache-how-to-guide-examples",
+      "credit": "Online style reference · original photographer retains rights",
+      "kind": "photo"
+    },
+    "requestedNumber": 39
+  },
+  {
+    "id": "BS-004",
+    "name": "Short Rounded Beard",
+    "category": "Shaped beard",
+    "tags": [
+      "Shaped beard",
+      "Short"
+    ],
+    "description": "A facial-hair reference to tailor with your barber.",
+    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "Rounded",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-004-0.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "Beardbrand",
+      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
+      "credit": "© Beardbrand / credited photographer",
+      "kind": "photo"
+    },
+    "family": "Shaped beard"
+  },
+  {
+    "id": "BS-006",
+    "name": "Faded Beard",
+    "category": "Fade beard",
+    "tags": [
+      "Fade beard",
+      "Short"
+    ],
+    "description": "A facial-hair reference to tailor with your barber.",
+    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "Boxed",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-006-0.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "Beardbrand",
+      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
+      "credit": "© Beardbrand / credited photographer",
+      "kind": "photo"
+    },
+    "family": "Fade beard"
+  },
+  {
+    "id": "BS-007",
+    "name": "Hollywoodian",
+    "category": "Short beard",
+    "tags": [
+      "Short beard",
+      "Short"
+    ],
+    "description": "A facial-hair reference to tailor with your barber.",
+    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-007-0.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "Beardbrand",
+      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
+      "credit": "© Beardbrand / credited photographer",
+      "kind": "photo"
+    },
+    "family": "Short beard"
+  },
+  {
+    "id": "BS-008",
+    "name": "Verdi Beard",
+    "category": "Long beard",
+    "tags": [
+      "Long beard",
+      "Full"
+    ],
+    "description": "A facial-hair reference to tailor with your barber.",
+    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
+    "length": "Medium",
+    "texture": "All textures",
+    "shape": "Rounded",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-008-0.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "Beardbrand",
+      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
+      "credit": "© Beardbrand / credited photographer",
+      "kind": "photo"
+    },
+    "family": "Long beard"
+  },
+  {
+    "id": "BS-009",
+    "name": "Power Beard",
+    "category": "Long beard",
+    "tags": [
+      "Long beard",
+      "Full"
+    ],
+    "description": "A facial-hair reference to tailor with your barber.",
+    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
+    "length": "Long",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-009-0.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "Beardbrand",
+      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
+      "credit": "© Beardbrand / credited photographer",
+      "kind": "photo"
+    },
+    "family": "Long beard"
+  },
+  {
+    "id": "BS-010",
+    "name": "Beard with Walrus Moustache",
+    "category": "Long beard",
+    "tags": [
+      "Long beard",
+      "Full"
+    ],
+    "description": "A facial-hair reference to tailor with your barber.",
+    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
+    "length": "Long",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-010-0.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "Beardbrand",
+      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
+      "credit": "© Beardbrand / credited photographer",
+      "kind": "photo"
+    },
+    "family": "Long beard"
+  },
+  {
+    "id": "BS-011",
+    "name": "Spade Beard",
+    "category": "Shaped beard",
+    "tags": [
+      "Shaped beard",
+      "Long",
+      "Full"
+    ],
+    "description": "A facial-hair reference to tailor with your barber.",
+    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
+    "length": "Long",
+    "texture": "All textures",
+    "shape": "Pointed",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-011-0.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "Beardbrand",
+      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
+      "credit": "© Beardbrand / credited photographer",
+      "kind": "photo"
+    },
+    "family": "Shaped beard"
+  },
+  {
+    "id": "BS-012",
+    "name": "Bandholz Beard",
+    "category": "Long beard",
+    "tags": [
+      "Long beard",
+      "Long",
+      "Full"
+    ],
+    "description": "A facial-hair reference to tailor with your barber.",
+    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
+    "length": "Long",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-012-0.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "Beardbrand",
+      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
+      "credit": "© Beardbrand / credited photographer",
+      "kind": "photo"
+    },
+    "family": "Long beard"
+  },
+  {
+    "id": "BS-014",
+    "name": "Beardstache",
+    "category": "Long beard",
+    "tags": [
+      "Long beard",
+      "Short"
+    ],
+    "description": "A facial-hair reference to tailor with your barber.",
+    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-014-0.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "Beardbrand",
+      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
+      "credit": "© Beardbrand / credited photographer",
+      "kind": "photo"
+    },
+    "family": "Long beard"
+  },
+  {
+    "id": "BS-016",
+    "name": "Natural Light Beard",
+    "category": "Short beard",
+    "tags": [
+      "Short beard",
+      "Short"
+    ],
+    "description": "A facial-hair reference to tailor with your barber.",
+    "barberNotes": "Show the reference and discuss cheek lines, neckline and beard length.",
+    "length": "Short",
+    "texture": "All textures",
+    "shape": "Natural",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/beards/bs-016-0.webp",
+        "angle": "Style reference"
+      }
+    ],
+    "source": {
+      "name": "Beardbrand",
+      "url": "https://www.beardbrand.com/blogs/urbanbeardsman/beard-styles",
+      "credit": "© Beardbrand / credited photographer",
+      "kind": "photo"
+    },
+    "family": "Short beard"
   }
 ]

@@ -68,7 +68,7 @@ export function searchScore(style: Hairstyle, query: string): number {
   const name = normalizeSearch(style.name),
     nameWords = name.split(" "),
     words = normalizeSearch(
-      `${style.name} ${style.tags.join(" ")} ${style.texture} ${style.id}`,
+      `${style.name} ${(style.aliases || []).join(" ")} ${style.tags.join(" ")} ${style.texture} ${style.id}`,
     ).split(" ");
   let score = 0;
   const tokens = term
@@ -117,6 +117,7 @@ export function relatedStyles(
     .map((style) => ({
       style,
       score:
+        (style.family && style.family === active.family ? 20 : 0) +
         style.tags.filter((tag) => active.tags.includes(tag)).length * 5 +
         (style.texture === active.texture ? 3 : 0) +
         words.filter((w) => normalizeSearch(style.name).includes(w)).length * 9,

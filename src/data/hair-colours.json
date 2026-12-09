@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "HC-001",
+    "collection": "colours",
+    "name": "Jet Black",
+    "category": "Natural",
+    "family": "Natural",
+    "tags": [
+      "Natural",
+      "Jet Black",
+      "Neutral",
+      "Colour",
+      "Color"
+    ],
+    "aliases": [
+      "Jet Black"
+    ],
+    "description": "Jet Black colour inspiration.",
+    "barberNotes": "Show your stylist this jet black reference to discuss shade, placement and your starting colour.",
+    "length": "Any",
+    "texture": "Neutral",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/colours/hc-001.webp",
+        "angle": "Colour reference"
+      }
+    ],
+    "source": {
+      "name": "pinterest.com",
+      "url": "https://www.pinterest.com/pin/822962531910052411/",
+      "credit": "Colour reference · original photographer retains rights",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "HC-002",
+    "collection": "colours",
+    "name": "Natural Black",
+    "category": "Natural",
+    "family": "Natural",
+    "tags": [
+      "Natural",
+      "Natural Black",
+      "Neutral",
+      "Colour",
+      "Color"
+    ],
+    "aliases": [
+      "Natural Black"
+    ],
+    "description": "Natural Black colour inspiration.",
+    "barberNotes": "Show your stylist this natural black reference to discuss shade, placement and your starting colour.",
+    "length": "Any",
+    "texture": "Neutral",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/colours/hc-002.webp",
+        "angle": "Colour reference"
+      }
+    ],
+    "source": {
+      "name": "Creme of Nature",
+      "url": "https://www.cremeofnature.com/products/certified-natural-ingredients-moisture-rich-hair-color-with-shea-butter-conditioner-c11-natural-black",
+      "credit": "Colour reference · Creme of Nature",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "HC-003",
+    "collection": "colours",
+    "name": "Dark Brown",
+    "category": "Natural",
+    "family": "Natural",
+    "tags": [
+      "Natural",
+      "Dark Brown",
+      "Neutral",
+      "Colour",
+      "Color"
+    ],
+    "aliases": [
+      "Dark Brown"
+    ],
+    "description": "Dark Brown colour inspiration.",
+    "barberNotes": "Show your stylist this dark brown reference to discuss shade, placement and your starting colour.",
+    "length": "Any",
+    "texture": "Neutral",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/colours/hc-003.webp",
+        "angle": "Colour reference"
+      }
+    ],
+    "source": {
+      "name": "epicentrk.ua",
+      "url": "https://epicentrk.ua/ua/shop/mplc-sampun-dla-volossa-farbuval-nij-nitro-3v1-420-ml-temno-koricnevij-oxly-1-17-1f10b33c-2eaf-60da-a3da-2756053bc448.html",
+      "credit": "Colour reference · original photographer retains rights",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "HC-004",
+    "collection": "colours",
+    "name": "Chocolate Brown",
+    "category": "Natural",
+    "family": "Natural",
+    "tags": [
+      "Natural",
+      "Chocolate Brown",
+      "Warm",
+      "Colour",
+      "Color"
+    ],
+    "aliases": [
+      "Chocolate Brown"
+    ],
+    "description": "Chocolate Brown colour inspiration.",
+    "barberNotes": "Show your stylist this chocolate brown reference to discuss shade, placement and your starting colour.",
+    "length": "Any",
+    "texture": "Warm",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/colours/hc-004.webp",
+        "angle": "Colour reference"
+      }
+    ],
+    "source": {
+      "name": "id.pinterest.com",
+      "url": "https://id.pinterest.com/pin/86272149104963030/",
+      "credit": "Colour reference · original photographer retains rights",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "HC-005",
+    "collection": "colours",
+    "name": "Chestnut Brown",
+    "category": "Natural",
+    "family": "Natural",
+    "tags": [
+      "Natural",
+      "Chestnut Brown",
+      "Warm",
+      "Colour",
+      "Color"
+    ],
+    "aliases": [
+      "Chestnut Brown"
+    ],
+    "description": "Chestnut Brown colour inspiration.",
+    "barberNotes": "Show your stylist this chestnut brown reference to discuss shade, placement and your starting colour.",
+    "length": "Any",
+    "texture": "Warm",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/colours/hc-005.webp",
+        "angle": "Colour reference"
+      }
+    ],
+    "source": {
+      "name": "in.pinterest.com",
+      "url": "https://in.pinterest.com/pin/748512400577266528/",
+      "credit": "Colour reference · original photographer retains rights",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "HC-006",
+    "collection": "colours",
+    "name": "Light Brown",
+    "category": "Natural",
+    "family": "Natural",
+    "tags": [
+      "Natural",
+      "Light Brown",
+      "Warm",
+      "Colour",
+      "Color"
+    ],
+    "aliases": [
+      "Light Brown"
+    ],
+    "description": "Light Brown colour inspiration.",
+    "barberNotes": "Show your stylist this light brown reference to discuss shade, placement and your starting colour.",
+    "length": "Any",
+    "texture": "Warm",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/colours/hc-006.webp",
+        "angle": "Colour reference"
+      }
+    ],
+    "source": {
+      "name": "pinterest.com",
+      "url": "https://www.pinterest.com/pin/843650942699110209/",
+      "credit": "Colour reference · original photographer retains rights",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "HC-007",
+    "collection": "colours",
+    "name": "Burgundy",
+    "category": "Red",
+    "family": "Red",
+    "tags": [
+      "Red",
+      "Burgundy",
+      "Cool",
+      "Colour",
+      "Color"
+    ],
+    "aliases": [
+      "Burgundy"
+    ],
+    "description": "Burgundy colour inspiration.",
+    "barberNotes": "Show your stylist this burgundy reference to discuss shade, placement and your starting colour.",
+    "length": "Any",
+    "texture": "Cool",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/colours/hc-007.webp",
+        "angle": "Colour reference"
+      }
+    ],
+    "source": {
+      "name": "uk.pinterest.com",
+      "url": "https://uk.pinterest.com/jksfii/best-burgundy-hair/",
+      "credit": "Colour reference · original photographer retains rights",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "HC-008",
+    "collection": "colours",
+    "name": "Cherry Red",
+    "category": "Red",
+    "family": "Red",
+    "tags": [
+      "Red",
+      "Cherry Red",
+      "Cool",
+      "Colour",
+      "Color"
+    ],
+    "aliases": [
+      "Cherry Red"
+    ],
+    "description": "Cherry Red colour inspiration.",
+    "barberNotes": "Show your stylist this cherry red reference to discuss shade, placement and your starting colour.",
+    "length": "Any",
+    "texture": "Cool",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/colours/hc-008.webp",
+        "angle": "Colour reference"
+      }
+    ],
+    "source": {
+      "name": "pinterest.com",
+      "url": "https://www.pinterest.com/pin/621707923594069730/",
+      "credit": "Colour reference · original photographer retains rights",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "HC-009",
+    "collection": "colours",
+    "name": "Wine Red",
+    "category": "Red",
+    "family": "Red",
+    "tags": [
+      "Red",
+      "Wine Red",
+      "Cool",
+      "Colour",
+      "Color"
+    ],
+    "aliases": [
+      "Wine Red"
+    ],
+    "description": "Wine Red colour inspiration.",
+    "barberNotes": "Show your stylist this wine red reference to discuss shade, placement and your starting colour.",
+    "length": "Any",
+    "texture": "Cool",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/colours/hc-009.webp",
+        "angle": "Colour reference"
+      }
+    ],
+    "source": {
+      "name": "pinterest.com",
+      "url": "https://www.pinterest.com/pin/burgundy-hair-for-brunettes--67413325664117817/",
+      "credit": "Colour reference · original photographer retains rights",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "HC-010",
+    "collection": "colours",
+    "name": "Mahogany",
+    "category": "Red",
+    "family": "Red",
+    "tags": [
+      "Red",
+      "Mahogany",
+      "Warm",
+      "Colour",
+      "Color"
+    ],
+    "aliases": [
+      "Mahogany"
+    ],
+    "description": "Mahogany colour inspiration.",
+    "barberNotes": "Show your stylist this mahogany reference to discuss shade, placement and your starting colour.",
+    "length": "Any",
+    "texture": "Warm",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/colours/hc-010.webp",
+        "angle": "Colour reference"
+      }
+    ],
+    "source": {
+      "name": "pinterest.com",
+      "url": "https://www.pinterest.com/pin/490610953137619200/",
+      "credit": "Colour reference · original photographer retains rights",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "HC-011",
+    "collection": "colours",
+    "name": "Copper Red",
+    "category": "Red",
+    "family": "Red",
+    "tags": [
+      "Red",
+      "Copper Red",
+      "Warm",
+      "Colour",
+      "Color"
+    ],
+    "aliases": [
+      "Copper Red"
+    ],
+    "description": "Copper Red colour inspiration.",
+    "barberNotes": "Show your stylist this copper red reference to discuss shade, placement and your starting colour.",
+    "length": "Any",
+    "texture": "Warm",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/colours/hc-011.webp",
+        "angle": "Colour reference"
+      }
+    ],
+    "source": {
+      "name": "nz.pinterest.com",
+      "url": "https://nz.pinterest.com/pin/69-lovely-copper-hair-color-ideas-for-2023--995858536338130515/",
+      "credit": "Colour reference · original photographer retains rights",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "HC-012",
+    "collection": "colours",
+    "name": "Auburn",
+    "category": "Red",
+    "family": "Red",
+    "tags": [
+      "Red",
+      "Auburn",
+      "Warm",
+      "Colour",
+      "Color"
+    ],
+    "aliases": [
+      "Auburn"
+    ],
+    "description": "Auburn colour inspiration.",
+    "barberNotes": "Show your stylist this auburn reference to discuss shade, placement and your starting colour.",
+    "length": "Any",
+    "texture": "Warm",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/colours/hc-012.webp",
+        "angle": "Colour reference"
+      }
+    ],
+    "source": {
+      "name": "es.pinterest.com",
+      "url": "https://es.pinterest.com/pin/534450680797491271/",
+      "credit": "Colour reference · original photographer retains rights",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "HC-013",
+    "collection": "colours",
+    "name": "Golden Blonde",
+    "category": "Blonde",
+    "family": "Blonde",
+    "tags": [
+      "Blonde",
+      "Golden Blonde",
+      "Warm",
+      "Colour",
+      "Color"
+    ],
+    "aliases": [
+      "Golden Blonde"
+    ],
+    "description": "Golden Blonde colour inspiration.",
+    "barberNotes": "Show your stylist this golden blonde reference to discuss shade, placement and your starting colour.",
+    "length": "Any",
+    "texture": "Warm",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/colours/hc-013.webp",
+        "angle": "Colour reference"
+      }
+    ],
+    "source": {
+      "name": "mx.pinterest.com",
+      "url": "https://mx.pinterest.com/chely_green/rubio-dorado/",
+      "credit": "Colour reference · original photographer retains rights",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "HC-014",
+    "collection": "colours",
+    "name": "Honey Blonde",
+    "category": "Blonde",
+    "family": "Blonde",
+    "tags": [
+      "Blonde",
+      "Honey Blonde",
+      "Warm",
+      "Colour",
+      "Color"
+    ],
+    "aliases": [
+      "Honey Blonde"
+    ],
+    "description": "Honey Blonde colour inspiration.",
+    "barberNotes": "Show your stylist this honey blonde reference to discuss shade, placement and your starting colour.",
+    "length": "Any",
+    "texture": "Warm",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/colours/hc-014.webp",
+        "angle": "Colour reference"
+      }
+    ],
+    "source": {
+      "name": "ie.pinterest.com",
+      "url": "https://ie.pinterest.com/pin/sweeten-your-mane-13-honey-blonde-hair-inspirations-for-every-style--943081978217117106/",
+      "credit": "Colour reference · original photographer retains rights",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "HC-015",
+    "collection": "colours",
+    "name": "Ash Blonde",
+    "category": "Blonde",
+    "family": "Blonde",
+    "tags": [
+      "Blonde",
+      "Ash Blonde",
+      "Cool",
+      "Colour",
+      "Color"
+    ],
+    "aliases": [
+      "Ash Blonde"
+    ],
+    "description": "Ash Blonde colour inspiration.",
+    "barberNotes": "Show your stylist this ash blonde reference to discuss shade, placement and your starting colour.",
+    "length": "Any",
+    "texture": "Cool",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/colours/hc-015.webp",
+        "angle": "Colour reference"
+      }
+    ],
+    "source": {
+      "name": "probeautycentral.saloncentric.com",
+      "url": "https://www.probeautycentral.saloncentric.com/how-to-silver-ash-blonde",
+      "credit": "Colour reference · original photographer retains rights",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "HC-016",
+    "collection": "colours",
+    "name": "Platinum Blonde",
+    "category": "Blonde",
+    "family": "Blonde",
+    "tags": [
+      "Blonde",
+      "Platinum Blonde",
+      "Cool",
+      "Colour",
+      "Color"
+    ],
+    "aliases": [
+      "Platinum Blonde"
+    ],
+    "description": "Platinum Blonde colour inspiration.",
+    "barberNotes": "Show your stylist this platinum blonde reference to discuss shade, placement and your starting colour.",
+    "length": "Any",
+    "texture": "Cool",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/colours/hc-016.webp",
+        "angle": "Colour reference"
+      }
+    ],
+    "source": {
+      "name": "christianashairsalon.com",
+      "url": "https://www.christianashairsalon.com/blog/exploring-the-hottest-hair-color-trends-of-the-season",
+      "credit": "Colour reference · original photographer retains rights",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "HC-017",
+    "collection": "colours",
+    "name": "Caramel Blonde",
+    "category": "Blonde",
+    "family": "Blonde",
+    "tags": [
+      "Blonde",
+      "Caramel Blonde",
+      "Warm",
+      "Colour",
+      "Color"
+    ],
+    "aliases": [
+      "Caramel Blonde"
+    ],
+    "description": "Caramel Blonde colour inspiration.",
+    "barberNotes": "Show your stylist this caramel blonde reference to discuss shade, placement and your starting colour.",
+    "length": "Any",
+    "texture": "Warm",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/colours/hc-017.webp",
+        "angle": "Colour reference"
+      }
+    ],
+    "source": {
+      "name": "fr.pinterest.com",
+      "url": "https://fr.pinterest.com/pin/312718767870025241/",
+      "credit": "Colour reference · original photographer retains rights",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "HC-018",
+    "collection": "colours",
+    "name": "Strawberry Blonde",
+    "category": "Blonde",
+    "family": "Blonde",
+    "tags": [
+      "Blonde",
+      "Strawberry Blonde",
+      "Warm",
+      "Colour",
+      "Color"
+    ],
+    "aliases": [
+      "Strawberry Blonde"
+    ],
+    "description": "Strawberry Blonde colour inspiration.",
+    "barberNotes": "Show your stylist this strawberry blonde reference to discuss shade, placement and your starting colour.",
+    "length": "Any",
+    "texture": "Warm",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/colours/hc-018.webp",
+        "angle": "Colour reference"
+      }
+    ],
+    "source": {
+      "name": "pinterest.com",
+      "url": "https://www.pinterest.com/pin/40-strawberry-blonde-hair-color-ideas-you-will-love--568931365438169527/",
+      "credit": "Colour reference · original photographer retains rights",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "HC-019",
+    "collection": "colours",
+    "name": "Golden Highlights",
+    "category": "Highlights",
+    "family": "Highlights",
+    "tags": [
+      "Highlights",
+      "Golden Highlights",
+      "Warm",
+      "Colour",
+      "Color"
+    ],
+    "aliases": [
+      "Golden Highlights"
+    ],
+    "description": "Golden Highlights colour inspiration.",
+    "barberNotes": "Show your stylist this golden highlights reference to discuss shade, placement and your starting colour.",
+    "length": "Any",
+    "texture": "Warm",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/colours/hc-019.webp",
+        "angle": "Colour reference"
+      }
+    ],
+    "source": {
+      "name": "pinterest.com",
+      "url": "https://www.pinterest.com/pin/450430400216813530/",
+      "credit": "Colour reference · original photographer retains rights",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "HC-020",
+    "collection": "colours",
+    "name": "Caramel Highlights",
+    "category": "Highlights",
+    "family": "Highlights",
+    "tags": [
+      "Highlights",
+      "Caramel Highlights",
+      "Warm",
+      "Colour",
+      "Color"
+    ],
+    "aliases": [
+      "Caramel Highlights"
+    ],
+    "description": "Caramel Highlights colour inspiration.",
+    "barberNotes": "Show your stylist this caramel highlights reference to discuss shade, placement and your starting colour.",
+    "length": "Any",
+    "texture": "Warm",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/colours/hc-020.webp",
+        "angle": "Colour reference"
+      }
+    ],
+    "source": {
+      "name": "es.pinterest.com",
+      "url": "https://es.pinterest.com/pin/644366659207581721/",
+      "credit": "Colour reference · original photographer retains rights",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "HC-021",
+    "collection": "colours",
+    "name": "Brown Highlights",
+    "category": "Highlights",
+    "family": "Highlights",
+    "tags": [
+      "Highlights",
+      "Brown Highlights",
+      "Neutral",
+      "Colour",
+      "Color"
+    ],
+    "aliases": [
+      "Brown Highlights"
+    ],
+    "description": "Brown Highlights colour inspiration.",
+    "barberNotes": "Show your stylist this brown highlights reference to discuss shade, placement and your starting colour.",
+    "length": "Any",
+    "texture": "Neutral",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/colours/hc-021.webp",
+        "angle": "Colour reference"
+      }
+    ],
+    "source": {
+      "name": "pinterest.com",
+      "url": "https://www.pinterest.com/pin/70437489812085/",
+      "credit": "Colour reference · original photographer retains rights",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "HC-022",
+    "collection": "colours",
+    "name": "Red Highlights",
+    "category": "Highlights",
+    "family": "Highlights",
+    "tags": [
+      "Highlights",
+      "Red Highlights",
+      "Warm",
+      "Colour",
+      "Color"
+    ],
+    "aliases": [
+      "Red Highlights"
+    ],
+    "description": "Red Highlights colour inspiration.",
+    "barberNotes": "Show your stylist this red highlights reference to discuss shade, placement and your starting colour.",
+    "length": "Any",
+    "texture": "Warm",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/colours/hc-022.webp",
+        "angle": "Colour reference"
+      }
+    ],
+    "source": {
+      "name": "mx.pinterest.com",
+      "url": "https://mx.pinterest.com/pin/11892386512598136/",
+      "credit": "Colour reference · original photographer retains rights",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "HC-023",
+    "collection": "colours",
+    "name": "Ash Highlights",
+    "category": "Highlights",
+    "family": "Highlights",
+    "tags": [
+      "Highlights",
+      "Ash Highlights",
+      "Cool",
+      "Colour",
+      "Color"
+    ],
+    "aliases": [
+      "Ash Highlights"
+    ],
+    "description": "Ash Highlights colour inspiration.",
+    "barberNotes": "Show your stylist this ash highlights reference to discuss shade, placement and your starting colour.",
+    "length": "Any",
+    "texture": "Cool",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/colours/hc-023.webp",
+        "angle": "Colour reference"
+      }
+    ],
+    "source": {
+      "name": "pinterest.com",
+      "url": "https://www.pinterest.com/pin/40321359155742210/",
+      "credit": "Colour reference · original photographer retains rights",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "HC-024",
+    "collection": "colours",
+    "name": "Face-Framing Highlights",
+    "category": "Highlights",
+    "family": "Highlights",
+    "tags": [
+      "Highlights",
+      "Face-Framing Highlights",
+      "Warm",
+      "Colour",
+      "Color"
+    ],
+    "aliases": [
+      "Face-Framing Highlights"
+    ],
+    "description": "Face-Framing Highlights colour inspiration.",
+    "barberNotes": "Show your stylist this face-framing highlights reference to discuss shade, placement and your starting colour.",
+    "length": "Any",
+    "texture": "Warm",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/colours/hc-024.webp",
+        "angle": "Colour reference"
+      }
+    ],
+    "source": {
+      "name": "ar.pinterest.com",
+      "url": "https://ar.pinterest.com/pin/527695281345274130/",
+      "credit": "Colour reference · original photographer retains rights",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "HC-025",
+    "collection": "colours",
+    "name": "Caramel Balayage",
+    "category": "Balayage",
+    "family": "Balayage",
+    "tags": [
+      "Balayage",
+      "Caramel Balayage",
+      "Warm",
+      "Colour",
+      "Color"
+    ],
+    "aliases": [
+      "Caramel Balayage"
+    ],
+    "description": "Caramel Balayage colour inspiration.",
+    "barberNotes": "Show your stylist this caramel balayage reference to discuss shade, placement and your starting colour.",
+    "length": "Any",
+    "texture": "Warm",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/colours/hc-025.webp",
+        "angle": "Colour reference"
+      }
+    ],
+    "source": {
+      "name": "id.pinterest.com",
+      "url": "https://id.pinterest.com/pin/412783122112364193/",
+      "credit": "Colour reference · original photographer retains rights",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "HC-026",
+    "collection": "colours",
+    "name": "Brown Balayage",
+    "category": "Balayage",
+    "family": "Balayage",
+    "tags": [
+      "Balayage",
+      "Brown Balayage",
+      "Warm",
+      "Colour",
+      "Color"
+    ],
+    "aliases": [
+      "Brown Balayage"
+    ],
+    "description": "Brown Balayage colour inspiration.",
+    "barberNotes": "Show your stylist this brown balayage reference to discuss shade, placement and your starting colour.",
+    "length": "Any",
+    "texture": "Warm",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/colours/hc-026.webp",
+        "angle": "Colour reference"
+      }
+    ],
+    "source": {
+      "name": "es.pinterest.com",
+      "url": "https://es.pinterest.com/ellesiells25/balayage-morena-iluminada/",
+      "credit": "Colour reference · original photographer retains rights",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "HC-027",
+    "collection": "colours",
+    "name": "Ash Balayage",
+    "category": "Balayage",
+    "family": "Balayage",
+    "tags": [
+      "Balayage",
+      "Ash Balayage",
+      "Cool",
+      "Colour",
+      "Color"
+    ],
+    "aliases": [
+      "Ash Balayage"
+    ],
+    "description": "Ash Balayage colour inspiration.",
+    "barberNotes": "Show your stylist this ash balayage reference to discuss shade, placement and your starting colour.",
+    "length": "Any",
+    "texture": "Cool",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/colours/hc-027.webp",
+        "angle": "Colour reference"
+      }
+    ],
+    "source": {
+      "name": "ar.pinterest.com",
+      "url": "https://ar.pinterest.com/pin/los-mejores-cortes-de-pelo-para-mujeres-de-40-estilos-que-realzan-tu-belleza-y-confianza--312648399150873551/",
+      "credit": "Colour reference · original photographer retains rights",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "HC-028",
+    "collection": "colours",
+    "name": "Brown Ombre",
+    "category": "Balayage",
+    "family": "Balayage",
+    "tags": [
+      "Balayage",
+      "Brown Ombre",
+      "Warm",
+      "Colour",
+      "Color"
+    ],
+    "aliases": [
+      "Brown Ombre"
+    ],
+    "description": "Brown Ombre colour inspiration.",
+    "barberNotes": "Show your stylist this brown ombre reference to discuss shade, placement and your starting colour.",
+    "length": "Any",
+    "texture": "Warm",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/colours/hc-028.webp",
+        "angle": "Colour reference"
+      }
+    ],
+    "source": {
+      "name": "pinterest.com",
+      "url": "https://www.pinterest.com/pin/40-brown-ombre-ideas-for-any-hair-length-the-right-hairstyles--800937114995554309/",
+      "credit": "Colour reference · original photographer retains rights",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "HC-029",
+    "collection": "colours",
+    "name": "Blonde Ombre",
+    "category": "Balayage",
+    "family": "Balayage",
+    "tags": [
+      "Balayage",
+      "Blonde Ombre",
+      "Warm",
+      "Colour",
+      "Color"
+    ],
+    "aliases": [
+      "Blonde Ombre"
+    ],
+    "description": "Blonde Ombre colour inspiration.",
+    "barberNotes": "Show your stylist this blonde ombre reference to discuss shade, placement and your starting colour.",
+    "length": "Any",
+    "texture": "Warm",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/colours/hc-029.webp",
+        "angle": "Colour reference"
+      }
+    ],
+    "source": {
+      "name": "pinterest.com",
+      "url": "https://www.pinterest.com/pin/1125968651211071/",
+      "credit": "Colour reference · original photographer retains rights",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "HC-030",
+    "collection": "colours",
+    "name": "Red Ombre",
+    "category": "Balayage",
+    "family": "Balayage",
+    "tags": [
+      "Balayage",
+      "Red Ombre",
+      "Warm",
+      "Colour",
+      "Color"
+    ],
+    "aliases": [
+      "Red Ombre"
+    ],
+    "description": "Red Ombre colour inspiration.",
+    "barberNotes": "Show your stylist this red ombre reference to discuss shade, placement and your starting colour.",
+    "length": "Any",
+    "texture": "Warm",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/colours/hc-030.webp",
+        "angle": "Colour reference"
+      }
+    ],
+    "source": {
+      "name": "pinterest.com",
+      "url": "https://www.pinterest.com/pin/hair-color-trends-for-2025-red-ombre-hairstyles-pretty-designs--572168327652254949/",
+      "credit": "Colour reference · original photographer retains rights",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "HC-031",
+    "collection": "colours",
+    "name": "Purple",
+    "category": "Creative",
+    "family": "Creative",
+    "tags": [
+      "Creative",
+      "Purple",
+      "Cool",
+      "Colour",
+      "Color"
+    ],
+    "aliases": [
+      "Purple"
+    ],
+    "description": "Purple colour inspiration.",
+    "barberNotes": "Show your stylist this purple reference to discuss shade, placement and your starting colour.",
+    "length": "Any",
+    "texture": "Cool",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/colours/hc-031.webp",
+        "angle": "Colour reference"
+      }
+    ],
+    "source": {
+      "name": "pinterest.com",
+      "url": "https://www.pinterest.com/pin/573505333841930523/",
+      "credit": "Colour reference · original photographer retains rights",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "HC-032",
+    "collection": "colours",
+    "name": "Pink",
+    "category": "Creative",
+    "family": "Creative",
+    "tags": [
+      "Creative",
+      "Pink",
+      "Cool",
+      "Colour",
+      "Color"
+    ],
+    "aliases": [
+      "Pink"
+    ],
+    "description": "Pink colour inspiration.",
+    "barberNotes": "Show your stylist this pink reference to discuss shade, placement and your starting colour.",
+    "length": "Any",
+    "texture": "Cool",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/colours/hc-032.webp",
+        "angle": "Colour reference"
+      }
+    ],
+    "source": {
+      "name": "womanadvice.ru",
+      "url": "https://womanadvice.ru/rozovyy-tonik-dlya-volos",
+      "credit": "Colour reference · original photographer retains rights",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "HC-033",
+    "collection": "colours",
+    "name": "Midnight Blue",
+    "category": "Creative",
+    "family": "Creative",
+    "tags": [
+      "Creative",
+      "Midnight Blue",
+      "Cool",
+      "Colour",
+      "Color"
+    ],
+    "aliases": [
+      "Midnight Blue"
+    ],
+    "description": "Midnight Blue colour inspiration.",
+    "barberNotes": "Show your stylist this midnight blue reference to discuss shade, placement and your starting colour.",
+    "length": "Any",
+    "texture": "Cool",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/colours/hc-033.webp",
+        "angle": "Colour reference"
+      }
+    ],
+    "source": {
+      "name": "pinterest.com",
+      "url": "https://www.pinterest.com/pin/144044888062355950/",
+      "credit": "Colour reference · original photographer retains rights",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "HC-034",
+    "collection": "colours",
+    "name": "Silver Grey",
+    "category": "Creative",
+    "family": "Creative",
+    "tags": [
+      "Creative",
+      "Silver Grey",
+      "Cool",
+      "Colour",
+      "Color"
+    ],
+    "aliases": [
+      "Silver Grey"
+    ],
+    "description": "Silver Grey colour inspiration.",
+    "barberNotes": "Show your stylist this silver grey reference to discuss shade, placement and your starting colour.",
+    "length": "Any",
+    "texture": "Cool",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/colours/hc-034.webp",
+        "angle": "Colour reference"
+      }
+    ],
+    "source": {
+      "name": "amiranda.pt",
+      "url": "https://amiranda.pt/cabelo/artigos/cabelo-cinza-20-ideias/",
+      "credit": "Colour reference · original photographer retains rights",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "HC-035",
+    "collection": "colours",
+    "name": "Rose Gold",
+    "category": "Creative",
+    "family": "Creative",
+    "tags": [
+      "Creative",
+      "Rose Gold",
+      "Warm",
+      "Colour",
+      "Color"
+    ],
+    "aliases": [
+      "Rose Gold"
+    ],
+    "description": "Rose Gold colour inspiration.",
+    "barberNotes": "Show your stylist this rose gold reference to discuss shade, placement and your starting colour.",
+    "length": "Any",
+    "texture": "Warm",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/colours/hc-035.webp",
+        "angle": "Colour reference"
+      }
+    ],
+    "source": {
+      "name": "pinterest.com",
+      "url": "https://www.pinterest.com/pin/281543725286921/",
+      "credit": "Colour reference · original photographer retains rights",
+      "kind": "photo"
+    }
+  },
+  {
+    "id": "HC-036",
+    "collection": "colours",
+    "name": "Lavender",
+    "category": "Creative",
+    "family": "Creative",
+    "tags": [
+      "Creative",
+      "Lavender",
+      "Cool",
+      "Colour",
+      "Color"
+    ],
+    "aliases": [
+      "Lavender"
+    ],
+    "description": "Lavender colour inspiration.",
+    "barberNotes": "Show your stylist this lavender reference to discuss shade, placement and your starting colour.",
+    "length": "Any",
+    "texture": "Cool",
+    "maintenance": "Medium",
+    "badge": "",
+    "images": [
+      {
+        "src": "/images/colours/hc-036.webp",
+        "angle": "Colour reference"
+      }
+    ],
+    "source": {
+      "name": "uk.pinterest.com",
+      "url": "https://uk.pinterest.com/pin/the-2021-hair-colors-are-getting-bolder-by-the-minute--61431982415448270/",
+      "credit": "Colour reference · original photographer retains rights",
+      "kind": "photo"
+    }
+  }
+]

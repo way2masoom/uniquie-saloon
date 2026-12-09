@@ -1,0 +1,197 @@
+[
+  {
+    "number": 1,
+    "name": "L-Shape Beard",
+    "group": "Shaped Beard Designs"
+  },
+  {
+    "number": 2,
+    "name": "V-Shape Beard",
+    "group": "Shaped Beard Designs"
+  },
+  {
+    "number": 3,
+    "name": "U-Shape Beard",
+    "group": "Shaped Beard Designs"
+  },
+  {
+    "number": 4,
+    "name": "Square Beard",
+    "group": "Shaped Beard Designs"
+  },
+  {
+    "number": 5,
+    "name": "Round Beard",
+    "group": "Shaped Beard Designs"
+  },
+  {
+    "number": 6,
+    "name": "Ducktail Beard",
+    "group": "Shaped Beard Designs"
+  },
+  {
+    "number": 7,
+    "name": "Light Stubble",
+    "group": "Short Beard Styles"
+  },
+  {
+    "number": 8,
+    "name": "Medium Stubble",
+    "group": "Short Beard Styles"
+  },
+  {
+    "number": 9,
+    "name": "Heavy Stubble",
+    "group": "Short Beard Styles"
+  },
+  {
+    "number": 10,
+    "name": "Short Boxed Beard",
+    "group": "Short Beard Styles"
+  },
+  {
+    "number": 11,
+    "name": "Chin Strap Beard",
+    "group": "Short Beard Styles"
+  },
+  {
+    "number": 12,
+    "name": "Short Fade Beard",
+    "group": "Short Beard Styles"
+  },
+  {
+    "number": 13,
+    "name": "French Beard",
+    "group": "French & Goatee Beard Styles"
+  },
+  {
+    "number": 14,
+    "name": "Classic Goatee",
+    "group": "French & Goatee Beard Styles"
+  },
+  {
+    "number": 15,
+    "name": "Extended Goatee",
+    "group": "French & Goatee Beard Styles"
+  },
+  {
+    "number": 16,
+    "name": "Van Dyke Beard",
+    "group": "French & Goatee Beard Styles"
+  },
+  {
+    "number": 17,
+    "name": "Anchor Beard",
+    "group": "French & Goatee Beard Styles"
+  },
+  {
+    "number": 18,
+    "name": "Balbo Beard",
+    "group": "French & Goatee Beard Styles"
+  },
+  {
+    "number": 19,
+    "name": "Low Fade Beard",
+    "group": "Fade & Stylish Beard Designs"
+  },
+  {
+    "number": 20,
+    "name": "Mid Fade Beard",
+    "group": "Fade & Stylish Beard Designs"
+  },
+  {
+    "number": 21,
+    "name": "High Fade Beard",
+    "group": "Fade & Stylish Beard Designs"
+  },
+  {
+    "number": 22,
+    "name": "Sharp Line Beard",
+    "group": "Fade & Stylish Beard Designs"
+  },
+  {
+    "number": 23,
+    "name": "Disconnected Beard",
+    "group": "Fade & Stylish Beard Designs"
+  },
+  {
+    "number": 24,
+    "name": "Creative Line Beard Design",
+    "group": "Fade & Stylish Beard Designs"
+  },
+  {
+    "number": 25,
+    "name": "Classic Full Beard",
+    "group": "Full & Long Beard Styles"
+  },
+  {
+    "number": 26,
+    "name": "Long Beard",
+    "group": "Full & Long Beard Styles"
+  },
+  {
+    "number": 27,
+    "name": "Natural Beard",
+    "group": "Full & Long Beard Styles"
+  },
+  {
+    "number": 28,
+    "name": "Corporate Beard",
+    "group": "Full & Long Beard Styles"
+  },
+  {
+    "number": 29,
+    "name": "Garibaldi Beard",
+    "group": "Full & Long Beard Styles"
+  },
+  {
+    "number": 30,
+    "name": "Viking Beard",
+    "group": "Full & Long Beard Styles"
+  },
+  {
+    "number": 31,
+    "name": "Classic Moustache",
+    "group": "Moustache Styles"
+  },
+  {
+    "number": 32,
+    "name": "Handlebar Moustache",
+    "group": "Moustache Styles"
+  },
+  {
+    "number": 33,
+    "name": "Pencil Moustache",
+    "group": "Moustache Styles"
+  },
+  {
+    "number": 34,
+    "name": "Chevron Moustache",
+    "group": "Moustache Styles"
+  },
+  {
+    "number": 35,
+    "name": "Horseshoe Moustache",
+    "group": "Moustache Styles"
+  },
+  {
+    "number": 36,
+    "name": "Royal Moustache (Rajput Style)",
+    "group": "Moustache Styles"
+  },
+  {
+    "number": 37,
+    "name": "Clean Shave",
+    "group": "Clean Shave & Minimal Beard Styles"
+  },
+  {
+    "number": 38,
+    "name": "Soul Patch",
+    "group": "Clean Shave & Minimal Beard Styles"
+  },
+  {
+    "number": 39,
+    "name": "Chin Puff",
+    "group": "Clean Shave & Minimal Beard Styles"
+  }
+]

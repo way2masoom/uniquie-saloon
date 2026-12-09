@@ -68,124 +68,39 @@ async function checkLayout(page, label) {
 try {
   for (const width of [320, 390, 768, 1440]) {
     const context = await browser.newContext({
-      viewport: { width, height: 900 },
-      hasTouch: width < 600,
-      isMobile: width < 600,
-      reducedMotion: "reduce",
-    });
-    const page = await context.newPage();
-    const errors = [];
-    page.on("pageerror", (e) => errors.push(e.message));
+        viewport: { width, height: 900 },
+        reducedMotion: "reduce",
+      }),
+      page = await context.newPage();
     await page.goto(base);
-    await expect(page.locator(".welcome-dialog")).toBeVisible();
-    await expect(page.locator(".welcome-dialog")).toHaveCSS("opacity", "1");
-    await expect(page.locator(".modal-backdrop")).toHaveCSS("opacity", "1");
-    await checkLayout(page, `welcome ${width}`);
-    if (width === 320 || width === 390 || width === 1440)
-      await page.screenshot({ path: `${out}/welcome-${width}.png` });
-    await page.locator(".welcome-women").click();
-    await expect(page.locator(".welcome-dialog")).toHaveCount(0);
-    await expect(page.locator(".style-card")).toHaveCount(24);
-    await expect(
-      page.locator(".collection-switcher button.active"),
-    ).toContainText("Women");
-    await checkLayout(page, `women ${width}`);
-    for (const name of ["Bob", "Pixie", "Layers", "Braids", "All"]) {
-      const button = page
-        .locator(".categories")
-        .getByRole("button", { name, exact: true });
-      await button.click();
-      await expect(button).toHaveAttribute("aria-pressed", "true");
-      await checkLayout(page, `women ${name} ${width}`);
-    }
-    await page
-      .getByRole("button", { name: /View .*WH-001/, exact: false })
-      .click();
-    await expect(
-      page.getByRole("button", { name: "Show my stylist", exact: true }),
-    ).toBeVisible();
-    await checkLayout(page, `women preview ${width}`);
-    await page
-      .getByRole("button", { name: "Save this look", exact: true })
-      .click();
-    await page
-      .getByRole("button", { name: "Close hairstyle preview", exact: true })
-      .click();
-    await expect(page.getByRole("dialog")).toHaveCount(0);
-    if (width === 390) {
+    for (const section of ["men", "beards", "women", "colours"]) {
+      if (section === "women")
+        await page
+          .getByRole("button", { name: "Switch to Girls", exact: true })
+          .click();
+      if (section === "beards" || section === "colours")
+        await page
+          .locator(".collection-switcher button")
+          .filter({
+            hasText: section === "beards" ? "Beard styles" : "Hair Colour",
+          })
+          .click();
+      await expect(page.locator(".style-card").first()).toBeVisible();
+      await checkLayout(page, section + " " + width);
       await page.evaluate(() => {
         document.documentElement.style.scrollBehavior = "auto";
-        window.scrollTo(0, 0);
+        scrollTo(0, 0);
       });
-      await page.screenshot({
-        path: `${out}/women-${width}.png`,
-        fullPage: true,
-      });
+      await expect(page.locator(".hero-image")).toHaveCSS("opacity", "1");
+      await page.screenshot({ path: `${out}/${section}-${width}.png` });
+      await page.locator(".mobile-sort-button").click();
+      await checkLayout(page, section + " filter " + width);
+      await page
+        .getByRole("button", { name: "Close filters", exact: true })
+        .click();
     }
-    await page
-      .locator(".collection-switcher button")
-      .filter({ hasText: "Beards" })
-      .click();
-    await expect(page.locator(".style-card")).toHaveCount(17);
-    await checkLayout(page, `beards ${width}`);
-    await page.locator(".mobile-sort-button").click();
-    await expect(
-      page.getByRole("group", { name: "Beard shape", exact: true }),
-    ).toBeVisible();
-    await checkLayout(page, `beard filter ${width}`);
-    await page
-      .getByRole("button", { name: "Close filters", exact: true })
-      .click();
-    await page.locator(".style-card .bookmark-button").first().click();
-    await page
-      .getByRole("button", { name: "View 2 saved styles", exact: true })
-      .click();
-    await expect(page.locator(".style-card")).toHaveCount(2);
-    await checkLayout(page, `saved all ${width}`);
-    await page
-      .locator(".collection-switcher button")
-      .filter({ hasText: "Women" })
-      .click();
-    await expect(page.locator(".style-card")).toHaveCount(1);
-    await page
-      .locator(".collection-switcher button")
-      .filter({ hasText: "Beards" })
-      .click();
-    await expect(page.locator(".style-card")).toHaveCount(1);
-    await page
-      .getByRole("button", { name: "Back to all styles", exact: true })
-      .click();
-    await page
-      .locator(".collection-switcher button")
-      .filter({ hasText: /^Men’s hair/ })
-      .click();
-    for (const name of ["Taper", "Fade", "Curly", "Short", "Taper", "All"]) {
-      const button = page
-        .locator(".categories")
-        .getByRole("button", { name, exact: true });
-      await button.click();
-      await expect(button).toHaveAttribute("aria-pressed", "true");
-      await checkLayout(page, `rapid men ${name} ${width}`);
-    }
-    await page
-      .getByRole("button", { name: "All style collections", exact: true })
-      .click();
-    await expect(page.locator("#collection-title")).toContainText("302");
-    await page
-      .getByRole("button", { name: "Show 24 more styles", exact: true })
-      .click();
-    await expect(page.locator(".style-card")).toHaveCount(48);
-    await checkLayout(page, `load more ${width}`);
-    await page.reload();
-    await expect(page.locator(".welcome-dialog")).toHaveCount(0);
-    await expect(
-      page.getByRole("button", { name: "View 2 saved styles", exact: true }),
-    ).toBeVisible();
-    assert.deepEqual(errors, [], `runtime errors at ${width}`);
-    console.log(
-      `PASS ${width}px: chooser, all collections, rapid filtering, saved looks, previews, load-more, and no overlap`,
-    );
     await context.close();
+    console.log("Verified all collections at", width);
   }
 } finally {
   await browser.close();

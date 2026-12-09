@@ -5,6 +5,7 @@ const total = catalogue.length;
 test.beforeEach(async ({ page }) => {
   await page.addInitScript(() => {
     localStorage.setItem("uniquie-collection", "men");
+    localStorage.setItem("uniquie-audience", "boys");
   });
 });
 

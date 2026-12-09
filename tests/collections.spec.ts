@@ -2,84 +2,147 @@ import { test, expect } from "@playwright/test";
 import women from "../src/data/womens-hairstyles.json" with { type: "json" };
 import beards from "../src/data/beards.json" with { type: "json" };
 
-test("first visit offers collections without asking for gender and remembers the choice", async ({
+test("Boys opens immediately and direct gender switch keeps saved looks", async ({
   page,
 }) => {
   await page.goto("/");
-  await expect(page.locator(".welcome-dialog")).toBeVisible();
-  await expect(page.locator(".welcome-choice")).toHaveCount(3);
-  await page.locator(".welcome-women").click();
   await expect(page.locator(".welcome-dialog")).toHaveCount(0);
-  await expect(page.locator("#collection-title")).toContainText("women");
   await expect(page.locator(".style-card")).toHaveCount(24);
-  await page.reload();
-  await expect(page.locator(".welcome-dialog")).toHaveCount(0);
+  await page
+    .getByRole("button", { name: "Save Low Fade", exact: true })
+    .click();
+  await page
+    .getByRole("button", { name: "Switch to Girls", exact: true })
+    .click();
+  await expect(page.locator(".collection-switcher button")).toHaveCount(2);
   await expect(
-    page.locator(".collection-switcher button.active"),
-  ).toContainText("Women");
-  await page.getByRole("button", { name: "Explore", exact: true }).click();
-  await expect(page.locator(".welcome-dialog")).toBeVisible();
-});
-
-test("collection search, filters and previews adapt to women and beards", async ({
-  page,
-}) => {
-  await page.goto("/");
-  await page.locator(".welcome-beards").click();
-  await expect(page.locator(".style-card")).toHaveCount(beards.length);
+    page.locator('.style-card:not([data-collection="women"])'),
+  ).toHaveCount(0);
+  await page.reload();
+  await expect(
+    page.getByRole("button", { name: "Switch to Boys", exact: true }),
+  ).toBeVisible();
   await page
-    .getByRole("searchbox", { name: "Search beard styles" })
-    .fill("goatee");
-  await expect(page.locator(".style-card")).toHaveCount(1);
-  await page
-    .getByRole("button", { name: "View Classic Goatee, BS-017", exact: true })
+    .getByRole("button", { name: "Switch to Boys", exact: true })
     .click();
   await expect(
-    page.getByRole("button", { name: "Show my barber", exact: true }),
+    page.getByRole("button", { name: "Unsave Low Fade", exact: true }),
   ).toBeVisible();
+});
+
+test("women and beard filters use their own short categories and galleries", async ({
+  page,
+}) => {
+  await page.goto("/");
+  await page
+    .locator(".collection-switcher button")
+    .filter({ hasText: "Beard styles" })
+    .click();
+  await expect(page.locator(".style-card")).toHaveCount(
+    Math.min(24, beards.length),
+  );
+  await page.getByRole("searchbox").fill("L-Shape Beard");
+  await page.locator(".photo-open").first().click();
   await expect(page.locator(".angle-picker")).toHaveCount(0);
-  await expect(page.locator(".related-looks button")).toHaveCount(6);
+  await page
+    .getByRole("button", { name: "Close hairstyle preview", exact: true })
+    .click();
+  await page
+    .getByRole("button", { name: "Switch to Girls", exact: true })
+    .click();
+  await expect(page.locator("#collection-title")).toContainText(
+    String(women.length),
+  );
+  await page
+    .locator(".categories")
+    .getByRole("button", { name: "Bob", exact: true })
+    .click();
+  await page.getByRole("searchbox").fill("Blunt Bob");
+  await page.locator(".photo-open").first().click();
+  await expect(page.locator(".angle-picker")).toBeVisible();
+  await expect(
+    page.getByRole("button", { name: "Show my stylist", exact: true }),
+  ).toBeVisible();
+});
+
+test("hair colours support search, tone filtering, preview and saved styles", async ({
+  page,
+}) => {
+  await page.goto("/");
+  await page
+    .getByRole("button", { name: "Switch to Girls", exact: true })
+    .click();
+  await page
+    .locator(".collection-switcher button")
+    .filter({ hasText: "Hair Colour" })
+    .click();
+  await expect(page.locator(".style-card")).toHaveCount(24);
+  await page
+    .getByRole("searchbox", { name: "Search hair colours" })
+    .fill("Burgundy");
+  await expect(page.locator(".style-card")).toHaveCount(1);
+  await page.locator(".photo-open").click();
+  await expect(
+    page.getByRole("button", { name: "Show my stylist", exact: true }),
+  ).toBeVisible();
   await page
     .getByRole("button", { name: "Close hairstyle preview", exact: true })
     .click();
   await page.getByRole("button", { name: "Clear search", exact: true }).click();
   await page.locator(".mobile-sort-button").click();
   await expect(
-    page.getByRole("group", { name: "Beard shape", exact: true }),
+    page.getByRole("group", { name: "Colour tone", exact: true }),
   ).toBeVisible();
-  await page
-    .getByRole("button", { name: "Close filters", exact: true })
-    .click();
-  await page
-    .locator(".collection-switcher button")
-    .filter({ hasText: /^Women’s hair/ })
-    .click();
-  await expect(page.locator("#collection-title")).toContainText(
-    String(women.length),
-  );
-  await page.locator(".style-card .photo-open").first().click();
   await expect(
-    page.getByRole("button", { name: "Show my stylist", exact: true }),
-  ).toBeVisible();
+    page.getByRole("group", { name: "Hair length", exact: true }),
+  ).toHaveCount(0);
+  await page
+    .getByRole("group", { name: "Colour tone", exact: true })
+    .getByRole("button", { name: "Cool", exact: true })
+    .click();
+  await page.getByRole("button", { name: /^Show \d+ styles$/ }).click();
+  await expect(page.locator(".style-card h3").first()).toHaveText("Burgundy");
+  await page.locator(".bookmark-button").first().click();
+  await page.reload();
+  await page
+    .getByRole("button", { name: "View 1 saved styles", exact: true })
+    .click();
+  await expect(page.locator(".style-card")).toHaveCount(1);
 });
 
-test("style cards never overlap immediately after category changes", async ({
+test("mobile layouts have no overlapping cards or header controls", async ({
   page,
 }) => {
-  await page.setViewportSize({ width: 390, height: 844 });
-  await page.goto("/");
-  await page.locator(".welcome-men").click();
-  for (const name of ["Taper", "Fade", "Long", "Curly", "Taper", "All"]) {
-    const category = page
-      .locator(".categories")
-      .getByRole("button", { name, exact: true });
-    await category.click();
-    await expect(category).toHaveAttribute("aria-pressed", "true");
-    const overlapping = await page
-      .locator(".style-card")
-      .evaluateAll((cards) => {
-        const boxes = cards.map((card) => card.getBoundingClientRect());
-        return boxes.some((a, i) =>
+  test.setTimeout(90000);
+  for (const width of [320, 390, 768, 1440]) {
+    await page.setViewportSize({ width, height: 900 });
+    await page.goto("/");
+    if (
+      await page
+        .getByRole("button", { name: "Switch to Boys", exact: true })
+        .count()
+    )
+      await page
+        .getByRole("button", { name: "Switch to Boys", exact: true })
+        .click();
+    for (const collection of ["men", "beards", "women", "colours"]) {
+      if (collection === "women")
+        await page
+          .getByRole("button", { name: "Switch to Girls", exact: true })
+          .click();
+      if (collection === "beards" || collection === "colours")
+        await page
+          .locator(".collection-switcher button")
+          .filter({
+            hasText: collection === "beards" ? "Beard styles" : "Hair Colour",
+          })
+          .click();
+      await expect(page.locator(".style-card").first()).toBeVisible();
+      const report = await page.evaluate(() => {
+        const boxes = [...document.querySelectorAll(".style-card")].map((e) =>
+          e.getBoundingClientRect(),
+        );
+        const overlap = boxes.some((a, i) =>
           boxes.some(
             (b, j) =>
               j > i &&
@@ -87,7 +150,21 @@ test("style cards never overlap immediately after category changes", async ({
               Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top) > 1,
           ),
         );
+        const a = document.querySelector(".brand")!.getBoundingClientRect(),
+          b = document
+            .querySelector(".header-actions")!
+            .getBoundingClientRect();
+        return {
+          overlap,
+          header: a.right > b.left + 1,
+          overflow: document.documentElement.scrollWidth > innerWidth,
+        };
       });
-    expect(overlapping).toBe(false);
+      expect(report, `${width} ${collection}`).toEqual({
+        overlap: false,
+        header: false,
+        overflow: false,
+      });
+    }
   }
 });

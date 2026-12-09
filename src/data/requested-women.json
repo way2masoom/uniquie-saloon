@@ -1,0 +1,374 @@
+[
+  {
+    "number": 1,
+    "name": "U-Cut",
+    "group": "Basic & Shape Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=women+U+shape+haircut"
+  },
+  {
+    "number": 2,
+    "name": "V-Cut",
+    "group": "Basic & Shape Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=women+V+shape+haircut"
+  },
+  {
+    "number": 3,
+    "name": "Deep U-Cut",
+    "group": "Basic & Shape Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=deep+U+haircut"
+  },
+  {
+    "number": 4,
+    "name": "Deep V-Cut",
+    "group": "Basic & Shape Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=deep+V+haircut"
+  },
+  {
+    "number": 5,
+    "name": "Straight Cut",
+    "group": "Basic & Shape Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=women+straight+haircut+back+view"
+  },
+  {
+    "number": 6,
+    "name": "Round Cut",
+    "group": "Basic & Shape Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=women+round+haircut+back+view"
+  },
+  {
+    "number": 7,
+    "name": "Blunt Cut",
+    "group": "Basic & Shape Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=women+blunt+haircut"
+  },
+  {
+    "number": 8,
+    "name": "Oval Cut",
+    "group": "Basic & Shape Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=women+oval+haircut+back+view"
+  },
+  {
+    "number": 9,
+    "name": "Step Cut",
+    "group": "Step, Layer & Feather Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=women+step+haircut"
+  },
+  {
+    "number": 10,
+    "name": "Two-Step Cut",
+    "group": "Step, Layer & Feather Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=two+step+haircut+women"
+  },
+  {
+    "number": 11,
+    "name": "Three-Step Cut",
+    "group": "Step, Layer & Feather Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=three+step+haircut+women"
+  },
+  {
+    "number": 12,
+    "name": "Multi-Step Cut",
+    "group": "Step, Layer & Feather Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=multi+step+haircut"
+  },
+  {
+    "number": 13,
+    "name": "Layer Cut",
+    "group": "Step, Layer & Feather Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=women+layer+haircut"
+  },
+  {
+    "number": 14,
+    "name": "Long Layer Cut",
+    "group": "Step, Layer & Feather Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=long+layer+haircut"
+  },
+  {
+    "number": 15,
+    "name": "Short Layer Cut",
+    "group": "Step, Layer & Feather Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=short+layer+haircut"
+  },
+  {
+    "number": 16,
+    "name": "Step Layer Cut",
+    "group": "Step, Layer & Feather Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=step+layer+haircut"
+  },
+  {
+    "number": 17,
+    "name": "Feather Cut",
+    "group": "Step, Layer & Feather Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=feather+haircut+women"
+  },
+  {
+    "number": 18,
+    "name": "Feather Layer Cut",
+    "group": "Step, Layer & Feather Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=feather+layer+haircut"
+  },
+  {
+    "number": 19,
+    "name": "Face-Framing Cut",
+    "group": "Step, Layer & Feather Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=face+framing+layer+haircut"
+  },
+  {
+    "number": 20,
+    "name": "Choppy Layer Cut",
+    "group": "Step, Layer & Feather Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=choppy+layer+haircut"
+  },
+  {
+    "number": 21,
+    "name": "Classic Bob Cut",
+    "group": "Bob Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=classic+bob+haircut"
+  },
+  {
+    "number": 22,
+    "name": "Short Bob Cut",
+    "group": "Bob Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=short+bob+haircut"
+  },
+  {
+    "number": 23,
+    "name": "Long Bob Cut (Lob)",
+    "group": "Bob Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=long+bob+haircut"
+  },
+  {
+    "number": 24,
+    "name": "A-Line Bob",
+    "group": "Bob Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=A+line+bob+haircut"
+  },
+  {
+    "number": 25,
+    "name": "Inverted Bob",
+    "group": "Bob Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=inverted+bob+haircut"
+  },
+  {
+    "number": 26,
+    "name": "Layered Bob",
+    "group": "Bob Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=layered+bob+haircut"
+  },
+  {
+    "number": 27,
+    "name": "French Bob",
+    "group": "Bob Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=French+bob+haircut"
+  },
+  {
+    "number": 28,
+    "name": "Asymmetrical Bob",
+    "group": "Bob Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=asymmetrical+bob+haircut"
+  },
+  {
+    "number": 29,
+    "name": "Stacked Bob",
+    "group": "Bob Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=stacked+bob+haircut"
+  },
+  {
+    "number": 30,
+    "name": "Blunt Bob",
+    "group": "Bob Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=blunt+bob+haircut"
+  },
+  {
+    "number": 31,
+    "name": "Straight Front Cut",
+    "group": "Front Haircuts & Bangs",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=women+straight+front+fringe+cut"
+  },
+  {
+    "number": 32,
+    "name": "Curtain Bangs",
+    "group": "Front Haircuts & Bangs",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=curtain+bangs+haircut"
+  },
+  {
+    "number": 33,
+    "name": "Side Bangs",
+    "group": "Front Haircuts & Bangs",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=side+swept+bangs+haircut"
+  },
+  {
+    "number": 34,
+    "name": "Wispy Bangs",
+    "group": "Front Haircuts & Bangs",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=wispy+bangs+haircut"
+  },
+  {
+    "number": 35,
+    "name": "Korean Bangs",
+    "group": "Front Haircuts & Bangs",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=Korean+bangs+haircut"
+  },
+  {
+    "number": 36,
+    "name": "Baby Bangs",
+    "group": "Front Haircuts & Bangs",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=baby+bangs+haircut"
+  },
+  {
+    "number": 37,
+    "name": "Feathered Fringe",
+    "group": "Front Haircuts & Bangs",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=feathered+fringe+haircut"
+  },
+  {
+    "number": 38,
+    "name": "Bottleneck Bangs",
+    "group": "Front Haircuts & Bangs",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=bottleneck+bangs+haircut"
+  },
+  {
+    "number": 39,
+    "name": "Butterfly Cut",
+    "group": "Modern & Trendy Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=butterfly+haircut"
+  },
+  {
+    "number": 40,
+    "name": "Wolf Cut",
+    "group": "Modern & Trendy Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=women+wolf+haircut"
+  },
+  {
+    "number": 41,
+    "name": "Hush Cut",
+    "group": "Modern & Trendy Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=Korean+hush+haircut"
+  },
+  {
+    "number": 42,
+    "name": "Shag Cut",
+    "group": "Modern & Trendy Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=women+shag+haircut"
+  },
+  {
+    "number": 43,
+    "name": "Jellyfish Cut",
+    "group": "Modern & Trendy Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=jellyfish+haircut"
+  },
+  {
+    "number": 44,
+    "name": "Hime Cut",
+    "group": "Modern & Trendy Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=Japanese+hime+haircut"
+  },
+  {
+    "number": 45,
+    "name": "Octopus Cut",
+    "group": "Modern & Trendy Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=octopus+haircut"
+  },
+  {
+    "number": 46,
+    "name": "Kitty Cut",
+    "group": "Modern & Trendy Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=kitty+haircut"
+  },
+  {
+    "number": 47,
+    "name": "Rachel Cut",
+    "group": "Modern & Trendy Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=Rachel+haircut"
+  },
+  {
+    "number": 48,
+    "name": "Mullet Cut",
+    "group": "Modern & Trendy Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=women+mullet+haircut"
+  },
+  {
+    "number": 49,
+    "name": "Boy Cut",
+    "group": "Short Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=women+boy+cut+haircut"
+  },
+  {
+    "number": 50,
+    "name": "Pixie Cut",
+    "group": "Short Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=women+pixie+haircut"
+  },
+  {
+    "number": 51,
+    "name": "Long Pixie Cut",
+    "group": "Short Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=long+pixie+haircut"
+  },
+  {
+    "number": 52,
+    "name": "Bixie Cut",
+    "group": "Short Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=bixie+haircut"
+  },
+  {
+    "number": 53,
+    "name": "Mushroom Cut",
+    "group": "Short Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=women+mushroom+haircut"
+  },
+  {
+    "number": 54,
+    "name": "Undercut",
+    "group": "Short Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=women+undercut+haircut"
+  },
+  {
+    "number": 55,
+    "name": "Buzz Cut",
+    "group": "Short Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=women+buzz+haircut"
+  },
+  {
+    "number": 56,
+    "name": "Short Shag Cut",
+    "group": "Short Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=women+short+shag+haircut"
+  },
+  {
+    "number": 57,
+    "name": "Curly Layer Cut",
+    "group": "Curly Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=curly+layered+haircut"
+  },
+  {
+    "number": 58,
+    "name": "Curly Bob",
+    "group": "Curly Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=curly+bob+haircut"
+  },
+  {
+    "number": 59,
+    "name": "Curly Wolf Cut",
+    "group": "Curly Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=curly+wolf+haircut"
+  },
+  {
+    "number": 60,
+    "name": "Curly Shag Cut",
+    "group": "Curly Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=curly+shag+haircut"
+  },
+  {
+    "number": 61,
+    "name": "Curly Pixie Cut",
+    "group": "Curly Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=curly+pixie+haircut"
+  },
+  {
+    "number": 62,
+    "name": "Curly U-Cut",
+    "group": "Curly Haircuts",
+    "referenceUrl": "https://www.google.com/search?tbm=isch&q=curly+U+shape+haircut"
+  }
+]

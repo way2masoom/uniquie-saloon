@@ -22,6 +22,7 @@ import {
 import { QRCodeSVG } from "qrcode.react";
 import catalogueData from "./data/hairstyles.json";
 import womenData from "./data/womens-hairstyles.json";
+import colourData from "./data/hair-colours.json";
 import beardData from "./data/beards.json";
 import {
   collectionChoices,
@@ -29,11 +30,16 @@ import {
   getCollection,
   getCollectionPreference,
   inCollection,
+  getAudiencePreference,
+  inAudience,
+  normalizeCollectionForAudience,
 } from "./collections";
-import type { CollectionId } from "./collections";
+import type { Audience, CollectionId } from "./collections";
 import { Grid2X2 } from "lucide-react";
 import type { Hairstyle, HairstyleImage } from "./types";
 import "./style.css";
+import { GenderIcon } from "./components/GenderIcon";
+import { classifyWomen, classifyBeard } from "./taxonomy";
 import { useSearchHint } from "./useSearchHint";
 import {
   searchScore,
@@ -49,15 +55,26 @@ import type { CatalogueFilters } from "./catalogue";
 type Style = Hairstyle;
 const catalogue: Style[] = [
   ...catalogueData.map((style) => ({ ...style, collection: "men" as const })),
-  ...womenData.map((style) => ({ ...style, collection: "women" as const })),
-  ...beardData.map((style) => ({ ...style, collection: "beards" as const })),
+  ...womenData.map((style) => ({
+    ...classifyWomen(style),
+    collection: "women" as const,
+  })),
+  ...beardData.map((style) => ({
+    ...classifyBeard(style),
+    collection: "beards" as const,
+  })),
+  ...colourData.map((style) => ({ ...style, collection: "colours" as const })),
 ];
 function collectionCover(id: CollectionId): string {
-  if (id === "men" || id === "all") return "/images/low-fade.webp";
+  if (id === "men" || id === "all") return "/images/signature-hero.webp";
+  if (id === "women") return "/images/women/girls-banner.webp";
+  if (id === "colours") return "/images/colours/hc-025.webp";
   const items = catalogue.filter((style) => inCollection(style, id));
   return (
     (id === "beards"
-      ? items.find((style) => style.name === "Short Boxed Beard")
+      ? items.find((style) => style.name === "L-Shape Beard") ||
+        items.find((style) => style.name === "Faded Beard") ||
+        items.find((style) => style.name === "Short Boxed Beard")
       : null
     )?.images[0].src ||
     items[0]?.images[0].src ||
@@ -65,6 +82,13 @@ function collectionCover(id: CollectionId): string {
   );
 }
 const PAGE_SIZE = 24;
+const boysExamples = [
+  "Low fade",
+  "Mid taper",
+  "Short boxed beard",
+  "Light stubble",
+  "Curly hair",
+] as const;
 function initialSaved(): string[] {
   try {
     const data: unknown = JSON.parse(
@@ -113,6 +137,11 @@ function AnglePhoto({
           alt={`${name} — ${image.angle}`}
           loading={thumbnail ? "lazy" : "eager"}
           decoding="async"
+          style={
+            image.fit === "contain"
+              ? { objectFit: "contain", objectPosition: "center" }
+              : undefined
+          }
           onError={() => setFailed(true)}
         />
       )}
@@ -148,18 +177,31 @@ function Brand({
   );
 }
 function App() {
-  const [collection, setCollection] = useState<CollectionId>(
-    () => getInitialStyle()?.collection || getCollectionPreference(),
+  const [audience, setAudience] = useState<Audience>(() =>
+    getInitialStyle()
+      ? ["women", "colours"].includes(getInitialStyle()?.collection || "")
+        ? "girls"
+        : "boys"
+      : getAudiencePreference(),
+  );
+  const audienceCatalogue = catalogue.filter((style) =>
+    inAudience(style, audience),
+  );
+  const availableChoices = [...collectionChoices]
+    .sort((a, b) => Number(a.id === "colours") - Number(b.id === "colours"))
+    .filter((choice) =>
+      audience === "girls"
+        ? choice.id === "women" || choice.id === "colours"
+        : choice.id === "men" || choice.id === "beards",
+    );
+  const [collection, setCollection] = useState<CollectionId>(() =>
+    normalizeCollectionForAudience(
+      getInitialStyle()?.collection || getCollectionPreference(),
+      audience,
+    ),
   );
   const [savedScope, setSavedScope] = useState<CollectionId>("all");
-  const [welcomeOpen, setWelcomeOpen] = useState(() => {
-    if (getInitialStyle()) return false;
-    try {
-      return !localStorage.getItem("uniquie-collection");
-    } catch {
-      return true;
-    }
-  });
+  const [welcomeOpen, setWelcomeOpen] = useState(false);
   const collectionConfig = getCollection(collection);
   const collectionItems = catalogue.filter((style) =>
     inCollection(style, collection),
@@ -168,9 +210,17 @@ function App() {
   const [query, setQuery] = useState("");
   const [searchFocused, setSearchFocused] = useState(false);
   const [saved, setSaved] = useState<string[]>(initialSaved);
+  const audienceSaved = audienceCatalogue.filter((style) =>
+    saved.includes(style.id),
+  ).length;
   const [savedOnly, setSavedOnly] = useState(false);
   const scope = savedOnly ? savedScope : collection;
-  const config = getCollection(scope);
+  const config =
+    scope === "all"
+      ? audience === "girls"
+        ? getCollection("women")
+        : { ...getCollection("all"), examples: boysExamples }
+      : getCollection(scope);
   const searchHint = useSearchHint(
     !query && !searchFocused && !welcomeOpen,
     config.examples,
@@ -178,7 +228,7 @@ function App() {
   const categories = config.categories.filter(
     (name) =>
       name === "All styles" ||
-      catalogue.some(
+      audienceCatalogue.some(
         (style) => inCollection(style, scope) && style.tags.includes(name),
       ),
   );
@@ -191,6 +241,10 @@ function App() {
             title: "Beard shape",
             options: [
               ["any", "Any shape"],
+              ["l-shape", "L-shape"],
+              ["v-shape", "V-shape"],
+              ["u-shape", "U-shape"],
+              ["square", "Square"],
               ["natural", "Natural"],
               ["boxed", "Boxed"],
               ["rounded", "Rounded"],
@@ -199,16 +253,35 @@ function App() {
             ] as const,
           },
         ]
-      : filterGroups;
-  const sortOptionsForCollection = sortOptions.map((option) =>
-    scope !== "men" && option.value === "popular"
-      ? {
-          ...option,
-          title: "Popular picks",
-          description: "Favourites from this collection",
-        }
-      : option,
-  );
+      : scope === "colours"
+        ? [
+            {
+              key: "texture" as const,
+              title: "Colour tone",
+              options: [
+                ["any", "Any tone"],
+                ["warm", "Warm"],
+                ["cool", "Cool"],
+                ["neutral", "Neutral"],
+              ] as const,
+            },
+          ]
+        : filterGroups;
+  const sortOptionsForCollection = sortOptions
+    .filter(
+      (option) =>
+        scope !== "colours" ||
+        !["short", "long", "easy"].includes(option.value),
+    )
+    .map((option) =>
+      scope !== "men" && option.value === "popular"
+        ? {
+            ...option,
+            title: "Popular picks",
+            description: "Favourites from this collection",
+          }
+        : option,
+    );
 
   const [active, setActive] = useState<Style | null>(getInitialStyle);
   const [barberMode, setBarberMode] = useState(false);
@@ -219,6 +292,7 @@ function App() {
   const [sort, setSort] = useState("curated");
   const [sortOpen, setSortOpen] = useState(false);
   const [sortDraft, setSortDraft] = useState("curated");
+  const [categoryDraft, setCategoryDraft] = useState("All styles");
   const [filters, setFilters] = useState<CatalogueFilters>({
     ...defaultFilters,
   });
@@ -228,10 +302,10 @@ function App() {
   const activeFilterCount = Object.values(filters).filter(
     (value) => value !== "any",
   ).length;
-  const draftCount = catalogue.filter(
+  const draftCount = audienceCatalogue.filter(
     (style) =>
       inCollection(style, scope) &&
-      (category === "All styles" || style.tags.includes(category)) &&
+      (categoryDraft === "All styles" || style.tags.includes(categoryDraft)) &&
       (!savedOnly || saved.includes(style.id)) &&
       matchesFilters(style, filterDraft) &&
       searchScore(style, query) > 0,
@@ -242,7 +316,7 @@ function App() {
   const lastFocus = useRef<HTMLElement | null>(null);
   const toastTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const results = useMemo(() => {
-    const ranked = catalogue
+    const ranked = audienceCatalogue
       .filter(
         (style) =>
           inCollection(style, scope) &&
@@ -258,7 +332,7 @@ function App() {
         (query.trim() ? b.score - a.score : 0),
     );
     return ranked.map((result) => result.style);
-  }, [category, query, savedOnly, saved, sort, filters, scope]);
+  }, [category, query, savedOnly, saved, sort, filters, scope, audience]);
   const visibleResults = results.slice(0, visibleCount);
   const related = useMemo(
     () => (active ? relatedStyles(active, catalogue) : []),
@@ -279,7 +353,7 @@ function App() {
           )!,
           catalogue[4],
         ].filter(Boolean)
-      : catalogue
+      : audienceCatalogue
           .filter((style) => inCollection(style, scope))
           .sort((a, b) => compareStyles(a, b, "popular"))
           .filter(
@@ -355,6 +429,7 @@ function App() {
     if (welcomeOpen) {
       try {
         localStorage.setItem("uniquie-collection", collection);
+        localStorage.setItem("uniquie-audience", audience);
       } catch {}
     }
     setWelcomeOpen(false);
@@ -385,6 +460,14 @@ function App() {
     setVisibleCount(PAGE_SIZE);
     try {
       localStorage.setItem("uniquie-collection", next);
+    } catch {}
+  };
+  const chooseAudience = (next: Audience) => {
+    setAudience(next);
+    chooseCollection(next === "girls" ? "women" : "men");
+    setSavedScope("all");
+    try {
+      localStorage.setItem("uniquie-audience", next);
     } catch {}
   };
   const chooseSavedScope = (next: CollectionId) => {
@@ -477,20 +560,27 @@ function App() {
           <div className="header-actions">
             <button
               className="explore-collections"
-              onClick={() => setWelcomeOpen(true)}
+              aria-label={
+                audience === "boys" ? "Switch to Girls" : "Switch to Boys"
+              }
+              onClick={() =>
+                chooseAudience(audience === "boys" ? "girls" : "boys")
+              }
             >
-              <Grid2X2 size={15} />
-              <span>Explore</span>
+              <GenderIcon audience={audience === "boys" ? "girls" : "boys"} />
+              <span>
+                {audience === "boys" ? "Switch to Girls" : "Switch to Boys"}
+              </span>
             </button>
             <button
               className="saved-header"
               onClick={() => browse(true)}
-              aria-label={`View ${saved.length} saved styles`}
+              aria-label={`View ${audienceSaved} saved styles`}
             >
               <Bookmark size={16} />
               <span>Saved looks</span>
               <span className="saved-count">
-                {saved.length.toString().padStart(2, "0")}
+                {audienceSaved.toString().padStart(2, "0")}
               </span>
             </button>
           </div>
@@ -558,69 +648,74 @@ function App() {
         >
           {" "}
           <div
-            className="collection-switcher"
+            className="collection-switcher audience-switcher"
             role="group"
             aria-label={savedOnly ? "Saved collections" : "Style collections"}
+            style={{
+              gridTemplateColumns: savedOnly
+                ? "repeat(2,minmax(0,1fr)) 52px"
+                : "repeat(2,minmax(0,1fr))",
+            }}
           >
-            {collectionChoices
-              .filter((choice) => choice.id !== "all")
-              .map((choice) => (
-                <button
-                  key={choice.id}
-                  aria-pressed={scope === choice.id}
-                  className={scope === choice.id ? "active" : ""}
-                  onClick={() =>
-                    savedOnly
-                      ? chooseSavedScope(choice.id)
-                      : chooseCollection(choice.id)
+            {availableChoices.map((choice) => (
+              <button
+                key={choice.id}
+                aria-pressed={scope === choice.id}
+                className={scope === choice.id ? "active" : ""}
+                onClick={() =>
+                  savedOnly
+                    ? chooseSavedScope(choice.id)
+                    : chooseCollection(choice.id)
+                }
+              >
+                <span>
+                  {choice.id === "beards"
+                    ? "Beard styles"
+                    : choice.id === "colours"
+                      ? "Hair Colour"
+                      : "Hairstyles"}
+                </span>
+                <small>
+                  {
+                    audienceCatalogue.filter(
+                      (style) =>
+                        inCollection(style, choice.id) &&
+                        (!savedOnly || saved.includes(style.id)),
+                    ).length
                   }
-                >
-                  <span>
-                    {savedOnly
-                      ? choice.short
-                      : choice.id === "beards"
-                        ? "Beards"
-                        : choice.label}
-                  </span>
-                  <small>
-                    {
-                      catalogue.filter(
-                        (style) =>
-                          inCollection(style, choice.id) &&
-                          (!savedOnly || saved.includes(style.id)),
-                      ).length
-                    }
-                  </small>
-                </button>
-              ))}
-            <button
-              className={`all-collections ${scope === "all" ? "active" : ""}`}
-              onClick={() =>
-                savedOnly ? chooseSavedScope("all") : chooseCollection("all")
-              }
-              aria-pressed={scope === "all"}
-              aria-label={
-                savedOnly ? "All saved collections" : "All style collections"
-              }
-            >
-              <Grid2X2 size={16} />
-              <span>All</span>
-            </button>
+                </small>
+              </button>
+            ))}
+            {savedOnly && (
+              <button
+                className={`all-collections ${scope === "all" ? "active" : ""}`}
+                aria-pressed={scope === "all"}
+                onClick={() => chooseSavedScope("all")}
+                aria-label="All saved collections"
+              >
+                <Grid2X2 size={16} />
+                <span>All</span>
+              </button>
+            )}
           </div>
           <div className="catalogue-toolbar">
             <div className="search-field">
               <Search size={17} />
               <input
                 aria-label={
-                  scope === "beards"
-                    ? "Search beard styles"
-                    : "Search hairstyles"
+                  scope === "colours"
+                    ? "Search hair colours"
+                    : scope === "beards"
+                      ? "Search beard styles"
+                      : "Search hairstyles"
                 }
                 placeholder={
                   searchFocused
-                    ? scope === "beards"
-                      ? "Search beard styles…"
-                      : "Search hairstyles…"
+                    ? scope === "colours"
+                      ? "Search hair colours…"
+                      : scope === "beards"
+                        ? "Search beard styles…"
+                        : "Search hairstyles…"
                     : `Try “${searchHint}”`
                 }
                 onFocus={() => setSearchFocused(true)}
@@ -637,7 +732,9 @@ function App() {
                   <X size={16} />
                 </button>
               )}
-              <span className="search-hint">FIND YOUR CUT</span>
+              <span className="search-hint">
+                {scope === "colours" ? "FIND YOUR SHADE" : "FIND YOUR CUT"}
+              </span>
             </div>
             <button
               className={`saved-filter ${savedOnly ? "active" : ""}`}
@@ -646,11 +743,14 @@ function App() {
             >
               <Bookmark size={16} fill={savedOnly ? "currentColor" : "none"} />
               <span>Saved</span>
-              <span>{saved.length}</span>
+              <span>{audienceSaved}</span>
             </button>
           </div>
           <div className="filter-row">
-            <div className="categories" aria-label="Filter styles">
+            <div
+              className={`categories ${scope === "beards" || audience === "girls" ? "categories-detailed" : ""}`}
+              aria-label="Filter styles"
+            >
               {categories.map((name, i) => (
                 <button
                   key={name}
@@ -716,9 +816,11 @@ function App() {
                 ? "Your saved looks"
                 : scope === "beards"
                   ? "Explore beard styles"
-                  : scope === "women"
-                    ? "Explore women’s hairstyles"
-                    : "Explore the collection"}{" "}
+                  : scope === "colours"
+                    ? "Explore hair colours"
+                    : scope === "women"
+                      ? "Explore women’s hairstyles"
+                      : "Explore the collection"}{" "}
               <span aria-live="polite">
                 {results.length.toString().padStart(2, "0")}
               </span>
@@ -729,6 +831,7 @@ function App() {
               aria-expanded={sortOpen}
               onClick={() => {
                 setSortDraft(sort);
+                setCategoryDraft(category);
                 setFilterDraft({ ...filters });
                 setSortOpen(true);
               }}
@@ -776,7 +879,11 @@ function App() {
           )}
           <div className="style-grid">
             {visibleResults.map((style, index) => (
-              <article key={style.id} className="style-card">
+              <article
+                key={style.id}
+                className="style-card"
+                data-collection={style.collection}
+              >
                 <div className="style-photo">
                   <button
                     className="photo-open"
@@ -884,12 +991,12 @@ function App() {
             <div className="empty-state">
               <Search size={30} />
               <h3>
-                {savedOnly && saved.length === 0
+                {savedOnly && audienceSaved === 0
                   ? "YOUR NEXT LOOK IS WAITING."
                   : "NO MATCH. MORE POSSIBILITIES."}
               </h3>
               <p>
-                {savedOnly && saved.length === 0
+                {savedOnly && audienceSaved === 0
                   ? "Tap the bookmark on any style to keep it here."
                   : "Try another style name, or give a different category a look."}
               </p>
@@ -917,7 +1024,7 @@ function App() {
               <QrCode size={14} /> Scan & explore
             </button>
             <button onClick={() => browse(true)}>
-              <Bookmark size={14} /> Saved looks ({saved.length})
+              <Bookmark size={14} /> Saved looks ({audienceSaved})
             </button>
           </div>
         </div>
@@ -980,54 +1087,62 @@ function App() {
                   </div>
                   <div className="welcome-heading">
                     <h2 id="welcome-title">
-                      A LOOK THAT
+                      YOUR STYLE.
                       <br />
-                      <span>FEELS LIKE YOU.</span>
+                      <span>YOUR SPACE.</span>
                     </h2>
                     <p>
-                      What would you like to explore?
+                      Choose your gender to find your next look.
                       <br />
-                      Start anywhere. Switch whenever you like.
+                      You can switch whenever you like.
                     </p>
                   </div>
-                  <div className="welcome-choices">
-                    {collectionChoices
-                      .filter((choice) => choice.id !== "all")
-                      .map((choice, index) => {
-                        const items = catalogue.filter((style) =>
-                          inCollection(style, choice.id),
-                        );
-                        const cover = collectionCover(choice.id);
-                        return (
-                          <button
-                            key={choice.id}
-                            onClick={() => chooseCollection(choice.id)}
-                            className={`welcome-choice welcome-${choice.id}`}
-                          >
-                            <span className="welcome-choice-image">
-                              <img src={cover} alt="" />
-                              <span />
-                            </span>
-                            <span className="welcome-choice-copy">
-                              <small>
-                                0{index + 1} / {items.length} LOOKS
-                              </small>
-                              <strong>{choice.label}</strong>
-                              <span>{choice.description}</span>
-                            </span>
-                            <ArrowUpRight size={22} />
-                          </button>
-                        );
-                      })}
+                  <div className="welcome-choices gender-choices">
+                    {(
+                      [
+                        {
+                          id: "boys",
+                          collection: "men",
+                          label: "Boys",
+                          subtitle: "Hairstyles & beard styles",
+                          description:
+                            "Fresh cuts, clean fades, and sharp beard shapes.",
+                        },
+                        {
+                          id: "girls",
+                          collection: "women",
+                          label: "Girls",
+                          subtitle: "Women’s hairstyles",
+                          description:
+                            "Bobs, layers, braids, and styles that feel like you.",
+                        },
+                      ] as const
+                    ).map((choice, index) => (
+                      <button
+                        key={choice.id}
+                        className={`welcome-choice welcome-${choice.id}`}
+                        onClick={() => chooseAudience(choice.id)}
+                      >
+                        <span className="welcome-choice-image">
+                          <img
+                            src={collectionCover(choice.collection)}
+                            alt=""
+                          />
+                          <span />
+                        </span>
+                        <span className="welcome-choice-copy">
+                          <small>
+                            0{index + 1} / {choice.subtitle.toUpperCase()}
+                          </small>
+                          <strong>{choice.label}</strong>
+                          <span>{choice.description}</span>
+                        </span>
+                        <ArrowUpRight size={22} />
+                      </button>
+                    ))}
                   </div>
-                  <button
-                    className="welcome-all"
-                    onClick={() => chooseCollection("all")}
-                  >
-                    Explore every style <ArrowRight size={17} />
-                  </button>
                   <p className="welcome-footnote">
-                    No sign-up. Just inspiration.
+                    Your choice is remembered. Change it anytime above.
                   </p>
                 </>
               ) : sortOpen ? (
@@ -1037,9 +1152,11 @@ function App() {
                     <div>
                       <h2 id="sort-title">Filter</h2>
                       <p>
-                        {scope === "beards"
-                          ? "Find a shape that fits your beard."
-                          : "Find a cut that fits your hair and routine."}
+                        {scope === "colours"
+                          ? "Find your shade, tone and finish."
+                          : scope === "beards"
+                            ? "Find a shape that fits your beard."
+                            : "Find a cut that fits your hair and routine."}
                       </p>
                     </div>
                     <button
@@ -1076,6 +1193,34 @@ function App() {
                         </button>
                       ))}
                     </div>
+                    <section className="filter-group">
+                      <h3 id="filter-family">
+                        {scope === "beards"
+                          ? "Beard category"
+                          : scope === "colours"
+                            ? "Colour family"
+                            : audience === "girls"
+                              ? "Haircut family"
+                              : "Haircut style"}
+                      </h3>
+                      <div
+                        className="filter-choices"
+                        role="group"
+                        aria-labelledby="filter-family"
+                      >
+                        {categories.map((name) => (
+                          <button
+                            key={name}
+                            aria-pressed={categoryDraft === name}
+                            className={categoryDraft === name ? "selected" : ""}
+                            onClick={() => setCategoryDraft(name)}
+                          >
+                            {name === "All styles" ? "All" : name}
+                            {categoryDraft === name && <Check size={12} />}
+                          </button>
+                        ))}
+                      </div>
+                    </section>
                     {filterGroupsForCollection.map((group) => (
                       <section className="filter-group" key={group.key}>
                         <h3 id={`filter-${group.key}`}>{group.title}</h3>
@@ -1112,7 +1257,7 @@ function App() {
                     <p className="filter-match-count" aria-live="polite">
                       {draftCount > 0
                         ? `${draftCount} styles match your choices`
-                        : "No matches. Try another length or style."}
+                        : "No matches. Try another category or filter."}
                     </p>
                   </div>
                   <div className="filter-sheet-footer">
@@ -1120,6 +1265,7 @@ function App() {
                       className="filter-reset"
                       onClick={() => {
                         setSortDraft("curated");
+                        setCategoryDraft("All styles");
                         setFilterDraft({ ...defaultFilters });
                         modalRef.current
                           ?.querySelector(".filter-sheet-content")
@@ -1133,6 +1279,7 @@ function App() {
                       disabled={draftCount === 0}
                       onClick={() => {
                         setSort(sortDraft);
+                        setCategory(categoryDraft);
                         setFilters({ ...filterDraft });
                         closeModal();
                       }}
@@ -1314,7 +1461,9 @@ function App() {
                         {barberMode ? (
                           <div className="barber-confirmation">
                             <Check size={17} /> Just show this screen to your{" "}
-                            {active.collection === "women"
+                            {["women", "colours"].includes(
+                              active.collection || "",
+                            )
                               ? "stylist"
                               : "barber"}
                             .
@@ -1325,7 +1474,9 @@ function App() {
                               className="primary-button"
                               onClick={() => setBarberMode(true)}
                             >
-                              {active.collection === "women"
+                              {["women", "colours"].includes(
+                                active.collection || "",
+                              )
                                 ? "Show my stylist"
                                 : "Show my barber"}{" "}
                               <Expand size={17} />

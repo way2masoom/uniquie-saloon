@@ -78,14 +78,14 @@ The logo resets browsing state to the home collection. Saved always includes **B
 
 ## Hair and beard collections — local design preview
 
-The lookbook now contains 302 styles: the existing 245 men’s hairstyles, 40 women’s hairstyles, and 17 beard/moustache references. Women’s data is in `src/data/womens-hairstyles.json`; facial-hair references are in `src/data/beards.json`. Their IDs use WH and BS so existing US saves and links remain compatible.
+The lookbook contains **432 designs**: 245 men's haircuts, 102 women's haircuts, 49 beard/moustache styles, and 36 women's hair colours. All requested 62 women's cuts and 39 facial-hair designs are included alongside the earlier catalogue. Existing US, WH and BS IDs remain compatible with saved looks and shared links; colour designs use HC IDs.
 
-First-time visitors see an optional “What would you like to explore?” chooser for Men’s hair, Women’s hair, Beards, or every style. This selects a collection rather than asking for personal gender information. The preference is saved locally and can be changed using the collection tabs or Explore button. Saved looks can be viewed together or by collection.
+New visitors immediately see Boys. The header offers a direct **Switch to Girls / Switch to Boys** action. The browser remembers the chosen section. Boys have Hairstyles and Beard styles tabs; Girls have Hairstyles and Hair Colour tabs. Each collection has its own short category labels, search suggestions, filters and related designs. Hair colours offer tone filters rather than haircut length or texture filters.
 
-Categories, animated search examples, popular picks, and filters follow the collection. Beard filters use length and shape; hair filters use length and texture. Women’s previews use “Show my stylist.” Related looks stay within the selected style’s collection. Only available source angles are shown.
+The Girls banner uses the supplied Classic Bob reference. Hair banners show the entire photograph on mobile and desktop without cropping the haircut. Matching photo sets are used for angle previews when available; single-view references do not invent additional angles. Image provenance is preserved in each entry's collapsed source credits. Local assets are optimized WebP files.
 
-The style-card grid uses normal CSS layout without animated movement or absolute-position exits. Filtering and loading more styles therefore do not move cards over neighbouring cards.
+Saved designs remain in localStorage under `uniquie-saved`, without an expiration date. They survive reloads and later visits on the same browser and website address, until the visitor removes them or clears site data. Saved IDs are retained when switching between Boys and Girls.
 
-`node scripts/review-collections.mjs` runs responsive layout and interaction checks **against an already-running server**, defaulting to `http://127.0.0.1:5173`. It never starts a server. Set `BASE_URL` for your VS Code server address and `PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH` for a different Chrome executable. Screenshots are written to ignored `test-results/collections-review/`.
+The preceding collection-based design was committed locally as `fa3c3f5` with message `gender based hair desige`. Subsequent changes remain uncommitted and have not been pushed.
 
-The women’s references are attributed to TheHairStyler.com; beard references to Beardbrand and Man of Many, with links inside each style’s collapsed image credits. `scripts/import-new-collections.mjs` records the source import process. The first 245 style IDs remain intact.
+Run `npm run build` to validate every catalogue image and produce a static build. `scripts/review-collections.mjs` checks an already-running local server at phone, tablet and desktop sizes; it never starts a server.

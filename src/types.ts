@@ -3,11 +3,14 @@ export interface HairstyleImage {
   angle: string;
   /** A paired source photograph can be shown as an overview or one panel. */
   panel?: string;
+  fit?: string;
 }
 export interface Hairstyle {
   id: string;
-  collection?: "men" | "women" | "beards";
+  collection?: "men" | "women" | "beards" | "colours";
   shape?: string;
+  family?: string;
+  aliases?: string[];
   name: string;
   category: string;
   tags: string[];
